@@ -1,11 +1,11 @@
 [[accountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
 
  * [[API]]
- * [[Data Structures]]
   * [[Customer and Supplier Accounts]]
   * [[Defaults and Code Maintenance]]
   * [[Stock, Order and Invoice Processing]]
   * [[Transactions]]
+ * [[Data Structures]]
  * [[Visor Exception Codes]]
  * [[FAQ]]
  * [[WSResultStatus]]
