@@ -1,12 +1,3 @@
-[[accountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
-
- * [[API]]
- * [[Data Structures]]
- * [[Visor Exception Codes]]
- * [[FAQ]]
- * [[WSResultStatus]]
- * [[Glossary]]
-
 This document presents the exposed API via the Visor Ltd. web services.
 
 Overview
