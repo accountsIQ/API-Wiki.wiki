@@ -2,6 +2,10 @@
 
  * [[API]]
  * [[Data Structures]]
+  * [[Customer and Supplier Accounts]]
+  * [[Defaults and Code Maintenance]]
+  * [[Stock, Order and Invoice Processing]]
+  * [[Transactions]]
  * [[Visor Exception Codes]]
  * [[FAQ]]
  * [[WSResultStatus]]
