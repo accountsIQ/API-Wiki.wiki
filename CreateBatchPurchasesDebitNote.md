@@ -1,43 +1,43 @@
 The CreateBatchPurchasesDebitNote function post a purchases batch debit note to the transaction table. 
 
-Description
-A purchases batch debit note directly post transactions to the transaction table. The postings are as follow: 
+## Description
 
-One Net line for each batch purchases debit note line, hitting the specified GL account of each line
+ * A purchases batch debit note directly post transactions to the transaction table. The postings are as follow: 
+ * One Net line for each batch purchases debit note line, hitting the specified GL account of each line
+ * One VAT line for each batch purchases debit note line, hitting the default Purchases VAT control account (as specified in the Required account list)
+ * One balancing control line per purchases batch debit note hitting the debitors control specified on the supplier account.
 
-One VAT line for each batch purchases debit note line, hitting the default Purchases VAT control account (as specified in the Required account list)
+## Declaration
 
-One balancing control line per purchases batch debit note hitting the debitors control specified on the supplier account.
+### `C#` 
 
-Declaration
-C#  Copy Code 
+```c#
 public WSResult2OfString CreateBatchPurchasesDebitNote(string token, BatchPurchasesDebitNote debit note)
-
-
+```
  
-Visual Basic  Copy Code 
+### `Visual Basic`
+
+```vb
 Public Function CreateBatchPurchasesDebitNote(ByVal token As String, ByVal debit note As BatchPurchasesDebitNote) As WSResult2OfString
+```
 
+### Parameter List
 
- 
+<table>
+<tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
+<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>debit note</td><td>[[BatchPurchasesDebitNote]]</td><td>Purchases batch debit note to post to the system</td></tr>
+</table>
 
-Parameter List
-Parameter Type Description 
-token 
- String  The session token retrieved during authentication.
- 
-debit note 
- BatchPurchasesDebitNote  Purchases batch debit note to post to the system
- 
+## Example
 
-Example
 The following example creates a purchases batch debit note for the supplier 'TESTINTEGR' with two lines: 
+ * One line hitting the 2000 GL account with a tax rate of 21%
+ * One line hitting the 3000 GL account with a no tax element
 
-One line hitting the 2000 GL account with a tax rate of 21%
+### `C#`
 
-One line hitting the 3000 GL account with a no tax element
-
-C#  Copy Code 
+```c#
 Integration ws = new Integration();
 
 String auth = ws.Login(entityID, partnerKey, userKey);
@@ -81,10 +81,11 @@ if (auth != null)
     Assert.IsNotNull(wsbatch);
     Assert.IsTrue(!String.IsNullOrEmpty(wsbatch.Result));
 }
+```
 
+### `Visual Basic`
 
- 
-Visual Basic  Copy Code 
+```vb
 Dim ws As New Integration_1_1
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
@@ -126,11 +127,9 @@ If (Not auth Is Nothing) Then
     Assert.IsNotNull(wsbatch)
     Assert.IsTrue(Not String.IsNullOrEmpty(wsbatch.Result))
 End If
+```
 
+## See Also
 
- 
-
-See Also
-Concepts
-BatchPurchasesDebitNote
-WSResultStatus
+ * [[BatchPurchasesDebitNote]]
+ * [[WSResultStatus]]
