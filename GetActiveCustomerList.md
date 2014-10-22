@@ -20,6 +20,8 @@ Public Function GetActiveCustomerList(ByVal token As String) As WSResult2OfArray
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
 </table>
 
+## Example
+
 ### `C#`
 
 ```c#
