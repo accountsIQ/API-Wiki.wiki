@@ -21,6 +21,8 @@ Public Function GetAccountBalanceInformation(ByVal token As String, ByVal edt As
 <tr><td>accountIDs</td><td>Int32[]</td><td>Array of account IDs for which the balance information is being requested.</td>
 </table>
 
+##Example
+
 ### `C#`
 
 ```c#
