@@ -79,8 +79,8 @@ End If
 ```
 
 ## See Also
-Concepts
-AccountBalanceInformation
-GetCustomerBalanceInformation
-GetSupplierBalanceInformation
-WSResultStatus
+
+* [[AccountBalanceInformation]]
+* [[GetCustomerBalanceInformation]]
+* [[GetSupplierBalanceInformation]]
+* [[WSResultStatus]]
