@@ -134,7 +134,6 @@ End If
 ```
 
 ## See Also
-
-* [[Concepts]]
+Concepts
 * [[BatchSalesInvoice]]
 * [[WSResultStatus]]
