@@ -28,13 +28,12 @@ Parameter Type Description
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
 <tr><td>invoice</td><td>BatchPurchasesInvoice</td><td>Purchases batch invoice to post to the system.</td>
 </table> 
-Invoice BatchPurchasesInvoice  Purchases batch invoice to post to the system
  
 ## Example
 The following example creates a purchases batch invoice for the supplier 'TESTINTEGR' with two lines:
 
-* One line hitting the 2000 GL account with a tax rate of 21%
-* One line hitting the 3000 GL account with a no tax element
+• One line hitting the 2000 GL account with a tax rate of 21%
+• One line hitting the 3000 GL account with a no tax element
 
 ### `C#`
 
