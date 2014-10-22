@@ -2,11 +2,11 @@ The `CreateBatchSalesCreditNote` function post a sales batch credit note to the 
 
 A sales batch credit note directly post transactions to the transaction table. The postings are as follow: 
 
-One Net line for each batch sales credit note line, hitting the specified GL account of each line
+• One Net line for each batch sales credit note line, hitting the specified GL account of each line
 
-One VAT line for each batch sales credit note line, hitting the default Sales VAT control account (as specified in the Required account list)
+• One VAT line for each batch sales credit note line, hitting the default Sales VAT control account (as specified in the Required account list)
 
-One balancing control line per sales batch credit note hitting the debtors control specified on the customer account.
+• One balancing control line per sales batch credit note hitting the debtors control specified on the customer account.
 
 ## Declaration
 
