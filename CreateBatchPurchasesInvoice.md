@@ -32,7 +32,7 @@ Parameter Type Description
 ## Example
 The following example creates a purchases batch invoice for the supplier 'TESTINTEGR' with two lines:
 
-• One line hitting the 2000 GL account with a tax rate of 21%
+• One line hitting the 2000 GL account with a tax rate of 21%<br>
 • One line hitting the 3000 GL account with a no tax element
 
 ### `C#`
