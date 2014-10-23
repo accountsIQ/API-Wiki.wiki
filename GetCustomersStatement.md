@@ -15,21 +15,14 @@ Public Function GetCustomersStatement(ByVal token As String, ByVal upTo As DateT
 ```
 
 ## Parameter List
-Parameter Type Description 
-token 
- String  The session token retrieved during authentication. 
-upTo 
- DateTime  The time up to which the customer statement must be run 
-customerCodes 
- String[]  The list of customers to retrieve the statement for. 
-showZeros 
- Boolean  If set to true, it indicates that all accounts with or without a balance will appear. 
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
+<tr><td>upTo</td><td>DateTime</td><td>The time up to which the customer statement must be run.</td>
+<tr><td>customerCodes</td><td>String[]</td><td>The list of customers to retrieve the statement for.</td>
+<tr><td>showZeros</td><td>Boolean</td><td>If set to true, it indicates that all accounts with or without a balance will appear.</td>
 </table>
-
 
 ## Example
 
