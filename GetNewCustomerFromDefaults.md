@@ -3,7 +3,7 @@ The `GetNewCustomerFromDefaults` returns a new customer pre-populated with the c
 The system maintains a set of default settings for each new customer created in the system. This is maintainable from the front-end. 
 
 Important Note: 
-The returned customer has not yet been created in the system and needs to be saved using the `UpdateCustomer method`.  
+The returned customer has not yet been created in the system and needs to be saved using the `UpdateCustomer` method.  
 
 ## Declaration
 
@@ -37,7 +37,7 @@ if (auth != null)
   Assert.IsTrue(it.Result != null);
   Assert.IsTrue(it.Status == OperationStatus.Success);
 }
-
+```
 ### `Visual Basic`
 
 ```vb
