@@ -1,7 +1,7 @@
 `GetNewBatchPurchasesInvoice` pre-filled with defaults for a given supplier
 
 Note: 
-The returned batch purchases invoice has not yet been stored in the entity and must be saved by calling the CreateBatchPurchasesInvoice method. 
+The returned batch purchases invoice has not yet been stored in the entity and must be saved by calling the `CreateBatchPurchasesInvoice` method. 
  
 
 ## Declaration
