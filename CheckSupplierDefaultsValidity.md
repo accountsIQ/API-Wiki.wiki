@@ -1,6 +1,6 @@
 The `CheckSupplierDefaultsValidity` function indicates whether the Supplier defaults currently saved in the system are valid or not. They could be invalid following an import which changed all GL categories and tax codes for example. 
 
-This way, it is possible to determine whether the defaults are correct and can be used to create new codes or need to be adjusted with the GetSupplierDefaults/SaveSupplierDefaults methods. 
+This way, it is possible to determine whether the defaults are correct and can be used to create new codes or need to be adjusted with the `GetSupplierDefaults/SaveSupplierDefaults` methods. 
 
 ## Declaration
 
