@@ -1,18 +1,13 @@
 The `GetSupplier` function retrieves a single Supplier given its Supplier code from an entity. 
 
 ## Declaration
-
 ### `C#`
-
 ```c# 
 public WSResult2OfSupplier GetSupplier(string token, string SupplierCode)
 ```
- 
 ### `Visual Basic`
-
-```vb
 Public Function GetSupplier(ByVal token As String, ByVal SupplierCode As String) As WSResult2OfSupplier
-```
+```vb
 ## Parameter List
 
 <table>
