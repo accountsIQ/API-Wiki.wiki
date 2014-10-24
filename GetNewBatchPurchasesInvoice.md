@@ -22,16 +22,13 @@ Parameter Type Description
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
+<tr><td>supplierCode</td><td>String</td><td>The supplier code for which a new batch purchases invoice will be created.</td>
 </table>
 
+## Example
+### `C#`
 
-token 
- String  The session token retrieved during authentication. 
-supplierCode 
- String  The supplier code for which a new batch purchases invoice will be created. 
-
-Example
-C#  Copy Code 
+```c# 
 Integration ws = new Integration();
 
 String auth = ws.Login(entityID, partnerKey, userKey);
@@ -72,10 +69,11 @@ if (auth != null)
     Assert.IsNotNull(wsbatch);
     Assert.IsTrue(!String.IsNullOrEmpty(wsbatch.Result));
 }
-
-
+```
  
-Visual Basic  Copy Code 
+### `Visual Basic`
+
+```vb
 Dim ws As New Integration_1_1
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
