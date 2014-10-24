@@ -3,7 +3,6 @@
 Note: 
 The returned batch purchases invoice has not yet been stored in the entity and must be saved by calling the `CreateBatchPurchasesInvoice` method. 
  
-
 ## Declaration
 
 ### `C#`
