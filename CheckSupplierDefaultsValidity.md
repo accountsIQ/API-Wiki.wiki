@@ -37,8 +37,7 @@ if( auth != null )
   WSResult2OfBoolean validity = this.ws.CheckSupplierDefaultsValidity(this.auth);
   // etc.
 }
-```
- 
+``` 
 ### `Visual Basic`
 
 ```vb
