@@ -1,1 +1,1 @@
-The SavePurchasePaymentGetBackTransactionID function works exactly the same way as the SavePurchasePayment function excepted that it has an extra out parameter returning the unique transaction identifier. 
+The `SavePurchasePaymentGetBackTransactionID` function works exactly the same way as the [[SavePurchasePayment]] function excepted that it has an extra out parameter returning the unique transaction identifier. 
