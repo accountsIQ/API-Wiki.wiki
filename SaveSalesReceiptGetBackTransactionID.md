@@ -1,0 +1,1 @@
+The `SaveSalesReceiptGetBackTransactionID` function works exactly the same way as the [[SaveSalesReceipt]] function excepted that it has an extra out parameter returning the unique transaction identifier. 
