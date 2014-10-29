@@ -22,7 +22,7 @@ Public Function CheckStockItemDefaultsValidity(ByVal token As String) As WSResul
 </table>
 
 ## Example
-The following example checks the validity of the current StockItem defaults:
+The following example checks the validity of the current `StockItem` defaults:
 ### `C#`
 
 ```c#
