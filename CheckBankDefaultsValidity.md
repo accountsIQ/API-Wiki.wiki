@@ -1,6 +1,6 @@
 The `CheckBankDefaultsValidity` function indicates whether the bank defaults currently saved in the system are valid or not. They could be invalid following an import which changed all GL categories and tax codes for example. 
 
-This way, it is possible to determine whether the defaults are correct and can be used to create new codes or need to be adjusted with the GetBankDefaults/SaveBankDefaults methods. 
+This way, it is possible to determine whether the defaults are correct and can be used to create new codes or need to be adjusted with the `GetBankDefaults`/`SaveBankDefaults` methods. 
 
 ## Declaration
 
@@ -22,9 +22,6 @@ Public Function CheckBankDefaultsValidity(ByVal token As String) As WSResult2OfB
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
 </table>
-Parameter Type Description 
-token 
- String  The session token retrieved during authentication. 
 
 ## Example
 The following example checks the validity of the current bank defaults:
