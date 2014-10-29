@@ -1,4 +1,4 @@
-The GetBankList function retrieves the list of available bank from an entity. 
+The `GetBankList` function retrieves the list of available bank from an entity. 
 
 ## Declaration
 
