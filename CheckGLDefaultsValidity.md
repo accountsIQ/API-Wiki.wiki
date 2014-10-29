@@ -18,6 +18,7 @@ Public Function CheckGLDefaultsValidity(ByVal token As String) As WSResult2OfBoo
 
 ## Parameter List
 
+<table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
 </table>
