@@ -1,4 +1,4 @@
-The GetBankDefaults function retrieves all default values used when creating new banks. 
+The `GetBankDefaults` function retrieves all default values used when creating new banks. 
 
 ## Declaration
 
