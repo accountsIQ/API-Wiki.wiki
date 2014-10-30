@@ -1,4 +1,4 @@
-The GetCreditNote function retrieves a credit note given its unique identifier. 
+The `GetCreditNote` function retrieves a credit note given its unique identifier. 
 
 ## Declaration
 
@@ -52,11 +52,8 @@ If (Not auth Is Nothing) Then
   Assert.IsTrue(((Not creditNote.Result Is Nothing) AndAlso (creditNote.Status = OperationStatus.Success)))
   ' Use the Credit Note.
 End If
+```
+## See Also
 
-
- 
-
-See Also
-Concepts
-CreditNote
-WSResultStatus
+* [[CreditNote]]
+* [[WSResultStatus]]
