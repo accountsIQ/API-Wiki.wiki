@@ -1,4 +1,4 @@
-The `GetStockItemLocationStatus` function retrieves a list of all quantities in all locations for each specified `StockItem` from an entity. The return values are packaged into a StockItemLocationStatus structure. 
+The `GetStockItemLocationStatus` function retrieves a list of all quantities in all locations for each specified `StockItem` from an entity. The return values are packaged into a `StockItemLocationStatus` structure. 
 
 ## Declaration
 
