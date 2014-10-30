@@ -1,7 +1,7 @@
 The `GetNewSalesInvoices` gets multiple new invoices for specified customer accounts. It fills the invoices defaulting the information with the related customers' information. 
 
 `Note`: 
-This method is to be used when you need to bulk insert a larger number of invoice records into a company database. Creating invoices in bulk limits the amount of time spent in network traffic and SOAP XML serialization/deserialization. The attainable throughput is about 100 times the throughput of the equivalent GetNewSalesInvoice function.  
+This method is to be used when you need to bulk insert a larger number of invoice records into a company database. Creating invoices in bulk limits the amount of time spent in network traffic and SOAP XML serialization/deserialization. The attainable throughput is about 100 times the throughput of the equivalent `GetNewSalesInvoice` function.  
 
 ## Declaration
 
