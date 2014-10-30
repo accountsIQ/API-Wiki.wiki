@@ -22,7 +22,6 @@
 * [[GetNewSalesOrder]]
 * [[GetNewStockItemFromDefaults]]
 * [[GetOrder]]
-* [[GetOrderByCustomerCode]]
 * [[GetOrdersByCustomerCode]]
 * [[GetOrdersByExternalReference]]
 * [[GetPriceLists]]
