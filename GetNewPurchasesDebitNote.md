@@ -61,8 +61,7 @@ if (auth != null)
   WSResultStatus r = ws.SaveCreditNote(auth, result.Result, true);
   Assert.IsTrue(r.Status == OperationStatus.Created);
 }
-```
- 
+``` 
 ### `Visual Basic`
 
 ```vb
