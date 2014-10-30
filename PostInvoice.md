@@ -1,4 +1,4 @@
-The PostInvoice function posts an existing invoice to the transaction table. 
+The `PostInvoice` function posts an existing invoice to the transaction table. 
 
 ## Declaration
 
