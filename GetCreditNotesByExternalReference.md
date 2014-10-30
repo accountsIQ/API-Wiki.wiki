@@ -1,4 +1,4 @@
-Thee GetCreditNotesByExternalReference function retrieves a list of sales order that have a given external reference. 
+The GetCreditNotesByExternalReference function retrieves a list of sales order that have a given external reference. 
 
 ## Declaration
 
