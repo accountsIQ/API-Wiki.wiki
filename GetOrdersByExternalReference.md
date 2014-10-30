@@ -1,4 +1,4 @@
-The GetOrdersByExternalReference function retrieves a list of sales orders that have a given external reference. 
+The `GetOrdersByExternalReference` function retrieves a list of sales orders that have a given external reference. 
 
 ## Declaration
 
