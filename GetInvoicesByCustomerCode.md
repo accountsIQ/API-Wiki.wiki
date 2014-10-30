@@ -1,4 +1,4 @@
-The GetInvoicesByCustomerCode function retrieves a list of Sales Invoices that have been created for a given customer. 
+The `GetInvoicesByCustomerCode` function retrieves a list of Sales Invoices that have been created for a given customer. 
 
 ## Declaration
 
