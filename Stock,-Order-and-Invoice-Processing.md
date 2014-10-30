@@ -15,7 +15,6 @@
 * [[GetNewDeliveryLine]]
 * [[GetNewPurchasesDebitNote]]
 * [[GetNewPurchasesInvoice]]
-* [[GetNewPurchasesInvoices]]
 * [[GetNewPurchasesOrder]]
 * [[GetNewSalesCreditNote]]
 * [[GetNewSalesInvoice]]
