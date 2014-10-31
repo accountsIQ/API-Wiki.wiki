@@ -1,14 +1,16 @@
-This codes represent the different possible errors reported by the web service during execution of the requests.
-
-Error codes
-
-VisorExceptionCodes
+These codes represent the different possible errors reported by the web service during execution of the requests.
 
 <table>
 <tr><th>Code</th><th>Value</th><th>Description</th></tr>
 <tr><td>SUCCESS</td><td>0x0000</td><td>Success</td>
 <tr><td>UNKNOWN</td><td>0x0001</td><td>An unknown error happened.</td>
 <tr><td>READ_ONLY</td><td>0x0002</td><td>Read-only property.</td>
+</table>
+
+## ItemGroup
+
+<table>
+<tr><th>Code</th><th>Value</th><th>Description</th></tr>
 <tr><td>ITEMGROUP_ID_IS_NULL</td><td>0x0100</td><td>The item group identifier cannot be NULL.</td>
 <tr><td>ITEMGROUP_ID_IS_EMPTY</td><td>0x0101</td><td>The item group identifier cannot be empty.</td>
 <tr><td>ITEMGROUP_ID_IS_TOO_LONG</td><td>0x0102</td><td>The item group identifier cannot be more than 50 characters long.</td>
@@ -16,6 +18,9 @@ VisorExceptionCodes
 <tr><td>ITEMGROUP_DESCRIPTION_IS_NULL</td><td>0x0104</td><td>The item group description cannot be NULL.</td>
 <tr><td>ITEMGROUP_DESCRIPTION_IS_TOO_LONG</td><td>0x0105</td><td>The item group description cannot be more than 50 characters long.</td>
 <tr><td>ITEMGROUP_ID_DOES_NOT_EXIST</td><td>0x0106</td><td>The specified item group identifier does not exist. Please create it first before attempting to use it.</td>
+</table>
+```
+
 <tr><td>ITEMSUBGROUP_ID_IS_NULL</td><td>0x0200</td><td>The item sub-group identifier cannot be NULL.</td>
 <tr><td>ITEMSUBGROUP_ID_IS_EMPTY</td><td>0x0201</td><td>The item sub-group identifier cannot be empty.</td>
 <tr><td>ITEMSUBGROUP_ID_IS_TOO_LONG</td><td>0x0202</td><td>The item sub-group identifier cannot be more than 50 characters long.</td>
