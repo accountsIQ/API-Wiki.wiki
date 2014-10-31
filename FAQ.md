@@ -168,7 +168,7 @@ Use the `GetNewCustomerFromDefaults` method to get the shell of a customer pre-p
 
 **Q: What is that "auth" reference in every code examples and where does it come from?**
 
-This the session token that can be retrieved by calling the Login method with the correct credentials. 
+This is the session token that can be retrieved by calling the Login method with the correct credentials. 
 
 ## Example: 
 
@@ -185,4 +185,4 @@ if (auth != null)
 ```
 **Q: We are using classic ASP, any idea of how we could generate a proxy?**
 
-The easiest is to generate the proxy dll with the .NET tools and then reference the assembly from the classic ASP files. 
+The easiest way is to generate the proxy dll with the .NET tools and then reference the assembly from the classic ASP files. 
