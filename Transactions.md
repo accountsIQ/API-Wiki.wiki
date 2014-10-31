@@ -13,6 +13,6 @@
 * [[PostInvoiceGetBackTransactionID]]
 * [[PostInvoicesGetBackTransactionIDs]]
 * [[SavePurchasePayment]]
-* [[SavePurchsePaymentGetBackTransactionID]]
+* [[SavePurchasePaymentGetBackTransactionID]]
 * [[SaveSalesReceipt]]
 * [[SaveSalesReceiptGetBackTransactionID]]
