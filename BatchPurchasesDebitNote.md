@@ -12,8 +12,4 @@ Purchases batch debit note structure. Posts one debit note per debit note line.
 </td><td><ul><li>Cannot be 0 or negative.</li></ul></td></tr>
 <tr><td>ExternalReference</td><td>String</td><td>Get/Set the debit note external reference.</td><td><ul><li>Cannot be more than 50 characters.</li><li>Cannot be NULL.</ul></td></tr>
 <tr><td>DebitNoteDate</td><td>DateTime</td><td>Get/Set the debit note date.</td><td>
-<tr><td>Lines</td><td>BatchSalesInvoiceLine</td><td>Get the array of lines making up the batch debit note. The lines have to be from the same supplier. There is no limit to the number of lines that can be added to a batch debit note.</td><td>
- 
-
-
- 
+<tr><td>Lines</td><td>[[BatchSalesInvoiceLine]]</td><td>Get the array of lines making up the batch debit note. The lines have to be from the same supplier. There is no limit to the number of lines that can be added to a batch debit note.</td><td>
