@@ -1,13 +1,14 @@
 Presentation of the AccountDefaults data structure. The corresponding customer/supplier defaults need to be set before new customer/supplier can be created
 
-AccountDefaults
-AccountDefaults members
-Name Type Description Constraints 
-AccountGroupID String  Get/Set default account group ID. 
- Cannot be more than 50 characters.
+## AccountDefaults
+
+<table>
+<legend>AccountDefaults members</legend>
+<tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
+<tr><td>AccountGroupID</td><td>String</td><td>Get/Set default account group ID.</td><td>Cannot be more than 50 characters</td></tr>
+<tr><td>AreaID </td><td>String</td><td>Get/Set default account area ID.</td><td>Cannot be more than 50 characters.</td></tr>
+</table>
  
-AreaID String  Get/Set default account area ID. 
- Cannot be more than 50 characters.
  
 AuthorUserID String  Get ID of the user who updated the defaults. 
   
