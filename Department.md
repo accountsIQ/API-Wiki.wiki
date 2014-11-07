@@ -3,7 +3,6 @@ Departments or Tracking Codes are used to tag transactions entered in the system
 ## Department
 
 `Department members`
-
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
 <tr><td>DepartmentID</td><td>String</td><td>Get the identifier of a department.</td><td><ul><li>Cannot be null or empty.</li><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr>
