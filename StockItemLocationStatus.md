@@ -8,6 +8,7 @@ The information is only accurate if the stock tracking is activated for all invo
 
 `StockItemLocationStatus members`
 
+<table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
 <tr><td>StockItemID</td><td>String</td><td>Get the identifier of the stock item whose quantities are returned.</td><td><ul></ul></td></tr>
 <tr><td>LocationID</td><td>String</td><td>Get the ID of the location whose quantities are returned.</td><td><ul></ul></td></tr>
