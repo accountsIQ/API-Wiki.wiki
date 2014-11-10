@@ -15,19 +15,13 @@ The information is only accurate if the stock tracking is activated for all invo
 <tr><td>Location</td><td>String</td><td>Get the description of the location.</td><td><ul></ul></td></tr>
 <tr><td>SubLocationID</td><td>String</td><td>Get the ID of the sub-location whose quantities are returned.</td><td><ul></ul></td></tr>
 <tr><td>TrackQuantity</td><td>Boolean</td><td>True if the quantity is tracked for the triplet ( Stock Item, Location, Sub-Location ).</td><td><ul></ul></td></tr>
- 
- 
-OnHandQuantity Decimal  Get the current quantity of the given item in the place defined by the location and sub-location. This is the physical quantity currently in.
- 
-ReservedForSale Decimal  Get the current quantity of the given item which has been reserved from this location and sub-location to fullfill a customer order (before delivery).
- 
-PurchasedButNotReceived Decimal  Get the current quantity of the given item which has been promised for delivery from this location and sub-location from a supplier order (before delivery).
- 
-AvailableStock Decimal  Get the current quantity of the given item from this location and sub-location which is currently available for sales. This is the on hand quantity that has not yet been promised for sale
- 
-FreeStock Decimal  Get the current quantity of the given item from this location and sub-location which is currently available if all deliveries are successfully completed. This is the on hand quantity that has not yet been promised for sale plus the promised purchased quantity.
- 
+<tr><td>OnHandQuantity</td><td>Decimal</td><td>Get the current quantity of the given item in the place defined by the location and sub-location. This is the physical quantity currently in.</td><td><ul></ul></td></tr> 
+<tr><td>ReservedForSale</td><td>Decimal</td><td>Get the current quantity of the given item which has been reserved from this location and sub-location to fullfill a customer order (before delivery).</td><td><ul></ul></td></tr> 
+<tr><td>PurchasedButNotReceived</td><td>Decimal</td><td>Get the current quantity of the given item which has been promised for delivery from this location and sub-location from a supplier order (before delivery).</td><td><ul></ul></td></tr>
+<tr><td>AvailableStock</td><td>Decimal</td><td>Get the current quantity of the given item from this location and sub-location which is currently available for sales. This is the on hand quantity that has not yet been promised for sale</td><td><ul></ul></td></tr>
+<tr><td>FreeStock</td><td>Decimal</td><td>Get the current quantity of the given item from this location and sub-location which is currently available if all deliveries are successfully completed. This is the on hand quantity that has not yet been promised for sale plus the promised purchased quantity.</td><td><ul></ul></td></tr> 
+</table>
 
-See Also
-Concepts
-GetStockItemLocationStatus
+## See Also
+
+* [[GetStockItemLocationStatus]]
