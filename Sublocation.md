@@ -10,11 +10,13 @@ For example, using the following locations: WAREHOUSE1, WAREHOUSE2; and using th
 
 `Sublocation members`
 
-Name Type Description Constraints 
-SublocationID String  Get the identifier of an sub-location. Cannot be null or empty.
-Cannot be longer than 50 characters long.
- 
-AuthorUserID String  Get the user identifier of the creator of the sub-location.
+
+
+<table>
+<tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
+<tr><td>SublocationID</td><td>String</td><td>Get the identifier of a sub-location.</td><td><ul><li>Cannot be null or empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr>
+<tr><td>AuthorUserID</td><td>String</td><td>Get the user identifier of the creator of the sub-location. This is only stored at creation time and never updated. The identifier used is the one used by the user for login.
+</td><td><ul><li>Cannot be null or empty.</li><li>Cannot be longer than 8 characters long.</li></ul></td></tr>
 
 This is only stored at creation time and never updated. The identifier used is the one used by the user for login.
  Cannot be null or empty.
