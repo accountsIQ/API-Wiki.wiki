@@ -5,7 +5,6 @@ Represent a supplier account in the accountsIQ system.
 `supplier members`
 
 • cannot be negative
-
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
 <tr><td>AccountID</td><td>Int32</td><td>Get the account unique ID</td><td></td><ul></ul></td></tr>
