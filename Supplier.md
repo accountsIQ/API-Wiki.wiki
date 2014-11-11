@@ -25,80 +25,34 @@ Represent a supplier account in the accountsIQ system.
 <tr><td>CountryID</td><td>String</td><td>Get/Set the supplier's country ID from the country list. This is not part of the supplier's address and is only used for reporting.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>County_State</td><td>String</td><td>Get/Set the supplier's county or state name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>CreationDate</td><td>DateTime</td><td>Get the date at which the stock item was created.</td><td><ul></ul></td></tr></td></tr>
-<tr><td>CreditLimit</td><td>Decimal</td><td>Get the date at which the stock item was created.</td><td><ul></ul></td></tr></td></tr>
-
-  
-CreditLimit Decimal  Get/Set the supplier credit limit. 
- Cannot be negative.
-  
-CreditTermID String  Get/Set the supplier's credit term identifier. The list of credit terms identifier can be obtained by calling the GetCreditTermList method.  Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-CurrencyCode String  Get/Set the supplier's trading currency code. Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-DefaultTaxCode String  Get/Set the supplier's default tax code. It will be used if the Use account code checkbox is ticked in the front end.  Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-DeliveryAddress1 String  Get/Set the supplier's first line of delivery address. Cannot be longer than 50 characters long.
- 
-DeliveryAddress2 String  Get/Set the supplier's second line of delivery address. Cannot be longer than 50 characters long.
- 
-DeliveryCity String  Get/Set the supplier's delivery city name. Cannot be longer than 50 characters long.
- 
-DeliveryContact String  Get/Set the supplier's delivery contact name. Cannot be longer than 50 characters long.
- 
-DeliveryCountry String  Get/Set the supplier's delivery country name. Cannot be longer than 50 characters long.
- 
-DeliveryCounty_State String  Get/Set the supplier's delivery county or state name. Cannot be longer than 50 characters long.
- 
-DeliveryFax String  Get/Set the supplier's delivery fax nummber. Cannot be longer than 50 characters long.
- 
-DeliveryName String  Get/Set the supplier's delivery name. Cannot be longer than 50 characters long.
- 
-DeliveryPhone String  Get/Set the supplier's delivery phone nummber. Cannot be longer than 50 characters long.
- 
-DeliveryPostCode String  Get/Set the supplier's delivery post code. Cannot be longer than 50 characters long.
- 
-DeliveryRouteID String  Get/Set the supplier's delivery route identifier. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-DepartmentID String  Get/Set the supplier's default department or tracking code identifier. This is used to tag transactions entered on the supplier. This can be overwritten in the transaction entry screens. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-DiscountRate Decimal  Get/Set the supplier's default discount rate. Cannot be negative.
-Is expressed in percents and as such cannot be >= 1.
- 
-EDICentralID String  Get/Set the supplier's central EDI identifier. 
- Cannot be longer than 50 characters long.
- 
-Email String  Get/Set the supplier's email address. Cannot be longer than 50 characters long.
- 
-Fax String  Get/Set the supplier's fax nummber. Cannot be longer than 50 characters long.
- 
-GroupID String  Get/Set the supplier's group identifier. Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-HeadOfficeAccountID String  Get/Set the supplier head office account ID. If this is set, the supplier must be a branch of the specified head office account. 
- Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-Hold Int16  Get/Set the supplier on hold status: 
-
-0: not on hold
-1: on hold for orders
-2: on hold for orders and deliveries
-
-  
-InternationalBankAccountNumber String  Get/Set the supplier's bank IBAN. 
- Cannot be longer than 50 characters long.
+<tr><td>CreditLimit</td><td>Decimal</td><td>Get/Set the supplier credit limit.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>CreditTermID</td><td>String</td><td>Get/Set the supplier's credit term identifier. The list of credit terms identifier can be obtained by calling the [[GetCreditTermList]] method.</td><td><ul><li>Cannot be NULL.
+</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>CurrencyCode</td><td>String</td><td>Get/Set the supplier's trading currency code.</td><td><ul><li>Cannot be NULL.
+</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>DefaultTaxCode</td><td>String</td><td>Get/Set the supplier's default tax code. It will be used if the Use account code checkbox is ticked in the front end.</td><td><ul><li>Cannot be NULL.
+</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>DeliveryAddress1</td><td>String</td><td>Get/Set the supplier's first line of delivery address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryAddress2</td><td>String</td><td>Get/Set the supplier's second line of delivery address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryCity</td><td>String</td><td>Get/Set the supplier's delivery city name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>DeliveryContact</td><td>String</td><td>Get/Set the supplier's delivery contact name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>DeliveryCountry</td><td>String</td><td>Get/Set the supplier's delivery country name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryCounty_State</td><td>String</td><td>Get/Set the supplier's delivery county or state name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryFax</td><td>String</td><td>Get/Set the supplier's delivery fax number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryName</td><td>String</td><td>Get/Set the supplier's delivery name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryPhone</td><td>String</td><td>Get/Set the supplier's delivery phone nummber.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryPostCode</td><td>String</td><td>Get/Set the supplier's delivery post code.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryRouteID</td><td>String</td><td>Get/Set the supplier's delivery route identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must Be Upper case</li></ul></td></tr></td></tr>
+<tr><td>DepartmentID</td><td>String</td><td>Get/Set the supplier's default department or tracking code identifier. This is used to tag transactions entered on the supplier. This can be overwritten in the transaction entry screens.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must Be Upper case</li></ul></td></tr></td></tr>
+<tr><td>DiscountRate</td><td>Decimal</td><td>Get/Set the supplier's default discount rate.</td><td><ul><li>Cannot be negative.</li><li>Is expressed in percents and as such cannot be >= 1.</li></ul></td></tr></td></tr>
+<tr><td>EDICentralID</td><td>String</td><td>Get/Set the supplier's central EDI identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Email</td><td>String</td><td>Get/Set the supplier's email address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Fax</td><td>String</td><td>Get/Set the supplier's fax number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>GroupID</td><td>String</td><td>Get/Set the supplier's group identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>HeadOfficeAccountID</td><td>String</td><td>Get/Set the supplier head office account ID. If this is set, the supplier must be a branch of the specified head office account.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Hold</td><td>Int16</td><td>Get/Set the supplier on hold status:<li>0: not on hold</li><li>1: on hold for orders</li><li>2: on hold for orders and deliveries</li></td><td><ul></ul></td></tr></td></tr>
+<tr><td>InternationalBankAccountNumber</td><td>String</td><td>Get/Set the supplier's bank IBAN.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>IsActive</td><td>Boolean</td><td>Get/Set the supplier's bank IBAN.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
  
 IsActive Boolean  Get/Set a flag indicating whether the supplier is active or not. 
   
