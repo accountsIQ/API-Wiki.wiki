@@ -52,3 +52,22 @@ Represent a supplier account in the accountsIQ system.
 <tr><td>Hold</td><td>Int16</td><td>Get/Set the supplier on hold status:<li>0: not on hold</li><li>1: on hold for orders</li><li>2: on hold for orders and deliveries</li></td><td><ul></ul></td></tr></td></tr>
 <tr><td>InternationalBankAccountNumber</td><td>String</td><td>Get/Set the supplier's bank IBAN.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>IsActive</td><td>Boolean</td><td>Get/Set a flag indicating whether the supplier is active or not.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>IsFranchise</td><td>Boolean</td><td>Get/Set a flag indicating if the supplier is a franchisee or not. This is only used for franchisee/ franchisor order to quote synchronisation.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>IsHeadOffice</td><td>Boolean</td><td>Get/Set a flag indicating whether the supplier is a head office account. If set, the supplier will then be eligible to be selected by a branch as its head office.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>LedgerType</td><td>LedgerType</td><td>Get the LedgerType of the supplier. For a supplier this is always "purchases".</td><td><ul></ul></td></tr></td></tr>
+<tr><td>MobilePhone</td><td>String</td><td>Get/Set the supplier's mobile phone number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Name</td><td>String</td><td>Get/Set the supplier's name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Notes</td><td>String</td><td>Get/Set notes associated with the supplier.</td><td><ul><li>Cannot be longer than 4000 characters long.</li></ul></td></tr></td></tr>
+<tr><td>PaymentMethodID</td><td>String</td><td>Get/Set the supplier's payment method identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Phone</td><td>String</td><td>GGet/Set the supplier's phone number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>PostCode</td><td>String</td><td>Get/Set the supplier's post code.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>PriceCategoryID</td><td>String</td><td>Get/Set the supplier's price category identifier. This will determine which set of prices apply to the supplier on a stock item.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
+<tr><td>PriceListID</td><td>String</td><td>Get/Set the supplier's price list identifier. This applies special pricing per supplier based on quantity range and dates.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
+<tr><td>PriorityID</td><td>String</td><td>Get/Set the supplier's priority identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
+<tr><td>RegionID</td><td>String</td><td>Get/Set the supplier's region identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
+<tr><td>ShipViaID</td><td>String</td><td>Get/Set the supplier's shipping via identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the supplier default tax code will be used over item tax codes when creating new invoices/orders/quotes from the front end.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>UseHeadOffice</td><td>Boolean</td><td>Get/Set a flag indicating whether the supplier uses the head office capabilities or not.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>VATExemptReference</td><td>String</td><td>Get/Set the supplier's tax exemption reference number.</td><td><ul></ul><li>Cannot be longer than 50 characters long.</li></td></tr></td></tr>
+<tr><td>VATRegistrationNumber</td><td>String</td><td>Get/Set the supplier's Tax registration number.</td><td><ul></ul><li>Cannot be longer than 50 characters long.</li></td></tr></td></tr>  
+<tr><td>WebAddress</td><td>String</td><td>Get/Set the supplier's web site address.</td><td><ul></ul><li>Cannot be longer than 50 characters long.</li></td></tr></td></tr>
