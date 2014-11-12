@@ -21,50 +21,24 @@ Represent a customer account in the accountsIQ system.
 <tr><td>ControlGLAccountCode</td><td>String</td><td>Get/Set the customer's control general ledger account code. The GL account codes can be obtained by calling the [[GetGLAccountList]] method. A pre-set value can also be used when creating a new customer using the [[GetNewCustomerFromDefaults]] method.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>Country</td><td>String</td><td>Get/Set the customer's country name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>CountryID</td><td>String</td><td>Get/Set the customer's country ID from the country list. This is not part of the customer's address and is only used for reporting.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
- 
- 
-County_State String  Get/Set the customer's county or state name. Cannot be longer than 50 characters long.
- 
-CreationDate DateTime  Get the date at which the stock item was created. 
-  
-CreditLimit Decimal  Get/Set the customer credit limit. 
- Cannot be negative.
-  
-CreditTermID String  Get/Set the customer's credit term identifier. The list of credit terms identifier can be obtained by calling the GetCreditTermList method.  Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-CurrencyCode String  Get/Set the customer's trading currency code. Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-DefaultTaxCode String  Get/Set the customer's default tax code. It will be used if the Use account code checkbox is ticked in the front end.  Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-DeliveryAddress1 String  Get/Set the customer's first line of delivery address. Cannot be longer than 50 characters long.
- 
-DeliveryAddress2 String  Get/Set the customer's second line of delivery address. Cannot be longer than 50 characters long.
- 
-DeliveryCity String  Get/Set the customer's delivery city name. Cannot be longer than 50 characters long.
- 
-DeliveryContact String  Get/Set the customer's delivery contact name. Cannot be longer than 50 characters long.
- 
-DeliveryCountry String  Get/Set the customer's delivery country name. Cannot be longer than 50 characters long.
- 
-DeliveryCounty_State String  Get/Set the customer's delivery county or state name. Cannot be longer than 50 characters long.
- 
-DeliveryFax String  Get/Set the customer's delivery fax nummber. Cannot be longer than 50 characters long.
- 
-DeliveryName String  Get/Set the customer's delivery name. Cannot be longer than 50 characters long.
- 
-DeliveryPhone String  Get/Set the customer's delivery phone nummber. Cannot be longer than 50 characters long.
- 
-DeliveryPostCode String  Get/Set the customer's delivery post code. Cannot be longer than 50 characters long.
- 
-DeliveryRouteID String  Get/Set the customer's delivery route identifier. 
- Cannot be longer than 50 characters long.
-Must be upper case.
+<tr><td>County_State</td><td>String</td><td>Get/Set the customer's county or state name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>CreationDate</td><td>DateTime</td><td>Get the date at which the stock item was created.</td><td><ul></ul></td></tr></td></tr>  
+<tr><td>CreditLimit</td><td>Decimal</td><td>Get/Set the customer credit limit.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>CreditTermID</td><td>String</td><td>Get/Set the customer's credit term identifier. The list of credit terms identifier can be obtained by calling the [[GetCreditTermList]] method.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>CurrencyCode</td><td>String</td><td>Get/Set the customer's trading currency code.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DefaultTaxCode</td><td>String</td><td>Get/Set the customer's default tax code. It will be used if the Use account code checkbox is ticked in the front end.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryAddress1</td><td>String</td><td>Get/Set the customer's first line of delivery address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>DeliveryAddress2</td><td>String</td><td>Get/Set the customer's second line of delivery address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>DeliveryCity</td><td>String</td><td>Get/Set the customer's delivery city name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>DeliveryContact</td><td>String</td><td>Get/Set the customer's delivery contact name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>DeliveryCountry</td><td>String</td><td>Get/Set the customer's delivery country name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>DeliveryCounty_State</td><td>String</td><td>Get/Set the customer's delivery county or state name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>DeliveryFax</td><td>String</td><td>Get/Set the customer's delivery fax number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>   
+<tr><td>DeliveryName</td><td>String</td><td>Get/Set the customer's delivery name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>   
+<tr><td>DeliveryPhone</td><td>String</td><td>Get/Set the customer's delivery phone number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>    
+<tr><td>DeliveryPostCode</td><td>String</td><td>Get/Set the customer's delivery post code.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>DeliveryRouteID</td><td>String</td><td>Get/Set the customer's delivery route identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
+<tr><td>DepartmentID</td><td>String</td><td>Get/Set the customer's delivery route identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>  
  
 DepartmentID String  Get/Set the customer's default department or tracking code identifier. This is used to tag transactions entered on the customer. This can be overwritten in the transaction entry screens. 
  Cannot be longer than 50 characters long.
