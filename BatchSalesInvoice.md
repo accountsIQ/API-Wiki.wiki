@@ -14,9 +14,7 @@ Sales batch invoice structure. Posts one invoice per invoice line.
 <td><ul><li>Cannot be 0 or negative.</li></ul></td></tr>
 <tr><td>ExternalReference</td><td>String</td><td>Get/Set the invoice external reference.</td>
 <td><ul><li>Cannot be longer than 50 characters.</li><li>Cannot be null.</li></ul></td></tr>
-<tr><td>InvoiceDate</td><td>DateTime</td><td>Get/Set the invoice date.</td>
-<tr><td>Lines</td><td>BatchSalesInvoiceLine</td><td>Get the array of lines making up the batch invoice. The lines have to be from the same customer. There is no limit to the number of lines that can be added to a batch invoice.</td> 
- 
-  
- 
+<tr><td>InvoiceDate</td><td>DateTime</td><td>Get/Set the invoice date.</td></ul><td><ul></td></tr>
+<tr><td>Lines</td><td>BatchSalesInvoiceLine</td><td>Get the array of lines making up the batch invoice. The lines have to be from the same customer. There is no limit to the number of lines that can be added to a batch invoice.</td></ul><td><ul></td></tr>
+</table>
 
