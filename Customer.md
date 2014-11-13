@@ -3,7 +3,6 @@ Represent a customer account in the accountsIQ system.
 ## Customer
 
 `Customer members`
-
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
 <tr><td>AccountReferralID</td><td>String</td><td>Get/Set the supplier's referral identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
@@ -38,92 +37,32 @@ Represent a customer account in the accountsIQ system.
 <tr><td>DeliveryPhone</td><td>String</td><td>Get/Set the customer's delivery phone number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>    
 <tr><td>DeliveryPostCode</td><td>String</td><td>Get/Set the customer's delivery post code.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>DeliveryRouteID</td><td>String</td><td>Get/Set the customer's delivery route identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
-<tr><td>DepartmentID</td><td>String</td><td>Get/Set the customer's delivery route identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>  
- 
-DepartmentID String  Get/Set the customer's default department or tracking code identifier. This is used to tag transactions entered on the customer. This can be overwritten in the transaction entry screens. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-DiscountRate Decimal  Get/Set the customer's default discount rate. Cannot be negative.
-Is expressed in percents and as such cannot be >= 1.
- 
-EDICentralID String  Get/Set the customer's central EDI identifier. 
- Cannot be longer than 50 characters long.
- 
-Email String  Get/Set the customer's email address. Cannot be longer than 50 characters long.
- 
-Fax String  Get/Set the customer's fax nummber. Cannot be longer than 50 characters long.
- 
-GroupID String  Get/Set the customer's group identifier. Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-HeadOfficeAccountID String  Get/Set the customer head office account ID. If this is set, the customer must be a branch of the specified head office account. 
- Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-Hold Int16  Get/Set the customer on hold status: 
-
-0: not on hold
-1: on hold for orders
-2: on hold for orders and deliveries
-
-  
-InternationalBankAccountNumber String  Get/Set the customer's bank IBAN. 
- Cannot be longer than 50 characters long.
- 
-IsActive Boolean  Get/Set a flag indicating whether the customer is active or not. 
-  
-IsFranchise Boolean  Get/Set a flag indicating if the customer is a franchisee or not. This is only used for franchisee/ franchisor order to quote synchronisation. 
-  
-IsHeadOffice Boolean  Get/Set a flag indicating whether the customer is a head office account. If set, the customer will then elligible to be selected by a branch as its head office. 
-  
-LedgerType LedgerType  Get the LedgerType of the customer. For a customer this is always "Sales".  
-MobilePhone String  Get/Set the customer's mobile phone number. 
- Cannot be longer than 50 characters long.
- 
-Name String  Get/Set the customer's name. Cannot be longer than 50 characters long.
- 
-Notes String  Get/Set notes associated with the customer. 
- Cannot be longer than 4000 characters long.
- 
-PaymentMethodID String  Get/Set the customer's payment method identifier.  Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-Phone String  Get/Set the customer's phone nummber. Cannot be longer than 50 characters long.
- 
-PostCode String  Get/Set the customer's post code. Cannot be longer than 50 characters long.
- 
-PriceCategoryID String  Get/Set the customer's price category identifier. This will determine which set of prices apply to the customer on a stock item. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-PriceListID String  Get/Set the customer's price list identifier. This applies special pricing per customer based on quantity range and dates. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-PriorityID String  Get/Set the customer's priority identifier. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-RegionID String  Get/Set the customer's region identifier. 
- Cannot be longer than 50 characters long.
-Must be upper case.
- 
-ShipViaID String  Get/Set the customer's shipping via identifier.  Cannot be NULL.
-Cannot be empty.
-Cannot be longer than 50 characters long.
- 
-UseAccountTaxCode Boolean  Get/Set a flag indicating whether the customer default tax code will be used over item tax codes when creating new invoices/orders/quotes from the front end.   
-UseHeadOffice Boolean  Get/Set a flag indicating whether the customer uses the head office capabilities or not. 
-  
-VATExemptReference String  Get/Set the customer's tax exemption reference number. Cannot be longer than 50 characters long.
- 
-VATRegistrationNumber String  Get/Set the customer's Tax registration number. Cannot be longer than 50 characters long.
- 
-WebAddress String  Get/Set the customer's web site address. Cannot be longer than 50 characters long.
- 
-
- 
+<tr><td>DepartmentID</td><td>String</td><td>Get/Set the customer's default department or tracking code identifier. This is used to tag transactions entered on the customer. This can be overwritten in the transaction entry screens.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>  
+<tr><td>DiscountRate</td><td>Decimal</td><td> Get/Set the customer's default discount rate.</td><td><ul><li>Cannot be negative.</li><li>Is expressed in percents and as such cannot be >= 1.</li></ul></td></tr></td></tr>
+<tr><td>EDICentralID</td><td>String</td><td>Get/Set the customer's central EDI identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Email</td><td>String</td><td>Get/Set the customer's email address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Fax</td><td>String</td><td>Get/Set the customer's fax number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>GroupID</td><td>String</td><td>Get/Set the customer's group identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>HeadOfficeAccountID</td><td>String</td><td>Get/Set the customer head office account ID. If this is set, the customer must be a branch of the specified head office account.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>Hold</td><td>Int16</td><td>Get/Set the customer on hold status: <li>0: not on hold</li><li>1: on hold for orders</li><li>2: on hold for orders and deliveries</li></td><td><ul></ul></td></tr></td></tr>
+<tr><td>InternationalBankAccountNumber</td><td>String</td><td>Get/Set the customer's bank IBAN.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>IsActive</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer is active or not.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>IsFranchise</td><td>Boolean</td><td>Get/Set a flag indicating if the customer is a franchisee or not. This is only used for franchisee/ franchisor order to quote synchronisation.</td><td><ul></ul></td></tr></td></tr>
+<tr><td>IsHeadOffice</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer is a head office account. If set, the customer is then eligible to be selected by a branch as its head office.</td><td><ul></ul></td></tr></td></tr> 
+<tr><td>LedgerType</td><td>LedgerType</td><td>Get the LedgerType of the customer. For a customer this is always "Sales".</td><td><ul></ul></td></tr></td></tr> 
+<tr><td>MobilePhone</td><td>String</td><td>Get/Set the customer's mobile phone number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>   
+<tr><td>Name</td><td>String</td><td>Get/Set the customer's name.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>    
+<tr><td>Notes</td><td>String</td><td>Get/Set notes associated with the customer.</td><td><ul><li>Cannot be longer than 4000 characters long.</li></ul></td></tr></td></tr>    
+<tr><td>PaymentMethodID</td><td>String</td><td>Get/Set the customer's payment method identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
+<tr><td>Phone</td><td>String</td><td>Get/Set the customer's phone number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>   
+<tr><td>PostCode</td><td>String</td><td>Get/Set the customer's post code.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>   
+<tr><td>PriceCategoryID</td><td>String</td><td>Get/Set the customer's price category identifier. This will determine which set of prices apply to the customer on a stock item.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr> 
+<tr><td>PriceListID</td><td>String</td><td>Get/Set the customer's price list identifier. This applies special pricing per customer based on quantity range and dates.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>  
+<tr><td>PriorityID</td><td>String</td><td>Get/Set the customer's priority identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
+<tr><td>RegionID</td><td>String</td><td>Get/Set the customer's region identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>   
+<tr><td>ShipViaID</td><td>String</td><td>Get/Set the customer's shipping via identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer default tax code will be used over item tax codes when creating new invoices/orders/quotes from the front end.</td><td><ul></ul></td></tr></td></tr>  
+<tr><td>UseHeadOffice</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer uses the head office capabilities or not.</td><td><ul></ul></td></tr></td></tr>   
+<tr><td>VATExemptReference</td><td>String</td><td>Get/Set the customer's tax exemption reference number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>    
+<tr><td>VATRegistrationNumber</td><td>String</td><td>Get/Set the customer's Tax registration number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>WebAddress</td><td>String</td><td>Get/Set the customer's web site address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
