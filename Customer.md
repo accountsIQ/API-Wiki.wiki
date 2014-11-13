@@ -1,6 +1,7 @@
 Represent a customer account in the accountsIQ system. 
 ## Customer
 `Customer members`
+
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
 <tr><td>AccountReferralID</td><td>String</td><td>Get/Set the supplier's referral identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
@@ -64,3 +65,4 @@ Represent a customer account in the accountsIQ system.
 <tr><td>VATExemptReference</td><td>String</td><td>Get/Set the customer's tax exemption reference number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>    
 <tr><td>VATRegistrationNumber</td><td>String</td><td>Get/Set the customer's Tax registration number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>WebAddress</td><td>String</td><td>Get/Set the customer's web site address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+</table>
