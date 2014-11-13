@@ -2,8 +2,9 @@ Presentation of the AccountDefaults data structure. The corresponding customer/s
 
 ## AccountDefaults
 
+`AccountDefaults members`
+
 <table>
-<legend>AccountDefaults members</legend><br><br>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
 <tr><td>AccountGroupID</td><td>String</td><td>Get/Set default account group ID.</td><td><li>Cannot be more than 50 characters</td></tr>
 <tr><td>AreaID </td><td>String</td><td>Get/Set default account area ID.</td><td><li>Cannot be more than 50 characters.</td></tr>
