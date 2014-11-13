@@ -71,3 +71,4 @@ Represent a supplier account in the accountsIQ system.
 <tr><td>VATExemptReference</td><td>String</td><td>Get/Set the supplier's tax exemption reference number.</td><td><ul></ul><li>Cannot be longer than 50 characters long.</li></td></tr></td></tr>
 <tr><td>VATRegistrationNumber</td><td>String</td><td>Get/Set the supplier's Tax registration number.</td><td><ul></ul><li>Cannot be longer than 50 characters long.</li></td></tr></td></tr>  
 <tr><td>WebAddress</td><td>String</td><td>Get/Set the supplier's web site address.</td><td><ul></ul><li>Cannot be longer than 50 characters long.</li></td></tr></td></tr>
+</table>
