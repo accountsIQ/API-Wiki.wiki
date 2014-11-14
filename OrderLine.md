@@ -1,4 +1,4 @@
-Presentation of the OrderLine data structure. OrderLine belongs to an Order. 
+Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order`. 
 
 ## OrderLine
 
