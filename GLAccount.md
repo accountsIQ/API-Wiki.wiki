@@ -19,5 +19,5 @@ It represents a general ledger account in the accountsIQ system. It is used by a
 <tr><td>ReferenceGLAccountCode</td><td>String</td><td>Get/Set an account as being the reference GL account for the current account. Not mandatory.</td><td><ul><li>Cannot be null.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>  
 <tr><td>DepartmentID</td><td>String</td><td>Get/Set a default department for all transaction hitting the general ledger account. Not mandatory.</td><td><ul><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></td></tr>  
 <tr><td>ParentGLAccountCode</td><td>String</td><td>Get/Set a general account code as being the parent of the current account. Used with statistics. Not mandatory.</td><td><ul><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></td></tr>  
-<tr><td>Departmental</td><td>Boolean</td><td>Get/Set a flag indicating whether the general ledger account is departmental or not. If it is, all transactions hitting the account must carry a valid department identifier.</td><td><ul></td></tr>
+<tr><td>Departmental</td><td>Boolean</td><td>Get/Set a flag indicating whether the general ledger account is departmental or not. <br><br> If it is, all transactions hitting the account must carry a valid department identifier.</td><td><ul></td></tr>
 </table>
