@@ -54,34 +54,10 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>Phone</td><td>String</td><td>Get/Set the customer/supplier phone number.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr> 
 <tr><td>PostCode</td><td>String</td><td>Get/Set customer/supplier post code.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>  
 <tr><td>QuoteID</td><td>Nullable <br> Int 32</td><td>Get the quote unique identifier if the order has been created by promoting a quote. </td><td><ul></ul></td></tr> 
- 
- 
- 
-  
-QuoteNumber String  Get the quote number if the order has been created by promoting a quote. 
- Cannot be more than 50 characters
- 
-ShipmentViaID String  Get/Set the ship via unique identifier. 
- Cannot be more than 50 characters long.
- 
-Status OrderStatus  Get the order status: 
-
-Reserved: the order has just been created and has not been delivered yet. The stock quantities have been reserved on the corresponding items.
-
-PartiallyDelivered: the order has been partially delivered, some of it is still outstanding though.
-
-FullyDelivered: all stock has been delivered
-
-Complete: all deliveries have been invoiced
-
-Closed: the order was closed before reaching completion date.
-  
-TransferID Int32  Get the franchisor's sales quote id if the purchase order was transferred as a quote from a franchisee to a franchisor. 
-  
-TransferReference String  Get the transfer reference if the purchase order was transferred as a quote from a franchisee to a franchisor. 
-  
-UseAccountTaxCode Boolean  Get/Set a flag indiciating whether the customer/supplier chooses to use the tax code from itself rather than the ones coming from the stock items. This is only useful for interactive use, on the web service this does not do anything. 
- Cannot be null
- 
-
- 
+<tr><td>QuoteNumber</td><td>String</td><td>Get the quote number if the order has been created by promoting a quote.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
+<tr><td>ShipmentViaID</td><td>String</td><td>Get/Set the ship via unique identifier.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
+<tr><td>Status</td><td>OrderStatus</td><td>Get the order status: <br><br><li>Reserved: the order has just been created and has not been delivered yet. The stock quantities have been reserved on the corresponding items.<br><br><li>PartiallyDelivered: the order has been partially delivered, some of it is still outstanding though.<br><br><li>FullyDelivered: all stock has been delivered<br><br><li>Complete: all deliveries have been invoiced<br><br><li>Closed: the order was closed before reaching completion date.</td><td><ul></li></ul></td></tr>
+<tr><td>TransferID</td><td>Int32</td><td>Get the franchisor's Sales Quote ID if the purchase order was transferred as a quote from a franchisee to a franchisor.</td><td><ul></ul></td></tr>  
+<tr><td>TransferReference</td><td>String</td><td>Get the transfer reference if the purchase order was transferred as a quote from a franchisee to a franchisor.</td><td><ul></ul></td></tr> 
+<tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer/supplier chooses to use the tax code from itself rather than the ones coming from the stock items. This is only useful for interactive use, on the web service this does not do anything.</td><td><ul><li>Cannot be null</li></ul></td></tr>
+</table>
