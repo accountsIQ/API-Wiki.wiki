@@ -26,6 +26,8 @@ All properties are read-only.
 
 This class is returned by web service calls where a retrieving action is executed such as Load, GetList... 
 
+The following table presents the different properties available on class.
+
 `Note`:
 All properties are read-only.
 
