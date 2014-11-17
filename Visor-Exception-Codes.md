@@ -218,5 +218,4 @@ DISCOUNT_RATE_IS_NEGATIVE 0x20000 The discount rate cannot be negative.
 DISCOUNT_RATE_IS_100_PERCENT_OR_MORE 0x20001 The discount rate cannot be greater than or equal to 100% (i.e. cannot be >= 1). 
 EXCHANGE_RATE_IS_NEGATIVE_OR_ZERO 0x20002 The exchange rate cannot be negative or zero. 
 WS_INVALIDTOKEN 0x30000 Error: invalid or expired token. 
-
-
+</table>
