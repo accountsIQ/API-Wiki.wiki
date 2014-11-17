@@ -37,53 +37,23 @@ Presentation of the Invoice data structure. Invoices can be created for customer
 <tr><td>ExternalReference</td><td>String</td><td>Get/Set the Invoice external reference.</td><td>
 <li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></td></tr> 
 <tr><td>ForCollection</td><td>Boolean</td><td>Get/Set a flag indicating whether the Invoice is for collection or not.</td><td></td></tr>
-  
- 
- 
-
-  
-Hold Int16  Get/Set the hold status of the invoice. 
-
-Unknown List Class   
-InvoiceDate DateTime  Get/Set the invoice date. 
-  
-InvoiceID Int32  Get the Invoice unique identifier. 
- Cannot be neagtive or 0.
- 
-InvoiceNumber String  Get/Set the Invoice number. Used only if the customer/supplier does not use auto-numbering for Invoices. 
- Cannot be null
-Cannot be empty
-Cannot be more than 50 characters long
- 
-IsPrinted Boolean  Get a flag indicating whether the invoice has been printed or not. 
-  
-Ledger LedgerType  Get the Invoice ledger type: Sales or Purchases. 
-  
-Lines InvoiceLine[]  Get the array of lines of the Invoice. There is not limit to the amount of lines an Invoice can have. 
-  
-Notes String  Get/Set some notes on the Invoice. 
- Cannot be more than 250 characters long
- 
-OrderDate DateTime  Get/Set the order date. 
-  
-OrderID Nullable<Int32>  Get the Order unique identifier if the Invoice has been created by promoting a Order. 
-  
-OrderNumber String  Get the Order number if the Invoice has been created by promoting a Order. 
- Cannot be more than 50 characters
- 
-PaymentMethodID String  Get/Set the customer/supplier payment method. 
- Cannot be more than 50 characters
- 
-Phone String  Get/Set the customer/supplier phone number. 
- Cannot be more than 50 characters long
- 
-PostCode String  Get/Set customer/supplier post code. 
- Cannot be more tan 50 characters long.
- 
-ShipmentViaID String  Get/Set the ship via unique identifier. 
- Cannot be more than 50 characters long.
- 
-Status String  Get the Invoice status: Processed or Posted. A posted invoice is not editable. 
-  
-UseAccountTaxCode Boolean  Get/Set a flag indiciating whether the customer/supplier chooses to use the tax code from itself rather than the ones coming from the stock items. This is only useful for interactive use, on the web service this does not do anything. 
- Cannot be null
+<tr><td>Hold</td><td>Int16</td><td>Get/Set the hold status of the invoice. Unknown List Class</td><td></td></tr>  
+<tr><td>InvoiceDate</td><td>DateTime</td><td>Get/Set the invoice date.</td><td></td></tr> 
+<tr><td>InvoiceID</td><td>Int32</td><td>Get the Invoice unique identifier.</td><td>
+<li>Cannot be negative or 0</li></td></tr> 
+<tr><td>InvoiceNumber</td><td>String</td><td>Get/Set the Invoice number. Used only if the customer/supplier does not use auto-numbering for Invoices.</td><td>
+<li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></td></tr>  
+<tr><td>IsPrinted</td><td>Boolean</td><td>Get a flag indicating whether the invoice has been printed or not.</td><td></td></tr>  
+<tr><td>Ledger</td><td>LedgerType</td><td>Get the Invoice ledger type: Sales or Purchases.</td><td></td></tr> 
+<tr><td>Lines</td><td>InvoiceLine[]</td><td>Get the array of lines of the Invoice. There is no limit to the amount of lines an Invoice can have.</td><td></td></tr> 
+<tr><td>Notes</td><td>String</td><td>Get/Set some notes on the Invoice.</td><td><li>Cannot be more than 250 characters long</li></td></tr> 
+<tr><td>OrderDate</td><td>DateTime</td><td>Get/Set the order date.</td><td></td></tr>  
+<tr><td>OrderID</td><td>Nullable <br> Int32</td><td>Get the Order unique identifier if the Invoice has been created by promoting an Order.</td><td></td></tr> 
+<tr><td>OrderNumber</td><td>String</td><td>Get the Order number if the Invoice has been created by promoting an Order.</td><td><li>Cannot be more than 50 characters</li></td></tr> 
+<tr><td>PaymentMethodID</td><td>String</td><td>Get/Set the customer/supplier payment method.</td><td><li>Cannot be more than 50 characters</li></td></tr>
+<tr><td>Phone</td><td>String</td><td>Get/Set the customer/supplier phone number.</td><td><li>Cannot be more than 50 characters long</li></td></tr> 
+<tr><td>PostCode</td><td>String</td><td>Get/Set customer/supplier post code.</td><td><li>Cannot be more than 50 characters long</li></td></tr> 
+<tr><td>ShipmentViaID</td><td>String</td><td>Get/Set the ship via unique identifier.</td><td><li>Cannot be more than 50 characters long</li></td></tr> 
+<tr><td>Status</td><td>String</td><td>Get the Invoice status: Processed or Posted. A posted invoice is not editable.</td><td></td></tr> 
+<tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer/supplier chooses to use the tax code from itself rather than the ones coming from the stock items. This is only useful for interactive use, on the web service this does not do anything.</td><td><li>Cannot be null</li></td></tr>
+</table>
