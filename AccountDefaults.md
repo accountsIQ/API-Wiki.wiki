@@ -1,4 +1,4 @@
-Presentation of the AccountDefaults data structure. The corresponding customer/supplier defaults need to be set before new customer/supplier can be created
+Presentation of the `AccountDefaults` data structure. The corresponding `customer/supplier` defaults need to be set before new `customer/supplier` can be created.
 
 ## AccountDefaults
 
