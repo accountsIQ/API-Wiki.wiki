@@ -14,3 +14,4 @@ Departments or Tracking Codes are used to tag transactions entered in the system
 <tr><td>AnalysisCode5</td><td>String</td><td>Get or Set the value of the fifth analysis group linked to the Department.</td><td><ul></ul></td></tr>    
 <tr><td>AnalysisCode6</td><td>String</td><td>Get or Set the value of the sixth analysis group linked to the Department.</td><td><ul></ul></td></tr>  
 <tr><td>IsActive</td><td>Boolean</td><td>Get or Set a flag indicating whether the department is active or not. Inactive departments do not appear in transaction coding screen lookups.</td><td><ul></ul></td></tr>
+</table>
