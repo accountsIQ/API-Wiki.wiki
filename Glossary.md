@@ -73,35 +73,35 @@ A retrospective ageing is an ageing report that enables the user to see the syst
 A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z
 
 
-R
+**R**<br><br>
 **Restrospective Ageing**
-A retrospective ageing is an ageing report that enables the user to see the system in the same state as it was back at a given date: transaction appear or not according to their date and allocation are present or abstent according to their date. 
+<br><br> A retrospective ageing is an ageing report that enables the user to see the system in the same state as it was back at a given date: transaction appear or not according to their date and allocation are present or abstent according to their date. 
 
-T
+**T**<br><br>
 **Transaction Types**
-The following transaction types exist in the accountsIQ system: 
+<br><br>The following transaction types exist in the accountsIQ system: 
 
-• SI: Sales Invoice
-• SN: Sales Credit Note
-• SC: Sales Credit Journal
-• SD: Sales Debit Journal
-• SR: Sales Receipt
-• SP: Sales Payment (Refund)
-• SX: Sales Currency Fluctuation
-• DS: Sales Discount
-• PI: Purchases Invoice
-• PN: Purchases Credit Note
-• PC: Purchases Credit Journal
-• PD: Purchases Debit Journal
-• PR: Purchases Receipt
-• PP: Purchases Payment (Refund)
-• PX: Purchases Currency Fluctuation
-• DP: Purchases Discount
-• BP: Bank Payment
-• BR: Bank Receipt
-• BC: Bank Credit Journal
-• BD: Bank Debit Journal
-• GC/GD: General Journal
-• GA: Accrual
-• GP: Prepayment
-• ST: Stock Transfer
+• SI: Sales Invoice<br />
+• SN: Sales Credit Note<br />
+• SC: Sales Credit Journal<br />
+• SD: Sales Debit Journal<br />
+• SR: Sales Receipt<br />
+• SP: Sales Payment (Refund)<br />
+• SX: Sales Currency Fluctuation<br />
+• DS: Sales Discount<br />
+• PI: Purchases Invoice<br />
+• PN: Purchases Credit Note<br />
+• PC: Purchases Credit Journal<br />
+• PD: Purchases Debit Journal<br />
+• PR: Purchases Receipt<br />
+• PP: Purchases Payment (Refund)<br />
+• PX: Purchases Currency Fluctuation<br />
+• DP: Purchases Discount<br />
+• BP: Bank Payment<br />
+• BR: Bank Receipt<br />
+• BC: Bank Credit Journal<br />
+• BD: Bank Debit Journal<br />
+• GC/GD: General Journal<br />
+• GA: Accrual<br />
+• GP: Prepayment<br />
+• ST: Stock Transfer<br />
