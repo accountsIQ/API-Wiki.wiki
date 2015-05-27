@@ -8,8 +8,14 @@
 <tr><td>journal</td><td>String</td><td>The general journal to post into the entity.</td>
 </table>
 
+The overall value of the transaction must be 0. This means that it requires at least two lines balancing each other out.
+
+In each line, either a signed amount should be entered (Line1 = +100, Line2=-100) or a positive Credit/Debit should be entered (Line1 Credit = 100, Line2 Debit = 100).
+
 ## Example
 ### `C#`
+
+
 
 ```c#
 Integration ws = new Integration();
@@ -21,15 +27,8 @@ if( auth != null )
       {
           ExternalReference = "TEST",
           InternalReference = "T000012",
-          TransactionDate = DateTime.Now.AddDays( 2.0 ),
-          Lines = new GeneralJournalLine[]
-          {
-              new GeneralJournalLine { GLAccountCode = "1000", Amount = 100.0M, Description = "Description" }
-          }
+          TransactionDate = DateTime.Now.AddDays( 2.0 )
       };
-
-      WSResultStatus status = ws.CreateGeneralJournal( auth, journal );
-      Assert.AreEqual( OperationStatus.Failure, status.Status );
 
       journal.Lines = new GeneralJournalLine[] 
       { 
@@ -52,18 +51,10 @@ If (Not Me.auth Is Nothing) Then
   journal.ExternalReference = "TEST"
   journal.InternalReference = "T000012"
   journal.TransactionDate = DateTime.Now.AddDays(2)
-  Dim lines As GeneralJournalLine() = New GeneralJournalLine(1  - 1) {}
-  Dim line As New GeneralJournalLine
-  line.GLAccountCode = "1000"
-  line.Amount = 100.0
-  line.Description = "Description"
-  lines(0) = line
-  journal.Lines = lines
+  Dim lines As GeneralJournalLine() = New GeneralJournalLine(0) {}
   Dim journal As GeneralJournal = journal
-  Dim status As WSResultStatus = Me.ws.CreateGeneralJournal(Me.auth, journal)
-  Assert.AreEqual(Of OperationStatus)(OperationStatus.Failure, status.Status)
 
-  lines = New GeneralJournalLine(2  - 1) {}
+  lines = New GeneralJournalLine(2) {}
   line = New GeneralJournalLine
   line.GLAccountCode = "1000"
   line.Amount = 100.0
