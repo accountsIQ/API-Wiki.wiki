@@ -10,7 +10,7 @@
 
 The overall value of the transaction must be 0. This means that it requires at least two lines balancing each other out.
 
-In each line, either a signed amount should be entered (Line1 = +100, Line2=-100) or a positive Credit/Debit should be entered (Line1 Credit = 100, Line2 Debit = 100).
+In each line, either a signed amount should be entered (`Line1 = +100, Line2=-100`) or a positive Credit/Debit should be entered (`Line1 Credit = 100, Line2 Debit = 100`).
 
 ## Example
 ### `C#`
