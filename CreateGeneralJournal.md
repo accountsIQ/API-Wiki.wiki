@@ -4,7 +4,7 @@
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>token</td><td>GeneralJournal</td><td>The session token retrieved during authentication.</td>
+<tr><td>token</td><td>[[GeneralJournal]]</td><td>The session token retrieved during authentication.</td>
 <tr><td>journal</td><td>String</td><td>The general journal to post into the entity.</td>
 </table>
 
@@ -75,4 +75,5 @@ End If
 ## See Also
 
 * [[GeneralJournal]]
+* [[GeneralJournalLine]]
 * [[WSResultStatus]]
