@@ -17,3 +17,7 @@ Sales batch invoice structure. Posts one invoice per invoice line.
 <tr><td>InvoiceDate</td><td>DateTime</td><td>Get/Set the invoice date.</td></ul><td><ul></td></tr>
 <tr><td>Lines</td><td>BatchSalesInvoiceLine</td><td>Get the array of lines making up the batch invoice. <br><br> The lines have to be from the same customer. <br><br> There is no limit to the number of lines that can be added to a batch invoice.</td></ul><td><ul></td></tr>
 </table>
+
+## See Also
+Concepts
+* [[BatchSalesInvoiceLine]]
