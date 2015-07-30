@@ -66,3 +66,9 @@ if (auth != null)
   Assert.AreEqual(-100M, trRes.Result.Lines.Where(x => x.GLAccountCode == "1000").First().Amount);
 }
 ```
+
+
+## See Also
+
+* [[WSResultStatus]]
+* [[WSSundryReceiptPayment]]
