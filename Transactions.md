@@ -16,3 +16,4 @@
 * [[SavePurchasePaymentGetBackTransactionID]]
 * [[SaveSalesReceipt]]
 * [[SaveSalesReceiptGetBackTransactionID]]
+* [[SaveSundryReceiptPaymentsGetBackTransactionIDs]]
