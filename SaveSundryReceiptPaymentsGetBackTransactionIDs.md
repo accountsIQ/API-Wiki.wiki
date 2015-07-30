@@ -1,4 +1,5 @@
-The `SaveSundryReceiptPaymentsGetBackTransactionIDs` function creates a sundry receipt or payment in an Entity for the indicated bank. It will creates a movement between the bank and the specified GL account. 
+The `SaveSundryReceiptPaymentsGetBackTransactionIDs` function creates a sundry receipt or payment in an Entity for the indicated bank. It will creates a movement between the bank and the specified GL account.
+ 
 It is possible to send both receipts and payments at the same time. The value of the transaction is what is going to decide whether the transaction is a sundry receipt or a sundry payment.
 
 ## Declaration
