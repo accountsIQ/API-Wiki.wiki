@@ -23,21 +23,22 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if( auth != null )
 {
-            var res = ws.GetAllocationsBetween(auth, "Sales", DateTime.Now.AddDays(-5), DateTime.Now, "A", "E");
-            Assert.NotNull(res.Result);
+    var res = ws.GetAllocationsBetween(auth, "Sales", DateTime.Now.AddDays(-5), DateTime.Now, "A", "E");
+    Assert.NotNull(res.Result);
 
-            foreach(var customerInfo in result.Result) 
+    foreach(var customerInfo in result.Result) 
+    {
+        Console.WriteLine("For customer: " + customerInfo.AccountCode);
+        foreach(var transactionInfo in customerInfo.Allocations)
+        {
+            foreach(var allocationInfo in transactionInfo.AllocationEntries)
             {
-                        Console.WriteLine("For customer: " + customerInfo.AccountCode);
-                        foreach(var transactionInfo in customerInfo.Allocations)
-                        {
-                                    foreach(var allocationInfo in transactionInfo.AllocationEntries)
-                                    {
-                                                Console.WriteLine(String.Format("{0} was allocated from {1}-{2} to {3}-{4}", allocationInfo.AllocationAmount, allocationInfo.AllocatedToTransactionType, allocationInfo.AllocatedToExternalReference, transactionInfo.TransactionType, transactionInfo.ExternalReference));
-                                    }
-                        }
+                Console.WriteLine(String.Format("{0} was allocated from {1}-{2} to {3}-{4}", allocationInfo.AllocationAmount, allocationInfo.AllocatedToTransactionType, allocationInfo.AllocatedToExternalReference, transactionInfo.TransactionType, transactionInfo.ExternalReference));
             }
+        }
+    }
 }
+```
 
 ## See Also
 
