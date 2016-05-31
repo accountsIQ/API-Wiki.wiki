@@ -5,6 +5,7 @@
 * [[CreateBatchSalesCreditNote]]
 * [[CreateBatchSalesInvoice]]
 * [[CreateGeneralJournal]]
+* [[GetAccountsWithTransactionsCreatedBetween]]
 * [[GetTransaction]]
 * [[PostCreditNote]]
 * [[PostCreditNotesGetBackTransactionIDs]]
