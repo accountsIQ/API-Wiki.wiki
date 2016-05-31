@@ -37,3 +37,4 @@
 * [[Tax]]
 * [[Transaction]]
 * [[TransactionLine]]
+* [[WSAllocationSummaryDTO]]
