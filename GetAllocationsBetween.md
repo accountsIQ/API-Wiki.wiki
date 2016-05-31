@@ -23,6 +23,8 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if( auth != null )
 {
+    // This fetches allocations records for the last five days, for any customer whose code starts
+    // between A and E.
     var res = ws.GetAllocationsBetween(auth, "Sales", DateTime.Now.AddDays(-5), DateTime.Now, "A", "E");
     Assert.NotNull(res.Result);
 
