@@ -11,6 +11,7 @@ This section contains all the defaults and code maintenance related APIs
  * [[GetCreditTermList]]
  * [[GetCurrencyExchangeRate]]
  * [[GetCurrencyList]]
+ * [[GetCurrencies]]
  * [[GetDeliveryRouteList]]
  * [[GetDepartmentList]]
  * [[GetGLAccountList]]
