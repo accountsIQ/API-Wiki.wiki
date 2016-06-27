@@ -39,6 +39,7 @@ if (auth != null)
       // Examine ErrorCode to get more information on the failure
   }
 }
+```
 
 ## See Also
 
