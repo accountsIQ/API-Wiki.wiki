@@ -1,3 +1,7 @@
+**__NOTE__**: *This method is still available but obsolete. Please use [GetCurrencies](https://github.com/accountsIQ/API-Wiki/wiki/GetCurrencies) instead.*
+
+---
+
 The `GetCurrencyList` function retrieves the list of available currency codes. 
 
 ## Declaration
