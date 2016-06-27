@@ -5,7 +5,7 @@ The `GetCurrencies` function retrieves the list of available currencies, includi
 ### `C#`
 
 ```c#
-public WSResult2<String[]> GetCurrencyList(String token)
+public WSResult2<WSCurrency[]> GetCurrencies(String token)
 ``` 
 
 ## Parameter List
