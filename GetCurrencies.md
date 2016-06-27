@@ -39,25 +39,7 @@ if (auth != null)
       // Examine ErrorCode to get more information on the failure
   }
 }
-``` 
-### `Visual Basic`
 
-```vb
-Dim ws As New Integration
-
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
-If (Not Me.auth Is Nothing) Then
-  Dim currencies As WSResult2OfArrayOfString = Me.ws.GetCurrencyList(Me.auth)
-  If (currencies.Status = OperationStatus.Success) Then
-      Dim currencyCode As String
-      For Each currencyCode In currencies.Result
-        ' Do something with each currency code
-      Next
-  Else
-    ' Examine ErrorCode to get more information on the failure
-  End If
-End If
-```
 ## See Also
 
-* [[WSResultStatus]]
+* [[WSCurrency]]
