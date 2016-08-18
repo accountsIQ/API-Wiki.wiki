@@ -5,6 +5,7 @@
 * [[GetCreditNote]]
 * [[GetCreditNotesByCustomerCode]]
 * [[GetCreditNotesByExternalReference]]
+* [[GetDebitNotesBySupplierCode]]
 * [[GetInactiveStockItemList]]
 * [[GetInvoice]]
 * [[GetInvoicesByCustomerCode]]
