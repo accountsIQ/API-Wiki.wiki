@@ -8,7 +8,7 @@ The `GetTransactionsByExternalReference` method returns a the list of transactio
 <tr><td>query</td><td>WSGetTransactionsByExternalReferenceQuery</td><td>This contains the filter and details of your query.</td></tr>
 </table>
 
-The query itself follows this structure `WSAccountActivitySummary` with the following members:
+The query itself follows this structure `WSGetTransactionsByExternalReferenceQuery` with the following members:
 
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Mandatory</th></tr>
