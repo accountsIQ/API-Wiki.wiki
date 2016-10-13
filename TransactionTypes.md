@@ -19,3 +19,14 @@ The list of available transaction types and their meaning:
 <tr><td>Bank Transfer</td><td>BC or BD</td><td>A bank transfer records a transfer of money between two banks.<br /><br /> There may be up to three currencies involved: each bank's currency and the system currency.</td></tr>
 <tr><td>Bank Journal</td><td>BC or BD</td><td>A bank journal moves money in/out of the bank and in/out of a GL account. It is usually used to make corrections/adjustments to a bank balance.<br /><br /> There may be two currencies involved: the bank currency and the system currency.</td></tr>
 </table>
+
+## Sales Transactions
+
+<table>
+<tr><th>Name</th><th>Short Representation</th><th>Description</th></tr>
+<tr><td>Sales Invoice</td><td>SI</td><td>A sales invoice is recorded between a customer and the company. The invoice can be a product invoice that was processed and then posted or a batch invoice that was directly posted. It increases the debt , net sale and vat liability.<br/><br/>There may be two currencies involved: the customer's currency and the system base currency.</td></tr>
+<tr><td>Sales Credit Note</td><td>SN</td><td>A sales credit note is used to make a correction for an existing invoice. It is the opposite from a sales invoice.<br/><br/>There may be two currencies involved: the customer's currency and the system base currency.</td></tr>
+<tr><td>Sales Receipt</td><td>SR</td><td>A sales receipt records the reception of money from a customer into one of the system bank. It decreases the debt and increases the bank balance.<br/><br/>There may be three currencies involved: the customer's currency, the bank currency and the system base currency.</td></tr>
+<tr><td>Sales Refund</td><td>SP</td><td>A an automatic sales refund is created by reversing a sales receipt in the system. It increases the debt and decreases the bank balance.<br/><br/>There may be three currencies involved: the customer's currency, the bank currency and the system base currency.</td></tr>
+<tr><td>Sales Journal</td><td>SC or SD</td><td>A sales journal is used to make a correction against a customer account. It can increase or decrease the debt and increase or decrease the balance against some other(s) GL account(s).</td></tr>
+</table>
