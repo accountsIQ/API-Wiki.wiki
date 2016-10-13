@@ -30,3 +30,15 @@ The list of available transaction types and their meaning:
 <tr><td>Sales Refund</td><td>SP</td><td>A an automatic sales refund is created by reversing a sales receipt in the system. It increases the debt and decreases the bank balance.<br/><br/>There may be three currencies involved: the customer's currency, the bank currency and the system base currency.</td></tr>
 <tr><td>Sales Journal</td><td>SC or SD</td><td>A sales journal is used to make a correction against a customer account. It can increase or decrease the debt and increase or decrease the balance against some other(s) GL account(s).</td></tr>
 </table>
+
+
+## Purchases Transactions
+
+<table>
+<tr><th>Name</th><th>Short Representation</th><th>Description</th></tr>
+<tr><td>Purchases Invoice</td><td>PI</td><td>A Purchases invoice is recorded between a supplier and the company. The invoice can be a product invoice that was processed and then posted or a batch invoice that was directly posted. It decreases the credit , net sale and vat liability.<br/><br/>There may be two currencies involved: the supplier's currency and the system base currency.</td></tr>
+<tr><td>Purchases Debit Note</td><td>PN</td><td>A Purchases Debit note is used to make a correction for an existing invoice. It is the opposite from a Purchases invoice.<br/><br/>There may be two currencies involved: the supplier's currency and the system base currency.</td></tr>
+<tr><td>Purchases Payment</td><td>PP</td><td>A Purchases Payment records the reception of money from a supplier into one of the system bank. It increases the credit and decreases the bank balance.<br/><br/>There may be three currencies involved: the supplier's currency, the bank currency and the system base currency.</td></tr>
+<tr><td>Purchases Refund</td><td>PR</td><td>A an automatic Purchases refund is created by reversing a Purchases Payment in the system. It decreases the credit and increases the bank balance.<br/><br/>There may be three currencies involved: the supplier's currency, the bank currency and the system base currency.</td></tr>
+<tr><td>Purchases Journal</td><td>PC or PD</td><td>A Purchases journal is used to make a correction against a supplier account. It can decrease or increase the credit and decrease or increase the balance against some other(s) GL account(s).</td></tr>
+</table>
