@@ -39,3 +39,4 @@
 * [[TransactionLine]]
 * [[WSAccountActivitySummary]]
 * [[WSAllocationSummaryDTO]]
+* [[WSTransactionSummary]]
