@@ -8,6 +8,7 @@
 * [[GetAccountsWithTransactionsCreatedBetween]]
 * [[GetAllocationsBetween]]
 * [[GetTransaction]]
+* [[GetTransactionsByExternalReference]]
 * [[PostCreditNote]]
 * [[PostCreditNotesGetBackTransactionIDs]]
 * [[PostInvoice]]
