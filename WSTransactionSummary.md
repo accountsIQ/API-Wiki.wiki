@@ -9,7 +9,7 @@ This structure represents a transaction.
 <tr><td>AccountID</td><td>Int32</td><td>The unique account ID (customer or supplier) if any, otherwise 0</td></tr>
 <tr><td>AccountCode</td><td>String</td><td>The customer or supplier code, if any.</td></tr>
 <tr><td>Ledger</td><td>LedgerType</td><td>Sales|Purchases|Null. Sales indicates a customer, Purchases a supplier.</td></tr>
-<tr><td>TransactionType</td><td>String</td>Type of the transaction. Please see [[TransactionTypes]] for the list of short names.</td></tr>
+<tr><td>TransactionType</td><td>String</td><td>Type of the transaction. Please see [[TransactionTypes]] for the list of short names.</td></tr>
 <tr><td>TransactionID</td><td>Int32</td><td>Unique transaction identifier</td></tr>
 <tr><td>IsBatchInvoiceOrNote</td><td>Boolean</td><td>True if the transaction is a sales/purchases batch invoice/credit note.</td></tr>
 <tr><td>InvoiceID</td><td>Int32</td><td>Set to the product invoice/note unique ID if the transaction is the result of a product invoice/credit note posting. Otherwise 0.</td></tr>
