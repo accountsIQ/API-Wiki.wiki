@@ -8,6 +8,7 @@ This section contains all the defaults and code maintenance related APIs
  * [[CheckStockItemDefaultsValidity]]
  * [[GetBankDefaults]]
  * [[GetBankList]]
+ * [[GetCompanyInformation]]
  * [[GetCreditTermList]]
  * [[GetCurrencyExchangeRate]]
  * [[GetCurrencyList]]
