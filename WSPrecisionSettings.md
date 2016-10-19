@@ -2,7 +2,7 @@ This structure represents the precision settings as set on the company.
 
 ## WSPrecisionSettings
 
-`WSPrecisionSettingsmembers`
+`WSPrecisionSettings members`
 
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th></tr>
