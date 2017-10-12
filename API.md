@@ -11,3 +11,4 @@ If help is required, please check first the [[FAQ]]. If this was not of any usef
  * [[Defaults and Code Maintenance]]
  * [[Stock, Order and Invoice Processing]]
  * [[Transactions]]
+ * [[Reporting]]
