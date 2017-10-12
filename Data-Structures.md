@@ -40,3 +40,4 @@
 * [[WSAccountActivitySummary]]
 * [[WSAllocationSummaryDTO]]
 * [[WSTransactionSummary]]
+* [[WSTrialBalance]]
