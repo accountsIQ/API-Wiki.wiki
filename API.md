@@ -8,6 +8,7 @@ If help is required, please check first the [[FAQ]]. If this was not of any usef
 ## API sections
 
  * [[Customer and Supplier Accounts]]
+ * [[Banks]]
  * [[Defaults and Code Maintenance]]
  * [[Stock, Order and Invoice Processing]]
  * [[Transactions]]
