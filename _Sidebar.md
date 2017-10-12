@@ -5,6 +5,7 @@
   * [[Defaults and Code Maintenance]]
   * [[Stock, Order and Invoice Processing]]
   * [[Transactions]]
+  * [[Reporting]]
  * [[Data Structures]]
  * [[Visor Exception Codes]]
  * [[FAQ]]
