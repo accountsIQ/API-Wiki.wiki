@@ -1,6 +1,7 @@
 [[accountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
 
  * [[API]]
+  * [[Banks]]
   * [[Customer and Supplier Accounts]]
   * [[Defaults and Code Maintenance]]
   * [[Stock, Order and Invoice Processing]]
