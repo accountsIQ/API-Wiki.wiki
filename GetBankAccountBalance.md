@@ -19,7 +19,7 @@ Public Function GetBankAccountBalance(ByVal token As String, ByVal bankGlAccount
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>bankGlAccountCode</td><td>String</td><td>The GL Account code associated with the given bank.</td></tr>
+<tr><td>GLAccountCode</td><td>String</td><td>The GL Account code associated with the given bank.</td></tr>
 <tr><td>pointInTime</td><td>DateTime</td><td>The date at which the balance should be retrieved.</td></tr>
 </table>
 
