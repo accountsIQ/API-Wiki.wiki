@@ -11,6 +11,7 @@
 * [[GetInvoicesByCustomerCode]]
 * [[GetInvoicesByExternalReference]]
 * [[GetInvoicesBySupplierCode]]
+* [[GetInvoicesBy]]
 * [[GetInvoiceFromOrder]]
 * [[GetItemGroupList]]
 * [[GetNewDeliveryLine]]
