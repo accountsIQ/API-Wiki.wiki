@@ -56,4 +56,4 @@ if( auth != null )
 
 ## See Also
 
-* [[WSResult2OfArrayOfInvoice]]
+* [[WSResultStatus]]
