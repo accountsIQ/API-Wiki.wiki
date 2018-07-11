@@ -56,4 +56,5 @@ if( auth != null )
 
 ## See Also
 
+* [[Invoice]]
 * [[WSResultStatus]]
