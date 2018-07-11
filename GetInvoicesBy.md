@@ -46,7 +46,7 @@ if( auth != null )
 
       if( invoices.Status == OperationStatus.Success )
       {
-            Console.WriteLine(String.Format("Found {0} invoices", invoices.Result));
+            Console.WriteLine(String.Format("Found {0} invoices", invoices.Result.Count));
             foreach(var invoice in invoices.Result)
             {
                   Console.WriteLine(String.Format("Invoice [{0}] {1} on the {2} for {3}:", invoice.InvoiceID, invoice.AccountCode, invoice.CreationDate, invoice.GrossAmount));
