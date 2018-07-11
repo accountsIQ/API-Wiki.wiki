@@ -1,0 +1,59 @@
+The `GetInvoicesBy` method returns a the list of invoices which match the query parameter supplied.
+
+## Parameter List
+
+<table>
+<tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
+<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>query</td><td>WSGetInvoicesByQuery</td><td>This contains the filter and details of your query.</td></tr>
+</table>
+
+The query itself follows this structure `WSGetInvoicesByQuery` with the following members:
+
+<table>
+<tr><th>Name </th><th>Type</th><th>Description</th><th>Mandatory</th></tr>
+<tr><td>FromDate</td><td>DateTime</td><td>Any transaction must have a date after to this date if given (inclusive).</td><td>No</td></tr>
+<tr><td>ToDate</td><td>DateTime</td><td>Any transaction must have a date after to this date if given (inclusive).</td><td>No</td></tr>
+<tr><td>CreationFromDate</td><td>DateTime</td><td>Any invoice created after this date(inclusive).</td><td>No</td></tr>
+<tr><td>CreationToDate</td><td>DateTime</td><td>Any invoice created before this date(inclusive).</td><td>No</td></tr>
+<tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to transactions with a type in the provided list. "PI", "PN", "SI", "SN"</td><td>No</td></tr>
+<tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to invoices linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
+<tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to invoices having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
+<tr><td>Status</td><td>String[]</td><td>Limits the result set to invoices having the status required, i.e. "Posted"</td><td>No</td></tr>
+</table>
+
+
+## Example
+### `C#`
+
+Here is an example of a system requesting all invoices created between the 1st of September 2014 and the 20th of September 2014 with status "Posted:
+
+```c#
+Integration ws = new Integration();
+
+String auth = ws.Login(entityID, partnerKey, userKey);
+if( auth != null )
+{
+      var query = new WSGetInvoicesByQuery()
+      {
+            Status = "Posted",
+            FromDate = DateTime.Parse("2014-09-1"),
+            ToDate = DateTime.Parse("2014-09-20")
+      };
+      var invoices = ws.GetInvoicesBy(auth, query);
+
+      if( invoices.Status == OperationStatus.Success )
+      {
+            Console.WriteLine(String.Format("Found {0} invoices", invoices.Result));
+            foreach(var invoice in invoices.Result)
+            {
+                  Console.WriteLine(String.Format("Invoice [{0}] {1} on the {2} for {3}:", invoice.InvoiceID, invoice.AccountCode, invoice.CreationDate, invoice.GrossAmount));
+
+            }
+      }
+}
+```
+
+## See Also
+
+* [[WSResult2OfArrayOfInvoice]]
