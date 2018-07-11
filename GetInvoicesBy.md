@@ -14,11 +14,13 @@ The query itself follows this structure `WSGetInvoicesByQuery` with the followin
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Mandatory</th></tr>
 <tr><td>FromDate</td><td>DateTime</td><td>Any invoice must have a date after to this date if given (inclusive).</td><td>No</td></tr>
 <tr><td>ToDate</td><td>DateTime</td><td>Any invoice must have a date after to this date if given (inclusive).</td><td>No</td></tr>
-<tr><td>CreationFromDate</td><td>DateTime</td><td>Any invoice created after this date(inclusive).</td><td>No</td></tr>
-<tr><td>CreationToDate</td><td>DateTime</td><td>Any invoice created before this date(inclusive).</td><td>No</td></tr>
+<tr><td>FromCreationDate</td><td>DateTime</td><td>Any invoice created after this date(inclusive).</td><td>No</td></tr>
+<tr><td>ToCreationDate</td><td>DateTime</td><td>Any invoice created before this date(inclusive).</td><td>No</td></tr>
+<tr><td>Skip</td><td>int</td><td>Number of records to skip</td><td>No</td></tr>
 <tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to invoices with a type in the provided list. "PI", "PN", "SI", "SN"</td><td>No</td></tr>
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to invoices linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
 <tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to invoices having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
+<tr><td>InvoiceIDsFilter</td><td>Int32[]</td><td>Limits the result set to invoices with the IDs.</td><td>No</td></tr>
 <tr><td>Status</td><td>String[]</td><td>Limits the result set to invoices having the status required, i.e. "Posted"</td><td>No</td></tr>
 </table>
 
