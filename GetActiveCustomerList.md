@@ -1,4 +1,4 @@
-The `GetActiveCustomerList` function retrieves a list of arrays containing the code and name of active customers from an entity. 
+The `GetActiveCustomerList` function retrieves a list of arrays containing the active customers from an entity. 
 
 ## Declaration
 
