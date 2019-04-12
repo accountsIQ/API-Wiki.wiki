@@ -19,9 +19,9 @@ The following sample shows how to configure you login request:
 `);`
 
 `$params = array(`
-                `'soap_version'=>SOAP_1_2,`
+                `'soap_version'=>SOAP_1_1,`
                 `'exceptions'=>true,`
-                `'trace'=>1,`
+                `'trace'=>0,`
                 `'cache_wsdl'=>WSDL_CACHE_NONE,`
                 `'stream_context' => stream_context_create($opts)`
         `);`
