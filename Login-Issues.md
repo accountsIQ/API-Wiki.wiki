@@ -18,7 +18,7 @@ The following sample shows how to configure you login request:
 )`
 `);`
 
-`// SOAP 1.2 client`
+
 `$params = array(`
                 `'soap_version'=>SOAP_1_2,`
                 `'exceptions'=>true,`
@@ -26,6 +26,7 @@ The following sample shows how to configure you login request:
                 `'cache_wsdl'=>WSDL_CACHE_NONE,`
                 `'stream_context' => stream_context_create($opts)`
         `);`
+
 
 `$client = new SoapClient($wsdlUrl, $params);`
 
