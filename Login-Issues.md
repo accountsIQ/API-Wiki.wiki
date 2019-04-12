@@ -11,7 +11,11 @@ The following sample shows how to configure you login request:
 `$wsdlUrl = "https://hostacct.com/system/dashboard/integration/integration_1_1.asmx?wsdl";`
 
 `$opts = array(`
-    `'ssl' => array( "verify_peer"=>true, "verify_peer_name"=>true,'crypto_method' => STREAM_CRYPTO_METHOD_TLS_CLIENT)`
+    `'ssl' => array( 
+"verify_peer"=>true, 
+"verify_peer_name"=>true,
+"crypto_method" => STREAM_CRYPTO_METHOD_TLS_CLIENT
+)`
 `);`
 
 `// SOAP 1.2 client`
