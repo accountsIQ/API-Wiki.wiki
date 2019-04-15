@@ -36,25 +36,25 @@ WSBudgetOptions
 ````
 
 ### AccountSelection 
-(the accounts you wish to retrieve: All | PnL | Selected)
+The accounts you wish to retrieve: All | PnL | Selected
 
 ### Prepopulate
-(whether historical data values should be used as the data source)
+Whether historical data values should be used as the data source.
 
 ### Year
-(Year you wish to use for data pre-population)
+Year you wish to use for data pre-population.
 
 ### IncludeBICode
-(whether BI codes should be retrieved)
+Whether BI codes should be retrieved.
 
 ### IncludeZeroMovement
-(whether accounts with 0 values should be retrieved)
+Whether accounts with 0 values should be retrieved.
 
 ### SelectedCategoryIds 
-(array of category IDs that is used when AccountSelection.Selected is set)
+An array of category IDs for which you wish to retrieve accounts. It is used when AccountSelection.Selected is set.
 
 ### ValueSelection 
-(one of amt | bud | revbud)
+The type of the value to prepopulate: amt | bud | revbud
 
 
 ## Example
