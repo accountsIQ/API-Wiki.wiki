@@ -13,3 +13,4 @@ If help is required, please check first the [[FAQ]]. If this was not of any usef
  * [[Stock, Order and Invoice Processing]]
  * [[Transactions]]
  * [[Reporting]]
+ * [[Budgeting]]
