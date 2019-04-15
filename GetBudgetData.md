@@ -1,17 +1,17 @@
-The `GetBudgetData` function returns the budget data of the company, in the currency of the company, for the criteria supplied..
+The `GetBudgetData` function returns the budget data of the company, in the currency of the company, for the criteria supplied.
 
 ## Declaration
 
 ### `C#`
 
 ```c#
-public WSResult2OfWSBudget GetBudgetData(string token, string bankGlAccountCode, DateTime pointInTime)
+public WSResult2OfWSBudgetHeader GetBudgetData(string token, WSBudgetOptions options)
 ```
  
 ### `Visual Basic`
 
 ```vb
-Public Function GetBankAccountBalance(ByVal token As String, ByVal bankGlAccountCode as String, ByVal pointInTime As DateTime) As WSResult2OfWSBankAccountBalance 
+Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOptions) As WSResult2OfWSBudgetHeader 
 ```
 
 ## Parameter List
@@ -19,12 +19,22 @@ Public Function GetBankAccountBalance(ByVal token As String, ByVal bankGlAccount
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>GLAccountCode</td><td>String</td><td>The GL Account code associated with the given bank.</td></tr>
-<tr><td>pointInTime</td><td>DateTime</td><td>The date at which the balance should be retrieved.</td></tr>
+<tr><td>options</td><td>WSBudgetOptions</td><td>The options you wish to apply to the budget data.</td></tr>
 </table>
 
+WSBudgetOptions header
+{
+  AccountSelection AccountSelection, (the accounts you wish to retrieve: All | PnL | Selected)
+  bool Prepopulate, (whether historical data values should be used as the data source)  
+  int Year, (Year for which you wish to retrieve template data)
+  bool IncludeBICode, (whether BI codes should be retrieved)
+  bool IncludeZeroMovement, (whether accounts with 0 values should be retrieved)
+  SelectedCategoryIds = string[] categories, (array of category IDs that is used when AccountSelection.Selected is set)
+  ValueSelection ValueSelection (one of ValueSelection.amt | ValueSelection.bud, ValueSelection.revbud)
+}
+
 ## Example
-The following example retrieves the balance of the bank 6010:
+The following example retrieves the budget template data for all accounts, pre-populating using budget data for 2019. include 0 movements but do not include BI Codes:
 
 ### `C#`
 
@@ -34,7 +44,13 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if( auth != null )
 {
-  WSResult2OfWSBankAccountBalance result = this.ws.GetBankAccountBalance(this.auth, "6010", DateTime.Now);
-  Console.WriteLine(String.Format("Balance for {0} at {1}: {2}", "6010", DateTime.Now, result.Result.Balance);
+  var options = new WSBudgetOptions();
+  options.Year = 2019;
+  options.AccountSelection = AccuontSelection.All;
+  options.ValueSelection = ValueSelection.bud;
+  options.IncludeZeroMovement = true;
+  options.IncludeBiCode = false;
+  WSResult2OfWSBudgetHeader result = this.ws.GetBudgetData(this.auth, WSBudgetOptions options);
+  
 }
 ``` 
