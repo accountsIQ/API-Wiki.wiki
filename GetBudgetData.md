@@ -23,7 +23,7 @@ Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOpt
 </table>
 
 ````c#
-WSBudgetOptions header
+WSBudgetOptions
 {
   AccountSelection AccountSelection, (the accounts you wish to retrieve: All | PnL | Selected)
   bool Prepopulate, (whether historical data values should be used as the data source)
@@ -36,7 +36,7 @@ WSBudgetOptions header
 ````
 
 ## Example
-The following example retrieves the budget template data for all accounts, pre-populating using budget data for 2019. include 0 movements but do not include BI Codes:
+The following example retrieves the budget template data for all accounts, pre-populating using budget data for 2019. including accounts with 0 movements but do not include BI Codes:
 
 ### `C#`
 
