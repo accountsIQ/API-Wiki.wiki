@@ -37,6 +37,9 @@ WSBudgetOptions
 
 ### AccountSelection 
 The accounts you wish to retrieve: All | PnL | Selected
+All: All Gl Accounts.
+PnL: Only Profit and Loss Gl Accounts.
+Selected: Only Gl Accounts belonging to the selected categories. (To select a category add the Id to SelectedCategoryIds)
 
 ### Prepopulate
 Whether historical data values should be used as the data source.
@@ -55,6 +58,9 @@ An array of category IDs for which you wish to retrieve accounts. It is used whe
 
 ### ValueSelection 
 The type of the value to prepopulate: amt | bud | revbud
+amt: Use the actual account balance values.
+bud: Use the budget values
+revbud: Use the revised budget values.
 
 
 ## Example
