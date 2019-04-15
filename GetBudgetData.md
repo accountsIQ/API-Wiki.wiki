@@ -66,8 +66,11 @@ It is only processed when 'Selected' is set as the AccountSelection.
 
 ### ValueSelection 
 The type of the value to prepopulate: amt | bud | revbud
+
 amt: Use the actual account balance values.
+
 bud: Use the budget values
+
 revbud: Use the revised budget values.
 
 
