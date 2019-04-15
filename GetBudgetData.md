@@ -11,7 +11,7 @@ public WSResult2OfWSBudgetHeader GetBudgetData(string token, WSBudgetOptions opt
 ### `Visual Basic`
 
 ```vb
-Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOptions) As WSResult2OfWSBudgetHeader 
+Public Function GetBudgetData(ByVal token As String, ByVal options as WSBudgetOptions) As WSResult2OfWSBudgetHeader 
 ```
 
 ## Parameter List
