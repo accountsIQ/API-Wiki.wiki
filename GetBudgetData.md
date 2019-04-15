@@ -37,8 +37,11 @@ WSBudgetOptions
 
 ### AccountSelection 
 The accounts you wish to retrieve: All | PnL | Selected
+
 All: All Gl Accounts.
+
 PnL: Only Profit and Loss Gl Accounts.
+
 Selected: Only Gl Accounts belonging to the selected categories. (To select a category add the Id to SelectedCategoryIds)
 
 ### Prepopulate
