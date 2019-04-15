@@ -35,6 +35,21 @@ WSBudgetOptions
 }
 ````
 
+## WSBudgetOptions Notes
+
+### AccountSelection 
+
+### Prepopulate
+
+### IncludeBICode
+
+### IncludeZeroMovement
+
+### SelectedCategoryIds 
+
+### ValueSelection 
+
+
 ## Example
 The following example retrieves the budget template data for all accounts, pre-populating using budget data for 2019. including accounts with 0 movements but do not include BI Codes:
 
