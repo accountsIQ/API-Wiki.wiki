@@ -25,29 +25,38 @@ Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOpt
 ````c#
 WSBudgetOptions
 {
-  AccountSelection AccountSelection, (the accounts you wish to retrieve: All | PnL | Selected)
-  bool Prepopulate, (whether historical data values should be used as the data source)
-  int Year, (Year you wish to use for data pre-population)
-  bool IncludeBICode, (whether BI codes should be retrieved)
-  bool IncludeZeroMovement, (whether accounts with 0 values should be retrieved)
-  SelectedCategoryIds = string[] categories, (array of category IDs that is used when AccountSelection.Selected is set)
-  ValueSelection ValueSelection (one of amt | bud | revbud)
+  AccountSelection AccountSelection, 
+  bool Prepopulate, 
+  int Year, 
+  bool IncludeBICode, 
+  bool IncludeZeroMovement, 
+  string[] SelectedCategoryIds,
+  ValueSelection ValueSelection 
 }
 ````
 
 ## WSBudgetOptions Notes
 
 ### AccountSelection 
+(the accounts you wish to retrieve: All | PnL | Selected)
 
 ### Prepopulate
+(whether historical data values should be used as the data source)
+
+### Year
+(Year you wish to use for data pre-population)
 
 ### IncludeBICode
+(whether BI codes should be retrieved)
 
 ### IncludeZeroMovement
+(whether accounts with 0 values should be retrieved)
 
 ### SelectedCategoryIds 
+(array of category IDs that is used when AccountSelection.Selected is set)
 
 ### ValueSelection 
+(one of amt | bud | revbud)
 
 
 ## Example
