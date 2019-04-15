@@ -22,16 +22,16 @@ Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOpt
 <tr><td>options</td><td>WSBudgetOptions</td><td>The options you wish to apply to the budget data.</td></tr>
 </table>
 
-WSBudgetOptions header
-{
-  AccountSelection AccountSelection, (the accounts you wish to retrieve: All | PnL | Selected)
-  bool Prepopulate, (whether historical data values should be used as the data source)  
-  int Year, (Year for which you wish to retrieve template data)
-  bool IncludeBICode, (whether BI codes should be retrieved)
-  bool IncludeZeroMovement, (whether accounts with 0 values should be retrieved)
-  SelectedCategoryIds = string[] categories, (array of category IDs that is used when AccountSelection.Selected is set)
-  ValueSelection ValueSelection (one of ValueSelection.amt | ValueSelection.bud, ValueSelection.revbud)
-}
+`WSBudgetOptions header`
+`{`
+  `AccountSelection AccountSelection, (the accounts you wish to retrieve: All | PnL | Selected)`
+  `bool Prepopulate, (whether historical data values should be used as the data source)  `
+  `int Year, (Year for which you wish to retrieve template data)`
+  `bool IncludeBICode, (whether BI codes should be retrieved)`
+  `bool IncludeZeroMovement, (whether accounts with 0 values should be retrieved)`
+  `SelectedCategoryIds = string[] categories, (array of category IDs that is used when AccountSelection.Selected is set)`
+  `ValueSelection ValueSelection (one of ValueSelection.amt | ValueSelection.bud, ValueSelection.revbud)`
+`}`
 
 ## Example
 The following example retrieves the budget template data for all accounts, pre-populating using budget data for 2019. include 0 movements but do not include BI Codes:
