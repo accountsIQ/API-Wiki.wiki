@@ -23,7 +23,7 @@ Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOpt
 </table>
 
 ````c#
-****WSBudgetOptions
+WSBudgetOptions
 {
   AccountSelection AccountSelection, 
   bool Prepopulate, 
@@ -34,8 +34,6 @@ Public Function GetBudgetData(ByVal token As String, ByVal optionsas WSBudgetOpt
   ValueSelection ValueSelection 
 }
 ````
-
-## WSBudgetOptions Notes
 
 ### AccountSelection 
 (the accounts you wish to retrieve: All | PnL | Selected)
