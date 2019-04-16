@@ -19,7 +19,7 @@ Public Function GetBudgetData(ByVal token As String, ByVal options as WSBudgetOp
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>options</td><td>WSBudgetOptions</td><td>The options you wish to apply to the budget data.</td></tr>
+<tr><td>options</td><td>[[WSBudgetOptions]]</td><td>The options you wish to apply to the budget data.</td></tr>
 </table>
 
 ````c#
