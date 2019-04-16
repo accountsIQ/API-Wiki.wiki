@@ -19,7 +19,7 @@ Public Function SaveBudgetData(ByVal token As String, ByVal options as WSBudgetH
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>header</td><td>WSBudgetHeader</td><td>The budget data you wish to save.</td></tr>
+<tr><td>header</td><td>[[WSBudgetHeader]]</td><td>The budget data you wish to save.</td></tr>
 </table>
 
 ````c#
