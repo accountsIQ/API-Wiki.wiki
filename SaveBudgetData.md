@@ -5,13 +5,13 @@ The SaveBudgetData function saves the provided budget data into the company.
 ### `C#`
 
 ```c#
-public WSResult SaveBudgetData(string token, WSBudgetHeader header)
+public WSResult2OfWSBudgetHeader SaveBudgetData(string token, WSBudgetHeader header)
 ```
  
 ### `Visual Basic`
 
 ```vb
-Public Function SaveBudgetData(ByVal token As String, ByVal options as WSBudgetHeader ) As WSResult 
+Public Function SaveBudgetData(ByVal token As String, ByVal options as WSBudgetHeader ) As WSResult2OfWSBudgetHeader 
 ```
 
 ## Parameter List
