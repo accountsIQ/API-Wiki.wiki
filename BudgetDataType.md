@@ -1,4 +1,8 @@
-Enum with available values:
+````
+enum BudgetDataType
+{
+  Budget,
+  RevisedBudget
+}
 
-Budget
-RevisedBudget
+````
