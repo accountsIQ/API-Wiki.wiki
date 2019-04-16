@@ -22,50 +22,6 @@ Public Function SaveBudgetData(ByVal token As String, ByVal options as WSBudgetH
 <tr><td>header</td><td>[[WSBudgetHeader]]</td><td>The budget data you wish to save.</td></tr>
 </table>
 
-````c#
-WSBudgetHeader
-{
-  int Year;
-  BudgetDataType DataType;
-  List<DataErrorDTO> ValidationErrors;
-  List<BudgetEntry> Entries;
-  bool HasErrors();
-}
-
-enum BudgetDataType
-{
-  Budget,
-  RevisedBudget
-}
-
-DataErrorDTO
-{
-  string ErrorMessage;
-  string Comment;
-}
-
-BudgetEntry
-{
-  string GlAccountCode;
-  string GlAccountName;
-  string Department;
-  string DepartmentID;
-  string IsDepartmentActive,
-  List<PeriodData> Data;
-  List<DataErrorDTO> ValidationErrors;
-
-  bool HasErrors;
-}
-
-PeriodData
-{
-  int PeriodNumber;
-  decimal Value;
-  string Period;
-}
-````
-
-
 
 ## Example
 The following example retrieves the budget template data for all accounts for the year 2019.
