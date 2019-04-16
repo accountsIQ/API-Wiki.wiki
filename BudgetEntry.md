@@ -1,4 +1,4 @@
-
+````
 BudgetEntry
 {
   string GlAccountCode;
@@ -11,3 +11,6 @@ BudgetEntry
 
   bool HasErrors;
 }
+````
+
+[[PeriodData]]
