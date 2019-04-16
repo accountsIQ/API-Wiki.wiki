@@ -68,7 +68,8 @@ PeriodData
 
 
 ## Example
-The following example retrieves the budget template data for all accounts, pre-populating using budget data for 2019. including accounts with 0 movements but do not include BI Codes:
+The following example retrieves the budget template data for all accounts for the year 2019.
+The budget values are increased by 10% and then saved as 2020 budget.
 
 ### `C#`
 
