@@ -78,7 +78,7 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if( auth != null )
 {
-  //Get current Budget data and update a couple of value then Save
+  //Get 2019 Budget data 
   var options = new WSBudgetOptions();
   options.Year = 2019;
   options.AccountSelection = AccuontSelection.All;
@@ -87,7 +87,17 @@ if( auth != null )
   options.IncludeBiCode = false;
   WSResult2OfWSBudgetHeader result = this.ws.GetBudgetData(this.auth, WSBudgetOptions options);
   
-  result.
+  //Update the values by 10% and store as 2020 budget
+  result.Result.Year = 2020;
+  result.Result.DataType = Integration_1_1.BudgetDataType.Budget;
+  result.result.Entries.ForEach(entry=>
+    entry.Data.Value *= 1.10;
+  );
+
+  var updateResult = ws.SaveBudgetData(auth, initialResult.Result);
+
+  updateResult.Status.Should().Be(OperationStatus.Success);
+  updateResult.ErrorCode.Should().Be(Integration_1_1.VisorExceptionCodes.SUCCESS);
 
 }
 ``` 
