@@ -6,7 +6,7 @@ BudgetEntry
   string Department;
   string DepartmentID;
   string IsDepartmentActive,
-  List<PeriodData> Data;
+  List< [[PeriodData]] > Data;
   List<DataErrorDTO> ValidationErrors;
 
   bool HasErrors;
