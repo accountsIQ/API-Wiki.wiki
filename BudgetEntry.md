@@ -14,4 +14,5 @@ BudgetEntry
 ````
 
 [[PeriodData]]
+
 [[DataErrorDTO]]
