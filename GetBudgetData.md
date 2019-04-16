@@ -65,13 +65,13 @@ An array of category IDs for which you wish to retrieve accounts.
 It is only processed when 'Selected' is set as the AccountSelection.
 
 ### ValueSelection 
-The type of the value to prepopulate: amt | bud | revbud
+The type of the value to prepopulate: Amount | Budget | RevisedBudget
 
-amt: Use the actual account balance values.
+Amount: Use the actual account balance values.
 
-bud: Use the budget values
+Budget: Use the budget values
 
-revbud: Use the revised budget values.
+RevisedBudget: Use the revised budget values.
 
 
 ## Example
@@ -88,7 +88,7 @@ if( auth != null )
   var options = new WSBudgetOptions();
   options.Year = 2019;
   options.AccountSelection = AccuontSelection.All;
-  options.ValueSelection = ValueSelection.bud;
+  options.ValueSelection = ValueSelection.Budget;
   options.IncludeZeroMovement = true;
   options.IncludeBiCode = false;
   WSResult2OfWSBudgetHeader result = this.ws.GetBudgetData(this.auth, WSBudgetOptions options);
