@@ -41,3 +41,4 @@
 * [[WSAllocationSummaryDTO]]
 * [[WSTransactionSummary]]
 * [[WSTrialBalance]]
+* [[WSBudgetHeader]]
