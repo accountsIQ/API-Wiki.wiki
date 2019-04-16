@@ -84,7 +84,7 @@ Yes, the web services are SOAP based and are language agnostic. Languages such a
 
 No, we do not have any examples available at the moment. We only provide examples in C# and VB.NET. 
 
-However, if you are using PHP here are some instructions to get started. The simplest way to integrate is first to generate a set of proxy classes from our WSDL using a tool such as wsdl2php (here is a link on how to use it: http://www.urdalen.no/wsdl2php/manual.php ). You should then be able to generate a set of classes by pointing it to the Staging Environment. 
+However, if you are using PHP here are some instructions to get started. The simplest way to integrate is first to generate a set of proxy classes from our WSDL using a tool such as wsdl2php. You should then be able to generate a set of classes by pointing it to the Staging Environment. 
 
 You then have to require_once the generated include php files and follow the C# examples that we have provided in this help file. 
 
