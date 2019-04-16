@@ -86,7 +86,7 @@ No, we do not have any examples available at the moment. We only provide example
 
 However, if you are using PHP here are some instructions to get started. The simplest way to integrate is first to generate a set of proxy classes from our WSDL using a tool such as wsdl2php (here is a link on how to use it: http://www.urdalen.no/wsdl2php/manual.php ). You should then be able to generate a set of classes by pointing it to the Staging Environment. 
 
-Here is a link to some examples you could adapt to use our classes: cipcnet.insa-lyon.fr You then have to require_once the generated include php files and follow the C# examples that we have provided in this help file. 
+You then have to require_once the generated include php files and follow the C# examples that we have provided in this help file. 
 
 Please send a mail to development@accountsiq.com if you require any help on this. 
 
