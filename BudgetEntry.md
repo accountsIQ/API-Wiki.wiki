@@ -1,12 +1,12 @@
-BudgetEntry
-{
-  string GlAccountCode;
-  string GlAccountName;
-  string Department;
-  string DepartmentID;
-  string IsDepartmentActive,
-  List<PeriodData> Data;
-  List<DataErrorDTO> ValidationErrors;
+`BudgetEntry`
+`{`
+  `string GlAccountCode;`
+  `string GlAccountName;`
+  `string Department;`
+  `string DepartmentID;`
+  `string IsDepartmentActive,`
+  `List<PeriodData> Data;`
+  `List<DataErrorDTO> ValidationErrors;`
 
-  bool HasErrors;
-}
+  `bool HasErrors;`
+`}`
