@@ -66,6 +66,7 @@ if( auth != null )
       var headerErrors = updateResult.Result.ValidationErrors;
 
       dataErrors.ForEach(entry=>entry.ValidationErrors.ForEach(error=>Console.WriteLine("GL: {0} Error: {1}", entry.GlAccountCode, error);
+      headerErrors.ForEach(error=>Console.WriteLine("Budget Error: {0}", error);
 
     }
     else if (updateResult.ErrorCode == VisorExceptionCodes.BUDGET_FAILED_TO_SAVE)
