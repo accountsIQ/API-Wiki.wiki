@@ -41,5 +41,17 @@ if( auth != null )
   options.IncludeBiCode = false;
   WSResult2OfWSBudgetHeader result = this.ws.GetBudgetData(this.auth, WSBudgetOptions options);
   
+  if (result.Result.Status == OperationStatus.Success)
+  {
+    //Get GL '1000' budget value for Period 5 of 2019 financial year
+    var glAccountData = result.Result.Entries.Single(entry=>entry.GlAccountCode == '1000');
+    var periodValue = glAccountData.Data.Single(periodData=>periodData.PeriodNumber == 5).Value;
+    Console.Write(periodValue);
+  }
+  else 
+  {
+    //Log result.Result.Status and result.Result.ErrorCode
+    Console.WriteLine("Failed to retrieve budget data");
+  }
 }
 ``` 
