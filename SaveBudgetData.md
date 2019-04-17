@@ -53,8 +53,17 @@ if( auth != null )
 
   var updateResult = ws.SaveBudgetData(auth, initialResult.Result);
 
-  updateResult.Status.Should().Be(OperationStatus.Success);
-  updateResult.ErrorCode.Should().Be(Integration_1_1.VisorExceptionCodes.SUCCESS);
+  if (updateResult.Status != OperationStatus.Success)
+  {
+    // The operation failed
+    // Log updateResult.ErrorCode
+    Console.Write("Failed to save budget data.");
+  }
+  else
+  {
+    Console.Write("2020 budget data saved.");
+  }
+  
 
 }
 ``` 
