@@ -46,7 +46,7 @@ if( auth != null )
   
   //Update the values by 10% and store as 2020 budget
   initialResult.Result.Year = 2020;
-  initialResult.Result.DataType = Integration_1_1.BudgetDataType.Budget;
+  initialResult.Result.DataType = BudgetDataType.Budget;
   initialResult.result.Entries.ForEach(entry=>
     entry.Data.Value *= 1.10;
   );
@@ -55,11 +55,11 @@ if( auth != null )
 
   if (updateResult.Status != OperationStatus.Success)
   {
-    if (updateResult.ErrorCode == Integration_1_1.VisorExceptionCodes.WS_INVALIDTOKEN)
+    if (updateResult.ErrorCode == VisorExceptionCodes.WS_INVALIDTOKEN)
     {
       Console.WriteLine("Your login token is invalid or expired. Please login again.");
     }
-    else if (updateResult.ErrorCode == Integration_1_1.VisorExceptionCodes.BUDGET_DATA_ERROR)
+    else if (updateResult.ErrorCode == VisorExceptionCodes.BUDGET_DATA_ERROR)
     {
       // BUDGET_DATA_ERROR - there is an data error - examine the data 
       var dataErrors = updateResult.Result.Entries.Where(entry=>entry.HasErrors);
@@ -68,7 +68,7 @@ if( auth != null )
       dataErrors.ForEach(entry=>entry.ValidationErrors.ForEach(error=>Console.WriteLine("GL: {0} Error: {1}", entry.GlAccountCode, error);
 
     }
-    else if (updateResult.ErrorCode == Integration_1_1.VisorExceptionCodes.BUDGET_FAILED_TO_SAVE)
+    else if (updateResult.ErrorCode == VisorExceptionCodes.BUDGET_FAILED_TO_SAVE)
     {
       // The operation failed
       var errorMessages = hello.Split(new string[] { "||" }, StringSplitOptions.RemoveEmptyEntries);
