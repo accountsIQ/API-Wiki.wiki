@@ -55,13 +55,28 @@ if( auth != null )
 
   if (updateResult.Status != OperationStatus.Success)
   {
-    // The operation failed
-    // Log updateResult.ErrorCode
-    Console.Write("Failed to save budget data.");
+    if (updateResult.ErrorCode == Integration_1_1.VisorExceptionCodes.WS_INVALIDTOKEN)
+    {
+      Console.WriteLine("Your login token is invalid or expired. Please login again.");
+    }
+    else if (updateResult.ErrorCode == Integration_1_1.VisorExceptionCodes.BUDGET_DATA_ERROR)
+    {
+      // BUDGET_DATA_ERROR - there is an data error - examine the data 
+      var dataErrors = updateResult.Result.Entries.Where(entry=>entry.HasErrors);
+      var headerErrors = updateResult.Result.ValidationErrors;
+
+      dataErrors.ForEach(entry=>entry.ValidationErrors.ForEach(error=>Console.WriteLine("GL: {0} Error: {1}", entry.GlAccountCode, error);
+
+    }
+    else if (updateResult.ErrorCode == Integration_1_1.VisorExceptionCodes.BUDGET_FAILED_TO_SAVE)
+    {
+      // The operation failed
+      var errorMessages = hello.Split(new string[] { "||" }, StringSplitOptions.RemoveEmptyEntries);
+      errorMessages.ForEach(message=>Console.WriteLine(message));
   }
   else
   {
-    Console.Write("2020 budget data saved.");
+    Console.WriteLine("2020 budget data saved.");
   }
   
 
