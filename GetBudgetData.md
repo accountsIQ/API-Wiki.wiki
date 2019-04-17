@@ -35,7 +35,7 @@ if( auth != null )
 {
   var options = new WSBudgetOptions();
   options.Year = 2019;
-  options.AccountSelection = AccuontSelection.All;
+  options.AccountSelection = AccountSelection.All;
   options.ValueSelection = ValueSelection.Budget;
   options.IncludeZeroMovement = true;
   options.IncludeBiCode = false;
