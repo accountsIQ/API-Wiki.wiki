@@ -42,12 +42,12 @@ if( auth != null )
   options.ValueSelection = ValueSelection.Budget;
   options.IncludeZeroMovement = true;
   options.IncludeBiCode = false;
-  WSResult2OfWSBudgetHeader result = this.ws.GetBudgetData(this.auth, WSBudgetOptions options);
+  WSResult2OfWSBudgetHeader initialResult = this.ws.GetBudgetData(this.auth, WSBudgetOptions options);
   
   //Update the values by 10% and store as 2020 budget
-  result.Result.Year = 2020;
-  result.Result.DataType = Integration_1_1.BudgetDataType.Budget;
-  result.result.Entries.ForEach(entry=>
+  initialResult.Result.Year = 2020;
+  initialResult.Result.DataType = Integration_1_1.BudgetDataType.Budget;
+  initialResult.result.Entries.ForEach(entry=>
     entry.Data.Value *= 1.10;
   );
 
