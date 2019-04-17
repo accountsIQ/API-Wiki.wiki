@@ -44,6 +44,8 @@ if( auth != null )
   if (result.Result.Status == OperationStatus.Success)
   {
     //Get GL '1000' budget value for Period 5 of 2019 financial year
+    //If you set IncludeBiCode to true you will have to add entry.DepartmentID == "BI" to your query 
+
     var glAccountData = result.Result.Entries.Single(entry=>entry.GlAccountCode == '1000');
     var periodValue = glAccountData.Data.Single(periodData=>periodData.PeriodNumber == 5).Value;
     Console.Write(periodValue);
