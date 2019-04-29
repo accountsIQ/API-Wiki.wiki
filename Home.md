@@ -25,6 +25,8 @@ The authentication relies on several parts:
 
 Use the Login function to authenticate a user. The Entity identifier, Provider authentication key and the authentication key must be provided to this function. If the authentication is granted, a session token is returned. This session token is valid for 20 minutes and will be requested by every function belonging to the API of this web service. 
 
+[Common Login Issues](https://github.com/accountsIQ/API-Wiki/wiki/Login-Issues)
+
 ## Authorisation
 The authorisation is the authorisation in place in the accountsIQ system: the user only has the rights to perform operations he/she can perform from the front-end. 
 
