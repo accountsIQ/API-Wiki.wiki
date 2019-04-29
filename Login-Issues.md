@@ -4,7 +4,7 @@ This page describe common login issues.
 ### Uncaught SoapFault exception: [WSDL] SOAP-ERROR: Parsing WSDL: Couldn't load from ....
 
 This is likely due to misconfiguring the request.
-The following sample shows how to configure you login request:
+The following sample shows how to configure your login request:
 
 ````
 <?php
