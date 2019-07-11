@@ -42,3 +42,4 @@
 * [[WSTransactionSummary]]
 * [[WSTrialBalance]]
 * [[WSBudgetHeader]]
+* [[WSInterCompanyConnection]]
