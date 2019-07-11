@@ -7,6 +7,7 @@
   * [[Stock, Order and Invoice Processing]]
   * [[Transactions]]
   * [[Reporting]]
+  * [[InterCompany]]
  * [[Data Structures]]
  * [[Visor Exception Codes]]
  * [[FAQ]]
