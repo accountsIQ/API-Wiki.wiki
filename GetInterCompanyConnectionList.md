@@ -21,6 +21,8 @@ Public Function GetInterCompanyConnectionList(ByVal token As String) As WSResult
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
 </table>
 
+Please see [[WSInterCompanyConnection]] for the detail of the return type.
+
 ## Example
 The following example retrieves the list of all valid inter-company connections for entity:
 
@@ -35,3 +37,8 @@ if( auth != null )
   WSResult2OfWSBankAccountBalance result = this.ws.GetInterCompanyConnectionList(this.auth);
 }
 ``` 
+
+## See Also
+
+* [[WSInterCompanyConnection]]
+* [[WSInterCompanyConnectionData]]
