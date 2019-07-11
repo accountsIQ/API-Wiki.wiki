@@ -2,7 +2,7 @@ This structure represents a trial balance.
 
 ## WSTrialBalance
 
-`WSTrialBalancemembers`
+`WSTrialBalance members`
 
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th></tr>
