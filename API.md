@@ -14,3 +14,4 @@ If help is required, please check first the [[FAQ]]. If this was not of any usef
  * [[Transactions]]
  * [[Reporting]]
  * [[Budgeting]]
+ * [[Intercompany]]
