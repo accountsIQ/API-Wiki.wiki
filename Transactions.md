@@ -7,6 +7,7 @@
 * [[CreateGeneralJournal]]
 * [[GetAccountsWithTransactionsCreatedBetween]]
 * [[GetAllocationsBetween]]
+* [[GetAllocationsForTransactionsCreatedBetween]]
 * [[GetTransaction]]
 * [[GetTransactionsByExternalReference]]
 * [[PostCreditNote]]
