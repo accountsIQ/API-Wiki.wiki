@@ -19,8 +19,8 @@ Public Function GetAllocationsForTransactionsCreatedBetween(ByVal token As Strin
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>fromCreationDate</td><td>String</td><td>The starting creation date from which the transactions are considered.</td></tr>
-<tr><td>toCreationDate</td><td>String</td><td>The ending creation date until which the transactions are considered.</td></tr>
+<tr><td>fromCreationDate</td><td>String</td><td>The starting transaction creation date filter.</td></tr>
+<tr><td>toCreationDate</td><td>String</td><td>The ending transaction creation date filter.</td></tr>
 <tr><td>skip</td><td>String</td><td>The number of transactions to skip.</td></tr>
 </table>
 
