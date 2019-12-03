@@ -21,8 +21,6 @@ Public Function GetAllocationsForTransactionsCreatedBetween(ByVal token As Strin
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
 </table>
 
-Please see [[WSResult2OfArrayOfWSAllocationTransactionDTO]] for the detail of the return type.
-
 ## Example
 The following example retrieves the list of all allocation transactions:
 
