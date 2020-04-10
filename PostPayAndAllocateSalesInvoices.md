@@ -1,4 +1,4 @@
-The [[PostPayAndAllocateSalesInvoice]] function supports common scenarios that many third party applications require when integrating sales data with AccountsIQ. For example, an online e-shop or EPOS will often want to record an invoice and a receipt simultaneously and allocate the two together at the same time from an accounting point of view. 
+The [[PostPayAndAllocateSalesInvoice]] function supports common scenarios that many third party applications require when integrating sales data with AccountsIQ. For example, an online e-shop or EPOS will often want to record a customer invoice and receipt simultaneously and allocate the two together at the same time from an accounting point of view. 
 
 This method is the bulk form of [[PostPayAndAllocateSalesInvoice]], which means you can send a set of invoices and receipts to be created and allocated in a **single API call.** 
 
