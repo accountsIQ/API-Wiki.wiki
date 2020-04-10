@@ -1,12 +1,16 @@
-The `PostPayAndAllocateSalesInvoice` function supports a common scenarios that many third party applications end up re-implementing. For example, an e-shop will often want to record and invoice, a payment and allocate the two together in one go. This enables the efficient and atomic implementation of the following set of operations:
+The `PostPayAndAllocateSalesInvoice` function supports common scenarios that many third party applications require when integrating sales data with AccountsIQ.
 
-1. Given a customer, verify that no invoice with a given external reference exists. This is usually a step used to prevent duplicates from being created.
-2. Verify that no sales receipt with a given check reference already exists in the system.
-3. Post a sales batch invoice.
-4. Post a sales receipt for the full or partial amount of money of the invoice.
-5. Allocate the receipt to the invoice.
+For example, an online e-shop or EPOS will often want to record an invoice and a receipt simultaneously and allocate the two together at the same time from an accounting point of view. 
 
-If any of the steps fails, then everything is rolled back as if nothing had happened. The creation of the invoice and receipt are optional, but at least one of the two must be requested. The allocation step is also optional and driven by a flag. The values for the allocation are defaulted unless provided, please see below for the details.
+This enables the efficient and atomic implementation of the following set of operations:
+
+1. For a given customer, verify that there are no existing invoices with the same reference number (ie 'external reference' or 'Ext Ref' in AccountsIQ). This is a step used to prevent duplicate invoices from being created.
+2. Verify that there are no sales receipts with a given receipt reference already existing in the system.
+3. Post a sales batch invoice to the Sales Ledger (AR).
+4. Post a sales receipt for the full or partial amount of money of the invoice to the Sales Ledger (AR).
+5. Allocate the receipt to the invoice for accounting purposes.
+
+If any of the steps fails, then everything is rolled back as if nothing had happened. The creation of either the invoice and receipt are optional, but at least one of the two must be requested. The allocation step is also optional and driven by a flag. The values for the allocation are defaulted unless provided, please see below for the details.
 
 ## Declaration
 
@@ -29,10 +33,10 @@ The query object is mandatory and is composed the following way:
 * **BatchInvoice** [ [[BatchSalesInvoice]] ]: The sales batch invoice to be created. Not mandatory, but if an allocation is requested, then it must be present.
 * **Receipt** [ [[SalesReceipt]] ]: The sales receipt to be created. Not mandatory, but if an allocation is requested, then it must be present.
 * **PerformExternalReferenceDuplicateCheckOnInvoice** [ Boolean ]: Flag indicating whether the system should first check if the external reference has already been used for an invoice on the same customer. If the reference exists, then the call will fail with the error code `INVOICE_EXTERNAL_REFERENCE_ALREADY_EXISTS`. Mandatory
-* **PerformExternalReferenceDuplicateCheckOnReceipt** [ Boolean ]: Flag indicating whether the system should first check if the checque reference has already been used for an other sales receipt on the same customer. If the reference exists, then the call will fail with the error code `RECEIPT_EXTERNAL_REFERENCE_ALREADY_EXISTS`. Mandatory
+* **PerformExternalReferenceDuplicateCheckOnReceipt** [ Boolean ]: Flag indicating whether the system should first check if the receipt reference has already been used for an other sales receipt on the same customer. If the reference exists, then the call will fail with the error code `RECEIPT_EXTERNAL_REFERENCE_ALREADY_EXISTS`. Mandatory
 * **PerformAllocation** [ Boolean ]: Flag indicating whether the system should be allocating the receipt to the invoice to clear the invoice in part of in full. Mandatory.
 * **AllocationDate** [ DateTime ]: Date at which the invoice and the receipt must be allocated. Not mandatory; if not present it will use the receipt date. The date is only important for retrospective ageing.
-* **AllocationAmount** [ Decimal ]: This controls how much of the receipt is allocated to the invoice. This is not mandatory and will defaults to the smallest amount between the invoice and the receipt if it's not present. The amount cannot be more than the smallest amount between the invoice and the receipt. If the total value of the invoice is allocated it is then fully allocated; otherwise it will be partially allocated and will remain outstanding.
+* **AllocationAmount** [ Decimal ]: This controls how much of the receipt is allocated to the invoice. This is not mandatory and will default to the smallest amount between the invoice and the receipt if it's not present. The amount cannot be more than the smallest amount between the invoice and the receipt. If the total value of the invoice is allocated it is then fully allocated; otherwise it will be partially allocated and will remain outstanding.
 * **AllocationReference** [ String ]: Reference for the allocation. Mandatory if the `PerformAllocation` flag is set. This does not need to be unique.
 * **ClientUniqueReference** [ String ]: Optional string used to identify the request. This is not used by the system but will be returned in the result and will allow you match it back to the source. Especially useful in the bulk form of the method.
 
