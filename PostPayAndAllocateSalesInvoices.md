@@ -1,6 +1,8 @@
-The [[PostPayAndAllocateSalesInvoice]] function supports a common scenarios that many third party applications end up re-implementing. For example, an e-shop will often want to record and invoice, a payment and allocate the two together in one go. This method is the bulk form of [[PostPayAndAllocateSalesInvoice]].
+The [[PostPayAndAllocateSalesInvoice]] function supports common scenarios that many third party applications require when integrating sales data with AccountsIQ. For example, an online e-shop or EPOS will often want to record an invoice and a receipt simultaneously and allocate the two together at the same time from an accounting point of view. 
 
-This allows you to send a set of invoice and receipt to be created and allocated in a single API call. Each request is atomic, but the whole is not. That is, if an invoice/receipt/allocation group is atomic, it is possible that the first 10 of the batch will succeed while the rest will fail.
+This method is the bulk form of [[PostPayAndAllocateSalesInvoice]], which means you can send a set of invoices and receipts to be created and allocated in a **single API call.** 
+
+Each request is atomic, but the whole is not. That is, if an invoice/receipt/allocation group is atomic, it is possible that the first 10 of the batch will succeed while the rest will fail.
 
 Each query can be tagged with its unique client reference and is returned in each response, this useful to match the query to the request in case there was any shuffling during the serialization/de-serialization cycles.
 
