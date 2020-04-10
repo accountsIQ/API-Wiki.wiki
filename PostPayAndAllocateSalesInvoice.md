@@ -1,6 +1,6 @@
 The `PostPayAndAllocateSalesInvoice` function supports common scenarios that many third party applications require when integrating sales data with AccountsIQ.
 
-For example, an online e-shop or EPOS will often want to record an invoice and a receipt simultaneously and allocate the two together at the same time from an accounting point of view. 
+For example, an online e-shop or EPOS will often want to record a customer invoice and a customer receipt simultaneously and allocate the two together at the same time from an accounting point of view. 
 
 This enables the efficient and atomic implementation of the following set of operations:
 
