@@ -37,6 +37,7 @@
 * [[PostCreditNoteGetBackTransactionID]]
 * [[PostInvoiceGetBackTransactionID]]
 * [[PostInvoicesGetBackTransactionIDs]]
+* [[PostPayAndAllocateSalesInvoice]] and [[PostPayAndAllocateSalesInvoices]]
 * [[SaveCreditNote]]
 * [[SaveInvoice]]
 * [[SaveInvoiceGetBackInvoiceID]]
