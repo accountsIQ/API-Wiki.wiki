@@ -4,51 +4,56 @@ The `CreateProject` method creates a new Project in the Project Module instance 
 ### `C#`
 
 ```c#
-public WSResult2OfBoolean SavePurchasePayment(string token, PurchasesPayment PurchasesPayment)
+public WSResultStatus CreateProject(String token, Project project)
 ```
 
 ### `Visual Basic`
 
 ```vb
-Public Function SavePurchasePayment(ByVal token As String, ByVal PurchasesPayment As PurchasesPayment) As WSResult2OfBoolean
+Public Function CreateProject(ByVal token As String, ByVal project As Project) As WSResultStatus
 ```
 ## Parameter List
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>PurchasePayment</td><td>[[PurchasePayment]]</td><td>The Purchase payment to create.</td>
+<tr><td>Project</td><td>[[Project]]</td><td>The Project to create.</td>
 </table>
 
 ## Description
-The SavePurchasePayment method will create a new Purchase payment (supplier payment). 
+The CreateProject method will create a new active Project on the Project Ledger system. 
 
 The operation returns a WSResultStatus object. 
 
-When the operation is successful, the Status property is Success or Created. 
+When the operation is successful, the Status property is OperationStatus.Created. 
 
-When the operation is unsucessful, the ErrorCode property holds the precise error that happened. 
+When the operation is unsucessful, the Status property is OperationStatus.Failure or NotCreated, and the ErrorCode property holds the precise error that happened. 
 
 ## Example
 ### `C#`
 
 ```c#
 Integration ws = new Integration();
-
 String auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
-PurchasesPayment PurchasesPayment = PurchasesPayment.CreatePurchasesPayment();
-PurchasesPayment.BankAccountCode = "CASH";
-PurchasesPayment.BankExchangeRate = 0.5M;
-PurchasesPayment.CheckReference = "CHK1";
-PurchasesPayment.SupplierCode = Supplier.GetSupplierList(entity)[0].Code;
-PurchasesPayment.Description = "Test";
-PurchasesPayment.ExchangeRate = 2M;
-PurchasesPayment.PaymentAmount = 100M;
-PurchasesPayment.PaymentDate = DateTime.Now;
-OperationResult result = PurchasesPayment.Save(entity, PurchasesPayment);
-Assert.AreEqual(OperationResult.OperationStatus.Success, result.Status);
+	var newMilestoneProject = new Project
+	{
+		Name = "Test Milestone Project 1",
+		ProjectCode = "TST-MILESTONE-001",
+		BillingType = ProjectBillingType.Milestone,
+		PricingType = ProjectPricingType.ActivityRate,
+		Status = ProjectStatus.Confirmed,
+		AIQBICodeID = "DEPARTMENT1",
+		AIQCustomerCode = "CUSTOMER1",
+		CalendarRBGColour = RBGCalendarColour.RGB_000000,
+		CategoryNote = "Category is the default.",
+		Description = "Description as a quick overview note.",
+		StatusNote = "Note regarding the status of this project.",
+		ProjectManagerEmployeeNumber = "MANAGER-001"
+	};
+var result = ws.CreateProject(auth, newMilestoneProject);
+Assert.Equal(OperationStatus.Created, result.Status);
 }
 ```
  
@@ -59,16 +64,22 @@ Dim ws As New Integration
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
-Dim PurchasesPayment As PurchasesPayment = PurchasesPayment.CreatePurchasesPayment
-PurchasesPayment.BankAccountCode = "CASH"
-PurchasesPayment.BankExchangeRate = 0.5
-PurchasesPayment.CheckReference = "CHK1"
-PurchasesPayment.SupplierCode = Supplier.GetSupplierList(entity)(0).Code
-PurchasesPayment.Description = "Test"
-PurchasesPayment.ExchangeRate = 2
-PurchasesPayment.PaymentAmount = 100
-PurchasesPayment.PaymentDate = DateTime.Now
-Dim result As OperationResult = PurchasesPayment.Save(entity, PurchasesPayment)
-Assert.AreEqual(OperationStatus.Success, result.Status)
+	var newMilestoneProject = new Project
+	{
+		Name = "Test Milestone Project 1",
+		ProjectCode = "TST-MILESTONE-001",
+		BillingType = ProjectBillingType.Milestone,
+		PricingType = ProjectPricingType.ActivityRate,
+		Status = ProjectStatus.Confirmed,
+		AIQBICodeID = "DEPARTMENT1",
+		AIQCustomerCode = "CUSTOMER1",
+		CalendarRBGColour = RBGCalendarColour.RGB_000000,
+		CategoryNote = "Category is the default.",
+		Description = "Description as a quick overview note.",
+		StatusNote = "Note regarding the status of this project.",
+		ProjectManagerEmployeeNumber = "MANAGER-001"
+	};
+Dim result As OperationResult = ws.CreateProject(auth, newMilestoneProject)
+Assert.Equal(OperationStatus.Created, result.Status);
 End If
 ```
