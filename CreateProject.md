@@ -1,4 +1,4 @@
-The `SavePurchasePayment` function creates a payment in an Entity for the indicated supplier. It will create a movement between the supplier's bank and the supplier's creditor control account. 
+The `CreateProject` method creates a new Project in the Project Module instance associated to this entity. 
 
 ## Declaration
 ### `C#`
