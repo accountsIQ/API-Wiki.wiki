@@ -22,7 +22,7 @@ Public Function UpdateProject(ByVal token As String,ByVal existingProjectCode As
 </table>
 
 ## Description
-The UpdateProject method will update an active Project on the Project Ledger system. It wilL use the Project Code as the key. If the user us trying to update the Project Code they will have to provide its original Project Code as the second parameter.
+The UpdateProject method will update an active Project on the Project Ledger system. It will use the Project Code as the key. If the user us trying to update the Project Code they will have to provide its original Project Code as the second parameter.
 
 The operation returns a WSResultStatus object. 
 
