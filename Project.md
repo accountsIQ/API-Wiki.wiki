@@ -38,9 +38,9 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>BillingType</td>
 <td>String</td>
 <td>Yes</td>
-<td>The way the project will be treated when it comes to billing time. <bold>Milestone</bold>: Create targets for a fixed fee, reach them and bill them in a certain date. `Time & Materials`: Billed purely on the Timesheets entered against it. `Retainer`: Bill a certain amount in with an specific frequency, such as weekly, monthly, yearly, etc.</td>
+<td>The way the project will be treated when it comes to billing time. <strong>Milestone</strong>: Create targets for a fixed fee, reach them and bill them in a certain date. <strong>Time & Materialse</strong>: Billed purely on the Timesheets entered against it. <strong>Retainere</strong>: Bill a certain amount in with an specific frequency, such as weekly, monthly, yearly, etc.</td>
 <td><ul>
-<li>Must be of the values from the enumeration `ProjectBillingType`: `Milestone`, `TimeAndMaterials` or `Retainer`</li>
+<li>Must be of the values from the enumeration <strong>ProjectBillingType: Milestonee, TimeAndMaterials or Retainere</strong></li>
 </ul></td>
 </tr>
 
@@ -48,9 +48,9 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>PricingType</td>
 <td>String</td>
 <td>Yes</td>
-<td>This is relevant `to the way the Timesheets `value` is calculated as you'll decide where the Rate is coming from when calculating the `Value = Rate * Hours entered`. It could come from the Activity selected on the timesheet or the Employee who entered the Timesheet. Each of these elements of the system allows you to enter a default rate value.</td>
+<td>This is relevant to the way the Timesheets Value is calculated as you'll decide where the Rate is coming from when calculating the <strong>Value = Rate * Hours entered</strong>. It could come from the Activity selected on the timesheet or the Employee who entered the Timesheet. Each of these elements of the system allows you to enter a default rate value.</td>
 <td><ul>
-<li>Must be of the values from the enumeration `ProjectPricingType`: `ActivityRate` or `EmployeeRate`</li>
+<li>Must be of the values from the enumeration <strong>ProjectPricingType: ActivityRate or EmployeeRate</strong></li>
 </ul></td>
 </tr>
 
@@ -58,9 +58,9 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>Status</td>
 <td>String</td>
 <td>Yes</td>
-<td>This is an informative field to know in what stage the project currently is. The only relevant Status that will have an impact on the system is if it's `Closed` as you won't be able to bill or enter timesheets against it.</td>
+<td>This is an informative field to know in what stage the project currently is. The only relevant Status that will have an impact on the system is if it's <strong>Closed</strong> as you won't be able to bill or enter timesheets against it.</td>
 <td><ul>
-<li>Must be of the values from the enumeration `ProjectStatus`: `Quote`, `Confirmed`, `Live`, `Complete` or `Closed`</li>
+<li>Must be of the values from the enumeration <strong>ProjectStatus: Quote, Confirmed, Live, Complete or Closed</strong></li>
 </ul></td>
 </tr>
 
