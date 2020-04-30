@@ -38,7 +38,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>BillingType</td>
 <td>String</td>
 <td>Yes</td>
-<td>The way the project will be treated when it comes to billing time. **Milestone**: Create targets for a fixed fee, reach them and bill them in a certain date. `Time & Materials`: Billed purely on the Timesheets entered against it. `Retainer`: Bill a certain amount in with an specific frequency, such as weekly, monthly, yearly, etc.</td>
+<td>The way the project will be treated when it comes to billing time. <bold>Milestone</bold>: Create targets for a fixed fee, reach them and bill them in a certain date. `Time & Materials`: Billed purely on the Timesheets entered against it. `Retainer`: Bill a certain amount in with an specific frequency, such as weekly, monthly, yearly, etc.</td>
 <td><ul>
 <li>Must be of the values from the enumeration `ProjectBillingType`: `Milestone`, `TimeAndMaterials` or `Retainer`</li>
 </ul></td>
