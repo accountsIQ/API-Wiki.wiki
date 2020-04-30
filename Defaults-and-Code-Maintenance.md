@@ -20,3 +20,5 @@ This section contains all the defaults and code maintenance related APIs
  * [[GetTaxCodeList]]
  * [[SaveBankDefaults]]
  * [[SaveGLDefaults]]
+ * [[CreateProject]]
+ * [[UpdateProject]]
