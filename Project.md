@@ -64,4 +64,15 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 </ul></td>
 </tr>
 
+<tr>
+<td>AIQCustomerCode</td>
+<td>String</td>
+<td>Yes</td>
+<td>This is the Customer linked to this Project which then will be used when billing the project on the Project Ledger and translating into a Customer Sales Invoice on AccountsIQ, as the Invoice needs a valid Customer associated to it.</td>
+<td><ul>
+<li>Project Code cannot exceed 1000 characters</li>
+<li>Project Code cannot exceed 1000 characters</li>
+</ul></td>
+</tr>
+
 </table>
