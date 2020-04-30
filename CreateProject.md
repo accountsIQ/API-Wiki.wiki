@@ -83,3 +83,7 @@ Dim result As OperationResult = ws.CreateProject(auth, newMilestoneProject)
 Assert.Equal(OperationStatus.Created, result.Status);
 End If
 ```
+
+## See Also
+
+* [[UpdateProject]]
