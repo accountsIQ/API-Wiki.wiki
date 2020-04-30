@@ -11,6 +11,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td><ul>
 <li>Must be unique</li>
 <li>Project Code cannot exceed 50 characters</li>
+<li>Project Code is Inactive (only when calling UpdateProject)</li>
 </ul></td>
 </tr>
 
@@ -36,7 +37,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 
 <tr>
 <td>BillingType</td>
-<td>String</td>
+<td>ProjectBillingType</td>
 <td>Yes</td>
 <td>The way the project will be treated when it comes to billing time. <strong>Milestone</strong>: Create targets for a fixed fee, reach them and bill them in a certain date. <strong>Time & Materialse</strong>: Billed purely on the Timesheets entered against it. <strong>Retainere</strong>: Bill a certain amount in with an specific frequency, such as weekly, monthly, yearly, etc.</td>
 <td><ul>
@@ -46,7 +47,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 
 <tr>
 <td>PricingType</td>
-<td>String</td>
+<td>ProjectPricingType</td>
 <td>Yes</td>
 <td>This is relevant to the way the Timesheets Value is calculated as you'll decide where the Rate is coming from when calculating the <strong>Value = Rate * Hours entered</strong>. It could come from the Activity selected on the timesheet or the Employee who entered the Timesheet. Each of these elements of the system allows you to enter a default rate value.</td>
 <td><ul>
@@ -56,7 +57,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 
 <tr>
 <td>Status</td>
-<td>String</td>
+<td>ProjectStatus</td>
 <td>Yes</td>
 <td>This is an informative field to know in what stage the project currently is. The only relevant Status that will have an impact on the system is if it's <strong>Closed</strong> as you won't be able to bill or enter timesheets against it.</td>
 <td><ul>
@@ -85,6 +86,28 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <li>BI Code cannot exceed 50 characters</li>
 <li>BI Code must exist</li>
 <li>BI Code must be active</li>
+</ul></td>
+</tr>
+
+<tr>
+<td>ProjectManagerEmployeeNumber</td>
+<td>String</td>
+<td>No</td>
+<td>This is the Employee Number which has been granted with Project Manager priviliges within the Project Ledger.</td>
+<td><ul>
+<li>ProjectManagerEmployeeNumber cannot exceed 50 characters</li>
+<li>ProjectManagerEmployeeNumber must exist</li>
+<li>ProjectManagerEmployeeNumber is invalid. The Employee does not have Project Manager priviliges</li>
+</ul></td>
+</tr>
+
+<tr>
+<td>CalendarRBGColour</td>
+<td>RBGCalendarColour</td>
+<td>No</td>
+<td>The colour to be used when drawing specific forms on the Scheduler module of the Project Ledger.</td>
+<td><ul>
+<li>If specified, must be of the values from the enumeration <strong>RBGCalendarColour</strong>, otherwise RGB_FFFFFF (white colour) will be assigned by default.</li>
 </ul></td>
 </tr>
 
