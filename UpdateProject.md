@@ -17,7 +17,7 @@ Public Function UpdateProject(ByVal token As String,ByVal existingProjectCode As
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>existingProjectCode </td><td>String</td><td>The project code in which to perform the update. If it does not exist an error stating this issue will be returned</td>
+<tr><td>existingProjectCode </td><td>String</td><td>The project code in which to perform the update. <strong>If the value passed does not correspond to an existing project, an error stating this issue will be returned</strong></td>
 <tr><td>Project</td><td>[[Project]]</td><td>The updated Project information.</td>
 </table>
 
