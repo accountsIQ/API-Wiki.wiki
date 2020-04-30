@@ -15,7 +15,7 @@ public WSResultStatus UpdateDepartment(String token, String departmentID, String
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>departmentID</td><td>String</td><td>The unique and immutable code for this BI Code / Department. This must already exist in the system.</td><td>String</td></tr>
+<tr><td>departmentID</td><td>String</td><td>The unique and immutable code for this BI Code / Department. This must already exist in the system.</td></tr>
 <tr><td>newDescription</td><td>String</td><td>The new description of the BI Code / Department. This appears on listings and reports.</td></tr>
 <tr><td>active</td><td>Boolean</td><td>The active status flag: `true` for active, `false` for inactive.</td></tr>
 </table>
