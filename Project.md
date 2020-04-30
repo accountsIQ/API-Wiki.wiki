@@ -42,6 +42,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>The way the project will be treated when it comes to billing time. <strong>Milestone</strong>: Create targets for a fixed fee, reach them and bill them in a certain date. <strong>Time & Materialse</strong>: Billed purely on the Timesheets entered against it. <strong>Retainere</strong>: Bill a certain amount in with an specific frequency, such as weekly, monthly, yearly, etc.</td>
 <td><ul>
 <li>Must be of the values from the enumeration <strong>ProjectBillingType: Milestonee, TimeAndMaterials or Retainere</strong></li>
+<li>The BillingType field cannot be modified by calling UpdateProject, so it can only be set once when creating a new project thrugh CreateProject</li>
 </ul></td>
 </tr>
 
@@ -52,6 +53,7 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>This is relevant to the way the Timesheets Value is calculated as you'll decide where the Rate is coming from when calculating the <strong>Value = Rate * Hours entered</strong>. It could come from the Activity selected on the timesheet or the Employee who entered the Timesheet. Each of these elements of the system allows you to enter a default rate value.</td>
 <td><ul>
 <li>Must be of the values from the enumeration <strong>ProjectPricingType: ActivityRate or EmployeeRate</strong></li>
+<li>The PricingType field cannot be modified by calling UpdateProject, so it can only be set once when creating a new project thrugh CreateProject</li>
 </ul></td>
 </tr>
 
@@ -102,12 +104,32 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 </tr>
 
 <tr>
+<td>StatusNote</td>
+<td>String</td>
+<td>No</td>
+<td>Some note of the overall Status of the project.</td>
+<td><ul>
+<li>If set, StatusNotecannot exceed 250 characters</li>
+</ul></td>
+</tr>
+
+<tr>
+<td>CategoryNote</td>
+<td>String</td>
+<td>No</td>
+<td>Some note about the Category of the project.</td>
+<td><ul>
+<li>If set, CategoryNoteexceed 250 characters</li>
+</ul></td>
+</tr>
+
+<tr>
 <td>CalendarRBGColour</td>
 <td>RBGCalendarColour</td>
 <td>No</td>
 <td>The colour to be used when drawing specific forms on the Scheduler module of the Project Ledger.</td>
 <td><ul>
-<li>If specified, must be of the values from the enumeration <strong>RBGCalendarColour</strong>, otherwise RGB_FFFFFF (white colour) will be assigned by default.</li>
+<li>If specified, must be of the values from the enumeration <strong>RBGCalendarColour</strong>, otherwise <strong>RGB_FFFFFF (white colour)</strong> will be assigned by default.</li>
 </ul></td>
 </tr>
 
