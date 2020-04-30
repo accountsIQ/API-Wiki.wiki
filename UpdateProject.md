@@ -1,33 +1,34 @@
-The `CreateProject` method creates a new Project in the Project Module instance associated to this entity. 
+The `UpdateProject` method modifies an existing Project in the Project Module instance associated to this entity. 
 
 ## Declaration
 ### `C#`
 
 ```c#
-public WSResultStatus CreateProject(String token, Project project)
+public WSResultStatus UpdateProject(string token, string existingProjectCode, Project project)
 ```
 
 ### `Visual Basic`
 
 ```vb
-Public Function CreateProject(ByVal token As String, ByVal project As Project) As WSResultStatus
+Public Function UpdateProject(ByVal token As String,ByVal existingProjectCode As String, ByVal project As Project) As WSResultStatus
 ```
 ## Parameter List
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>Project</td><td>[[Project]]</td><td>The Project to create.</td>
+<tr><td>existingProjectCode </td><td>String</td><td>The project code in which to perform the update.</td>
+<tr><td>Project</td><td>[[Project]]</td><td>The updated Project information.</td>
 </table>
 
 ## Description
-The CreateProject method will create a new active Project on the Project Ledger system. 
+The UpdateProject method will update an active Project on the Project Ledger system. It wil use the Project Code as the key. If the user us trying to update the Project Code they will have to provide its original Project Code as the second parameter.
 
 The operation returns a WSResultStatus object. 
 
-When the operation is successful, the Status property is OperationStatus.Created. 
+When the operation is successful, the Status property is OperationStatus.Success. 
 
-When the operation is unsucessful, the Status property is OperationStatus.Failure or NotCreated, and the ErrorCode property holds the precise error that happened. 
+When the operation is unsucessful, the Status property is OperationStatus.Failure, and the ErrorCode property holds the precise error that happened. 
 
 ## Example
 ### `C#`
@@ -37,23 +38,13 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
-	var newMilestoneProject = new Project
-	{
-		Name = "Test Milestone Project 1",
-		ProjectCode = "TST-MILESTONE-001",
-		BillingType = ProjectBillingType.Milestone,
-		PricingType = ProjectPricingType.ActivityRate,
-		Status = ProjectStatus.Confirmed,
-		AIQBICodeID = "DEPARTMENT1",
-		AIQCustomerCode = "CUSTOMER1",
-		CalendarRBGColour = RBGCalendarColour.RGB_000000,
-		CategoryNote = "Category is the default.",
-		Description = "Description as a quick overview note.",
-		StatusNote = "Note regarding the status of this project.",
-		ProjectManagerEmployeeNumber = "MANAGER-001"
-	};
-var result = ws.CreateProject(auth, newMilestoneProject);
-Assert.Equal(OperationStatus.Created, result.Status);
+  // Assuming there's an existing project with Project Code = TSTMIL001
+  var updatedProjectInformation = new Project();
+  updatedProjectInformation.Name = "Updated Name";
+  updatedProjectInformation.AIQBICodeID = "DEPT2";
+  updatedProjectInformation.AIQCustomerCode = "CUSTOMER2";
+  var result = ws.UpdateProject(auth, "TSTMIL001", updatedProjectInformation);
+  Assert.Equal(OperationStatus.Success, result.Status);
 }
 ```
  
@@ -64,22 +55,12 @@ Dim ws As New Integration
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
-	var newMilestoneProject = new Project
-	{
-		Name = "Test Milestone Project 1",
-		ProjectCode = "TST-MILESTONE-001",
-		BillingType = ProjectBillingType.Milestone,
-		PricingType = ProjectPricingType.ActivityRate,
-		Status = ProjectStatus.Confirmed,
-		AIQBICodeID = "DEPARTMENT1",
-		AIQCustomerCode = "CUSTOMER1",
-		CalendarRBGColour = RBGCalendarColour.RGB_000000,
-		CategoryNote = "Category is the default.",
-		Description = "Description as a quick overview note.",
-		StatusNote = "Note regarding the status of this project.",
-		ProjectManagerEmployeeNumber = "MANAGER-001"
-	};
-Dim result As OperationResult = ws.CreateProject(auth, newMilestoneProject)
-Assert.Equal(OperationStatus.Created, result.Status);
+  // Assuming there's an existing project with Project Code = TSTMIL001
+  var updatedProjectInformation = new Project();
+  updatedProjectInformation.Name = "Updated Name";
+  updatedProjectInformation.AIQBICodeID = "DEPT2";
+  updatedProjectInformation.AIQCustomerCode = "CUSTOMER2";
+  Dim result As OperationResult = ws.UpdateProject(auth, "TSTMIL001", updatedProjectInformation )
+  Assert.Equal(OperationStatus.Success, result.Status);
 End If
 ```
