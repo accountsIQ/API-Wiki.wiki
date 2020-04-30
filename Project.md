@@ -83,11 +83,11 @@ A `Project` is the main unit of work in the Project Ledger. It is linked to a Cu
 <td>AIQBICodeID</td>
 <td>String</td>
 <td>Yes</td>
-<td>This is the BI Code linked to this Project which then will be used when billing the project on the Project Ledger and translating into a Customer Sales Invoice on AccountsIQ, as the Invoice needs a valid BI Code associated to each invoice line (Note: this doesn't go on the header, but on each of the lines)</td>
+<td>This is the BI Code/Department linked to this Project which then will be used when billing the project on the Project Ledger and translating into a Customer Sales Invoice on AccountsIQ, as the Invoice needs a valid BI Code/Department associated to each invoice line (Note: this doesn't go on the header, but on each of the lines)</td>
 <td><ul>
-<li>BI Code cannot exceed 50 characters</li>
-<li>BI Code must exist</li>
-<li>BI Code must be active</li>
+<li>BI Code/Department cannot exceed 50 characters</li>
+<li>BI Code/Department must exist</li>
+<li>BI Code/Department must be active</li>
 </ul></td>
 </tr>
 
