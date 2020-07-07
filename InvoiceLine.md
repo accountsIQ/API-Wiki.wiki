@@ -33,9 +33,9 @@ Presentation of the InvoiceLine data structure. InvoiceLine belongs to an Invoic
 <tr><td>NetAmount</td><td>Decimal</td><td>Get the net amount of the line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr> 
 <tr><td>Notes</td><td>String</td><td>Get/Set the notes attached to the Invoice.</td>
-<td><ul><li>Cannot be more than 250 characters</li></ul></td></tr>
+<td><ul><li>Cannot be more than 2000 characters</li></ul></td></tr>
 <tr><td>Notes2</td><td>String</td><td>Get/Set the notes attached to the Invoice.</td>
-<td><ul><li>Cannot be more than 250 characters</li></ul></td></tr>  
+<td><ul><li>Cannot be more than 2000 characters</li></ul></td></tr>  
 <tr><td>OpeningStockGLAccountCode</td><td>String</td><td>Get/Set the opening stock GL account code that will be used during the posting of the invoice to the transaction table.</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr>  
 <tr><td>OrderItemID</td><td>Nullable <br> Int32 </td><td>Get the Order line unique identifier from which the current Invoice line was created from, if the Invoice was created by promoting an Order.</td>
