@@ -1,6 +1,6 @@
 `CreateGeneralJournal` and post it to the transaction table.
 
-**Warning** You may see the properties `Debit` and `Credit` for a GeneralJournalLine. Please do not use these as they are no longer in use.
+**Warning:** You may see the properties `Debit` and `Credit` for a GeneralJournalLine. Please do not use these as they are no longer in use.
 
 ## Parameter List
 
