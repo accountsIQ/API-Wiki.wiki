@@ -1,4 +1,4 @@
-These AccountsIQ API Terms of Use ("API Terms") set out the terms and conditions of use of the AccountsIQ API. If You want to use the AccountsIQ API for any purpose (including without limitation, in connection with an application or software program), You must first register with AccountsIQ by emailing development@AccountsIQ.com . 
+These AccountsIQ API Terms of Use ("API Terms") set out the terms and conditions of use of the AccountsIQ API. If You want to use the AccountsIQ API for any purpose (including without limitation, in connection with an application or software program), You must first register with AccountsIQ by emailing development@accountsiq.com . 
 
 By submitting Your Registration to AccountsIQ and / or using AccountsIQ API, You explicitly agree to be bound by these API Terms and any revised or renewed versions thereof. 
 
