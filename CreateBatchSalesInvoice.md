@@ -27,7 +27,7 @@ Parameter Type Description
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>invoice</td><td>BatchSalesInvoice</td><td>Sales Batch invoice to post to the system.</td>
+<tr><td>inv</td><td>BatchSalesInvoice</td><td>Sales Batch invoice to post to the system.</td>
 </table> 
 
 ## Example
