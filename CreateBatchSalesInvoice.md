@@ -13,12 +13,12 @@ One balancing control line per sales batch invoice hitting the debtors control s
 ### `C#`
 
 ```c#
-public WSResult2OfString CreateBatchSalesInvoice(string token, BatchSalesInvoice invoice)
+public WSResult2OfString CreateBatchSalesInvoice(string token, BatchSalesInvoice inv)
 ```
 ### `Visual Basic`
 
 ```vb
-Public Function CreateBatchSalesInvoice(ByVal token As String, ByVal invoice As BatchSalesInvoice) As WSResult2OfString
+Public Function CreateBatchSalesInvoice(ByVal token As String, ByVal inv As BatchSalesInvoice) As WSResult2OfString
 ```
 
 ## Parameter List
