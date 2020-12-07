@@ -7,7 +7,7 @@ These web services currently cover the main data entities of the system and will
 
 
 ## Integrator Partners
-Please read and acknowledge by email to development@accountsIQ.com the Terms of use before using the provided API. 
+Please read and acknowledge by email to development@accountsIQ.com the [[Terms of use]] before using the provided API. 
 
 The integrator partner key is a sensitive piece of information and must be treated as such. The integrator is responsible for the use of his key. Ensure it is kept secure and not accessible via reverse engineering or any other method at any time. 
 
