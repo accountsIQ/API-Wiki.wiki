@@ -21,3 +21,4 @@
 * [[SaveSalesReceipt]]
 * [[SaveSalesReceiptGetBackTransactionID]]
 * [[SaveSundryReceiptPaymentsGetBackTransactionIDs]]
+* [[UnallocateTransactions]]
