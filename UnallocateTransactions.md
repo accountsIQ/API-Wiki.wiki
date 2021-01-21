@@ -43,12 +43,13 @@ Integration ws = new Integration();
 string auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
-  // Get the transaction IDs from some listing method
-  int invoiceTid = 2091;
-  int receiptTid = 2092;
+  // Get the transaction ID from some listing method
+  int transactionToUnallocateTid = 2091;
+  var idsToUnallocate = new List<int>();
+  idsToUnAllocate.Add(transactionToUnallocateTid);
 
-  // Proceed to allocate the two transactions against each other for 50 customer currency units.
-  WSResultStatus result = ws.AllocateTransactions(auth, invoiceTid, receiptTid, "Allocation 1", 50, DateTime.Now);
+  // Proceed to unallocate an allocated transaction.
+  WSResultStatus result = ws.UnallocateTransactions(auth, idsToUnAllocate.ToArray());
   if (result.Status == OperationStatus.Success)
   {
       // The operation succeeded
