@@ -41,16 +41,16 @@ if (auth != null)
   idsToUnAllocate.Add(transactionToUnallocateTid);
 
   // Proceed to unallocate an allocated transaction.
-  WSResultStatus result = ws.UnallocateTransactions(auth, idsToUnAllocate.ToArray());
-  if (result.Status == OperationStatus.Success)
+  var result = ws.UnallocateTransactions(auth, idsToUnAllocate.ToArray());
+  if (result[0].Status == OperationStatus.Success)
   {
       // The operation succeeded
   }
-  else if (result.HasExpired)
+  else if (result[0].HasExpired)
   {
       // The login has expired. Log the user in again.
   }
-  else if (result.Status == OperationStatus.Failure)
+  else if (result[0].Status == OperationStatus.Failure)
   {
       // The operation failed.
       // The ErrorCode field will provide more information as to what is the cause of the failure.
