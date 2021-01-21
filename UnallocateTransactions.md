@@ -1,4 +1,4 @@
-The `UnallocateTransaction` method deallocates an allocation between two outstanding transactions.
+The `UnallocateTransactions` method deallocates a set of allocated transactions.
 
 
 ## Declaration
@@ -9,11 +9,6 @@ The `UnallocateTransaction` method deallocates an allocation between two outstan
  public WSResult2<WSResultStatus[]> UnallocateTransactions(String token, int[] transactionIDs)
 ```
  
-### `Visual Basic`
-
-```vb
-Public Function AllocateTransactions(ByVal token As String, ByVal transactionID_1 As Integer, ByVal transactionID_2 As Integer, ByVal allocationReference As String, ByVal allocationAmount As Decimal, ByVal allocationDate As DateTime) As WSResultStatus
-```
 ## Parameter List
 
 Here is the parameter list required to use the function:
@@ -24,13 +19,10 @@ Here is the parameter list required to use the function:
 <tr><td>transactionIDS</td><td>Int32</td><td>Array of transaction ids to unallocate.</td>
 </table>
  
-`Note`: 
-The outstanding amount on each transaction must be greater or equal to the allocated amount.
   
 ## Examples
 
-The following example unallocates an allocation. 
-
+The following example unallocates an allocated transaction. 
 
 
 ### `C#`
