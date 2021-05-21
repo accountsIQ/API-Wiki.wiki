@@ -4,6 +4,9 @@ There are two different result class returned by the API calls: WSResultStatus a
 
 This class is returned by web service calls where a modifying action is executed such as Save, Update or Create; the value returned reflects the status of the operation.
 
+When you use a method the you should check the Status field - if its not Success or Created (for new items) then you should examine the ErrorMesssage to see details of the failure.
+
+
 The following table presents the different properties available on class.
 
 `Note`: 
