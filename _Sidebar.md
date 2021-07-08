@@ -1,4 +1,4 @@
-[[accountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
+[[AccountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
 
  * [[API]]
   * [[Banks]]
