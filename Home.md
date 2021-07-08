@@ -1,7 +1,8 @@
-This document presents the exposed API via the Visor Ltd. web services.
+This document presents the exposed API via the AccountsIQ web services.
 
 ## Overview
-accountsIQ exposes web services for a greater flexibility of interaction with third-party systems. 
+
+AccountsIQ exposes web services for a greater flexibility of interaction with third-party systems. 
 
 These web services currently cover the main data entities of the system and will be extended over time to cover all data entities.
 
@@ -14,11 +15,11 @@ The integrator partner key is a sensitive piece of information and must be treat
 ## Authentication
 The authentication relies on several parts:
 
-1. An existing Entity in the accountsIQ system 
+1. An existing Entity in the AccountsIQ system 
  
-2. An existing user in the accountsIQ system 
+2. An existing user in the AccountsIQ system 
  
-3. A third-party authentication key (please contact accountsIQ for more information) 
+3. A third-party authentication key (please contact AccountsIQ for more information) 
  
 4. A user authentication key which is specific to each user and can be obtained via the company information screen by the user himself. 
  
@@ -28,10 +29,10 @@ Use the Login function to authenticate a user. The Entity identifier, Provider a
 [Common Login Issues](https://github.com/accountsIQ/API-Wiki/wiki/Login-Issues)
 
 ## Authorisation
-The authorisation is the authorisation in place in the accountsIQ system: the user only has the rights to perform operations he/she can perform from the front-end. 
+The authorisation is the authorisation in place in the AccountsIQ system: the user only has the rights to perform operations he/she can perform from the front-end. 
 
 ## Life cycle
-The accountsIQ system evolves constantly and so does its exposed web services interface. To avoid incompatibilities with our integrator partner applications, we provide a list of versioned web services. When an update is made to the accountsIQ system that mandates a change in the API, we provide a new web service with the next version number while keeping the previous API of the previous web service in a working state. The previous web service version is maintained for a duration of 3 months. 
+The AccountsIQ system evolves constantly and so does its exposed web services interface. To avoid incompatibilities with our integrator partner applications, we provide a list of versioned web services. When an update is made to the AccountsIQ system that mandates a change in the API, we provide a new web service with the next version number while keeping the previous API of the previous web service in a working state. The previous web service version is maintained for a duration of 3 months. 
 
 When a new version of the web services is made available, a mail is sent to all integrator partners requiring them to update their application within 3 months. After three months, the previous web services version is retired. 
 
