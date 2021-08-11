@@ -135,4 +135,5 @@ End If
 ## See Also
 Concepts
 * [[BatchSalesInvoice]]
+* [[CreateBatchSalesInvoiceGetBackTransactionID]]
 * [[WSResultStatus]]
