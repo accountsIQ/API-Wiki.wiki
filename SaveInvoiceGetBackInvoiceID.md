@@ -43,8 +43,6 @@ if (auth != null)
   line.StockItemDescription = "From default";
   line.StockItemCost = 50M;
   line.InvoicedQuantity = 10;
-  line.NetAmount = 1000M;
-  line.TaxAmount = line.NetAmount * line.TaxRate;
   line.GrossAmount = (1 + line.TaxRate) * line.NetAmount;
   line.GLAccountCode = "1000";
   line.ActualPrice = 100M;
@@ -82,8 +80,6 @@ If (Not Me.auth Is Nothing) Then
   line.StockItemDescription = "From default"
   line.StockItemCost = 50
   line.InvoicedQuantity = 10
-  line.NetAmount = 1000
-  line.TaxAmount = (line.NetAmount * line.TaxRate)
   line.GrossAmount = (Decimal.op_Increment(line.TaxRate) * line.NetAmount)
   line.GLAccountCode = "1000"
   line.ActualPrice = 100
