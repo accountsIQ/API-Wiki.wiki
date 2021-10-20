@@ -17,6 +17,5 @@ public WSResult2<WSDocument> GetDocument(String token, WSMasterTypeEnum masterTy
 <tr><td>documentID</td><td>int</td><td></td></tr>
 </table>
 
-
-See Also
-[[WSMasterTypeEnum]]
+## See Also
+* [[WSMasterTypeEnum]]
