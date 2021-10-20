@@ -7,6 +7,7 @@ The Departments can be renamed in the system and may be called Tracking Codes, P
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
+<tr><td>departmentId</td><td>String</td><td>The department ID to be retrieved.</td>
 </table>
 
 ## See Also
