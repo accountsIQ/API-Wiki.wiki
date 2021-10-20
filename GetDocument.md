@@ -1,4 +1,4 @@
-The `GetDocument` function load a specific document attached to linked the master type and master ID provided.
+The `GetDocument` function loads a specific document attached to the linked master type and master ID provided.
 ## Declaration
 
 ### `C#`
