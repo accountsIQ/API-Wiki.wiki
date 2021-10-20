@@ -17,9 +17,19 @@ public WSResult2<Department[]> GetDepartmentsByAnalysisCode(String token, WSGetD
 <tr><td>query</td><td>WSGetDepartmentByAnalysisCodeQuery</td><td>The object containing the list of A1-A6 dimensions by which to filter</td></tr>
 </table>
 
-## See Also
+The query itself follows this structure `WSGetDepartmentByAnalysisCodeQuery` with the following members:
 
-* [[WSGetDepartmentByAnalysisCodeQuery]]
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th><th>Mandatory</th></tr>
+<tr><td>a1Filter</td><td>String array</td><td>List of </td><td>No</td></tr>
+<tr><td>a2Filter</td><td>String array</td><td></td><td>No</td></tr>
+<tr><td>a3Filter</td><td>String array</td><td></td><td>No</td></tr>
+<tr><td>a4Filter</td><td>String array</td><td></td><td>No</td></tr>
+<tr><td>a5Filter</td><td>String array</td><td></td><td>No</td></tr>
+<tr><td>a6Filter</td><td>String array</td><td></td><td>No</td></tr>
+</table>
+
+## See Also
 * [[Department]]
 * [[WSResultStatus]]
 * [[GetDepartmentById]]
