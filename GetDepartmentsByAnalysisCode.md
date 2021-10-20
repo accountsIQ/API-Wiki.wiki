@@ -13,7 +13,8 @@ public WSResult2<Department[]> GetDepartmentsByAnalysisCode(String token, WSGetD
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
+<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>query</td><td>WSGetDepartmentByAnalysisCodeQuery</td><td>The object containing the list of A1-A6 dimensions by which to filter</td></tr>
 </table>
 
 ## See Also
