@@ -12,5 +12,7 @@ public WSResult2<WSDocument> GetDocument(String token, WSMasterTypeEnum masterTy
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>masterType</td><td>WSMasterTypeEnum</td><td></td></tr>
+<tr><td>masterID</td><td>String</td><td>T</td></tr>
+<tr><td>documentID</td><td>int</td><td></td></tr>
 </table>
