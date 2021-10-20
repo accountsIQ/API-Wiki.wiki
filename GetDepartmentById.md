@@ -8,7 +8,7 @@ The Departments can be renamed in the system and may be called Tracking Codes, P
 ### `C#`
 
 ```c#
-public WSResult2OfArrayOfCustomer GetCustomersBy(string token, WSGetCustomersByQuery query)
+public WSResult2<Department> GetDepartmentById(String token, string departmentId)
 ```
 
 <table>
