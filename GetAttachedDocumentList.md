@@ -1,4 +1,4 @@
-The `GetAttachedDocumentList` function load documents attached to linked master type and master ID provided.
+The `GetAttachedDocumentList` function loads documents attached to the linked master type and master ID provided.
 
 ## Declaration
 
