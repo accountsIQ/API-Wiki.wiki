@@ -16,3 +16,6 @@ public WSResult2<WSDocumentHeader[]> GetAttachedDocumentList(String token, WSMas
 <tr><td>masterType</td><td>WSMasterTypeEnum</td><td></td></tr>
 <tr><td>masterID</td><td>String</td><td></td></tr>
 </table>
+
+## See Also
+* [[WSMasterTypeEnum]]
