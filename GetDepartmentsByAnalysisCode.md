@@ -21,12 +21,12 @@ The query itself follows this structure `WSGetDepartmentByAnalysisCodeQuery` wit
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th><th>Mandatory</th></tr>
-<tr><td>a1Filter</td><td>String array</td><td>List of </td><td>No</td></tr>
-<tr><td>a2Filter</td><td>String array</td><td></td><td>No</td></tr>
-<tr><td>a3Filter</td><td>String array</td><td></td><td>No</td></tr>
-<tr><td>a4Filter</td><td>String array</td><td></td><td>No</td></tr>
-<tr><td>a5Filter</td><td>String array</td><td></td><td>No</td></tr>
-<tr><td>a6Filter</td><td>String array</td><td></td><td>No</td></tr>
+<tr><td>a1Filter</td><td>String array</td><td>List of dimension values to search on the A1 dimension.</td><td>No</td></tr>
+<tr><td>a2Filter</td><td>String array</td><td>List of dimension values to search on the A2 dimension.</td><td>No</td></tr>
+<tr><td>a3Filter</td><td>String array</td><td>List of dimension values to search on the A3 dimension.</td><td>No</td></tr>
+<tr><td>a4Filter</td><td>String array</td><td>List of dimension values to search on the A4 dimension.</td><td>No</td></tr>
+<tr><td>a5Filter</td><td>String array</td><td>List of dimension values to search on the A5 dimension.</td><td>No</td></tr>
+<tr><td>a6Filter</td><td>String array</td><td>List of dimension values to search on the A6 dimension.</td><td>No</td></tr>
 </table>
 
 ## See Also
