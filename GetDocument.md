@@ -5,7 +5,7 @@ The `GetDocument` function .....
 ### `C#`
 
 ```c#
-public WSResult2OfArrayOfDeliveryRoute GetDocument(string token)
+public WSResult2<WSDocument> GetDocument(String token, WSMasterTypeEnum masterType, String masterID, int documentID)
 ``` 
 
 ## Parameter List
