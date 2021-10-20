@@ -15,6 +15,8 @@ This section contains all the defaults and code maintenance related APIs
  * [[GetCurrencyList]]
  * [[GetCurrencies]]
  * [[GetDeliveryRouteList]]
+ * [[GetDepartmentById]]
+ * [[GetDepartmentsByAnalysisCode]]
  * [[GetDepartmentList]]
  * [[GetGLAccountList]]
  * [[GetGLDefaults]]
