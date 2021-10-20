@@ -5,7 +5,7 @@ The `GetAttachedDocumentList` function .....
 ### `C#`
 
 ```c#
-public WSResult2OfArrayOfDeliveryRoute GetAttachedDocumentList(string token)
+public WSResult2<WSDocumentHeader[]> GetAttachedDocumentList(String token, WSMasterTypeEnum masterType, String masterID)
 ``` 
 
 ## Parameter List
