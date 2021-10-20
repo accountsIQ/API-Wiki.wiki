@@ -45,3 +45,5 @@
 * [[WSInterCompanyConnection]]
 * [[WSMasterTypeEnum]]
 * [[WSDocument]]
+* [[WSDocumentHeader]]
+* [[WSDocumentContent]]
