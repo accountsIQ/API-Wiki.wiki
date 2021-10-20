@@ -4,6 +4,7 @@
  * [[Banks]]
  * [[Customer and Supplier Accounts]]
  * [[Defaults and Code Maintenance]]
+ * [[Document Attachments]]
  * [[Stock, Order and Invoice Processing]]
  * [[Transactions]]
  * [[Reporting]]
