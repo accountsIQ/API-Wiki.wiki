@@ -44,3 +44,4 @@
 * [[WSBudgetHeader]]
 * [[WSInterCompanyConnection]]
 * [[WSMasterTypeEnum]]
+* [[WSDocument]]
