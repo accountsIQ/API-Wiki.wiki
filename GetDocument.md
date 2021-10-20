@@ -12,5 +12,5 @@ public WSResult2OfArrayOfDeliveryRoute GetDocument(string token)
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>token</td><td></td><td></td>
+<tr><td></td><td></td><td></td>
 </table>
