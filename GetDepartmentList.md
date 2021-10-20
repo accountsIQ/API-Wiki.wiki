@@ -13,3 +13,5 @@ The Departments can be renamed in the system and may be called Tracking Codes, P
 
 * [[Department]]
 * [[WSResultStatus]]
+* [[GetDepartmentById]]
+* [[GetDepartmentsByAnalysisCode]]
