@@ -1,4 +1,4 @@
-The `GetDepartmentById` function retrieves the list of all available departments (whether active or inactive). 
+The `GetDepartmentById` function retrieves a specific Department based on the provided Id. 
 
 `Note`: 
 The Departments can be renamed in the system and may be called Tracking Codes, Projects or anything else. This method is still the only one to call and does not change name. 
