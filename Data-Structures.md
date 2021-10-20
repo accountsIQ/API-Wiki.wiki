@@ -43,3 +43,4 @@
 * [[WSTrialBalance]]
 * [[WSBudgetHeader]]
 * [[WSInterCompanyConnection]]
+* [[WSMasterTypeEnum]]
