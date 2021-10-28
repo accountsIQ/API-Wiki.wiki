@@ -1,10 +1,4 @@
-## Declaration
-
-
 ## WSDocumentHeader
-
-`WSDocumentHeader`
-
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr><td>MasterType</td><td>WSMasterTypeEnum</td><td>Master type of the document</td></tr>
