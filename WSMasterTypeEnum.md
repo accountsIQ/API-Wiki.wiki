@@ -35,3 +35,6 @@ This enum provides all the available master types in AccountsIQ.
 <tr><td>MileageBand</td></tr>
 <tr><td>FixedAssetDepreciations</td></tr>
 </table>
+
+## See Also
+* [[WSDocumentHeader]]
