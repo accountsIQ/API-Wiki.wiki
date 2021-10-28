@@ -3,7 +3,8 @@ This enum provides all the available master types in AccountsIQ.
 ## WSMasterTypeEnum
 
 <table>
-<tr><th>Transaction</th></tr>
+<tr><th>Master Type</th></tr>
+<tr><td>Transaction</td></tr>
 <tr><td>Customer</td></tr>
 <tr><td>Supplier</td></tr>
 <tr><td>PurchaseOrder</td></tr>
