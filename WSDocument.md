@@ -1,10 +1,5 @@
-## Declaration
-
 
 ## WSDocument
-
-`WSDocument`
-
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr><td>Header</td><td>[[WSDocumentHeader]]</td><td>A class containing the document header details.</td></tr>
