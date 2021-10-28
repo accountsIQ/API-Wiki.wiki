@@ -2,8 +2,6 @@ This enum provides all the available master types in AccountsIQ.
 
 ## WSMasterTypeEnum
 
-`WSMasterTypeEnum`
-
 <table>
 <tr><th>Name</th></tr>
 <tr><td>Bank</td></tr>
