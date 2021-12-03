@@ -21,6 +21,15 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>AreaID</td><td>String</td><td>Get/Set the area unique identifier related to the order. 
 </td>
 <td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
+
+    <tr>
+        <td>AuthorUserName</td>
+        <td>String</td>
+        <td>Get the name of the user who created the order.
+        </td>
+        <td>
+        </td>
+    </tr>
 <tr><td>AuthorUserID</td><td>String</td><td>Get the unique identifier of the user who created the order. 
 </td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 8 characters long</li></ul></td></tr>
