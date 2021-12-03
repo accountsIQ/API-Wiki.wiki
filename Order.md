@@ -18,6 +18,7 @@ Presentation of the Order data structure. Orders can be created for customers an
 <td><ul><li>Cannot be be null or empty.</li><li>Cannot be more than 50 characters.</li></ul></td></tr>
 <tr><td>AccountTaxCode</td><td>String</td><td>Get/Set the account tax code if the customer/supplier uses a default tax code. This field is used only if the UseAccountTaxCode flag is set.<td><ul><li>Cannot be more than 50 characters.</li></ul></td></tr>
 </td>
+<tr><td>ApprovalStatusName</td><td>String</td><td>Get the approval status.</td><td></td></tr>
 <tr><td>AreaID</td><td>String</td><td>Get/Set the area unique identifier related to the order. 
 </td>
 <td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
