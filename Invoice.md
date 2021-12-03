@@ -36,6 +36,7 @@ Presentation of the Invoice data structure. Invoices can be created for customer
 <tr><td>DiscountRate</td><td>Decimal</td><td>Get/Set the default discount rate for the Invoice.</td><td><li>Cannot be negative</li></td></tr> 
 <tr><td>ExchangeRate</td><td>Decimal</td><td>Get/Set the currency exchange rate between the customer/supplier currency and the system base currency for the current Invoice.</td><td><li>Cannot be negative or 0</li></td></tr> 
 <tr><td>ExcludeFromPrinting</td><td>Boolean</td><td>Get/Set a flag indicating whether the invoice should be included in the reports.</td><td></td></tr>
+<tr><td>ExternalApproverName</td><td>String</td><td>Get the name of the approver.</td><td></td></tr>
 <tr><td>ExternalReference</td><td>String</td><td>Get/Set the Invoice external reference.</td><td>
 <li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></td></tr> 
 <tr><td>ForCollection</td><td>Boolean</td><td>Get/Set a flag indicating whether the Invoice is for collection or not.</td><td></td></tr>
