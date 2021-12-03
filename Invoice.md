@@ -12,7 +12,8 @@ Presentation of the Invoice data structure. Invoices can be created for customer
 <tr><td>AccountID</td><td>Int32</td><td>Get/Set the unique identifier of the customer/supplier. 
 </td><td><li>Cannot be neagtive or 0.</li></td></tr>
 <tr><td>AccountName</td><td>String</td><td>Get/Set the customer/supplier account name. Is is duplicated here from the customer/supplier account record has it may have changed since the Invoice was created.</td><td><li>Cannot be null or empty.</li><li>Cannot be more than 50 characters.</li></td></tr> 
-<tr><td>AccountTaxCode</td><td>String</td><td>Get/Set the account tax code if the customer/supplier uses a default tax code. This field is used only if the UseAccountTaxCode flag is set.</td><td><li>Cannot be more than 50 characters.</li></td></tr>  
+<tr><td>AccountTaxCode</td><td>String</td><td>Get/Set the account tax code if the customer/supplier uses a default tax code. This field is used only if the UseAccountTaxCode flag is set.</td><td><li>Cannot be more than 50 characters.</li></td></tr>
+<tr><td>ApprovalStatusName</td><td>String</td><td>Get the approval status.</td><td></td></tr>  
 <tr><td>AreaID</td><td>String</td><td>Get/Set the area unique identifier related to the Invoice.</td><td><li>Cannot be more than 50 characters.</li></td></tr> 
 <tr><td>AuthorUserID</td><td>String</td><td>Get the unique identifier of the user who created the Invoice. 
 </td><td><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 8 characters long</li></td></tr> 
