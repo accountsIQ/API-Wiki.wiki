@@ -109,11 +109,6 @@ invoiced.
         <td>Get the name of the user who created the order.
         </td>
         <td>
-            <ul>
-                <li>Cannot be null</li>
-                <li>Cannot be empty</li>
-                <li>Cannot be more than 8 characters long</li>
-            </ul>
         </td>
     </tr>
     <tr>
@@ -293,11 +288,7 @@ invoiced.
         <td>String</td>
         <td>Get the name of the approver.</td>
         <td>
-            <ul>
-                <li>Cannot be null</li>
-                <li>Cannot be empty</li>
-                <li>Cannot be more than 50 characters long</li>
-            </ul>
+            
         </td>
     </tr>
     <tr>
