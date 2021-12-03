@@ -42,6 +42,13 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>DiscountRate</td><td>Decimal</td><td>Get/Set the default discount rate for the order.</td><td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>ExchangeRate</td><td>Decimal</td><td>Get/Set the currency exchange rate between the customer/supplier currency and the system base currency for the current order.</td><td><ul><li>Cannot be negative or 0</li></ul></td></tr> 
 <tr><td>ExternalReference</td><td>String</td><td>Get/Set the order external reference.</td><td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>
+<tr>
+        <td>ExternalApproverName</td>
+        <td>String</td>
+        <td>Get the name of the approver.</td>
+        <td>
+        </td>
+    </tr>
 <tr><td>ForCollection</td><td>Boolean</td><td>Get/Set a flag indicating whether the order is for collection or not.</td><td><ul></ul></td></tr>
 <tr><td>Hold</td><td>Int16</td><td>Get/Set the hold status of the invoice. Unknown List Class</td><td><ul></ul></td></tr> 
 <tr><td>IsClosed</td><td>Boolean</td><td>Get whether the order has been closed or not.</td><td><ul></ul></td></tr> 
