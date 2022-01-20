@@ -6,6 +6,7 @@
 * [[CreateBatchSalesInvoice]]
 * [[CreateGeneralJournal]]
 * [[GetAccountsWithTransactionsCreatedBetween]]
+* [[GetAllocationsByTransactionId]]
 * [[GetAllocationsBetween]]
 * [[GetAllocationsForTransactionsCreatedBetween]]
 * [[GetTransaction]]
