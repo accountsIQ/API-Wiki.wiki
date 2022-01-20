@@ -18,11 +18,12 @@ Public Function GetAllocationsForTransactionsCreatedBetween(ByVal token As Strin
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>Id</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>Token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>TransactionId</td><td>String</td><td>The Id linked to the allocation that will be retrieved</td></tr>
 </table>
 
 ## Example
-The following example retrieves the list of all allocation transactions between the date range, and the first 10 transactions are being skipped:
+The following example retrieves the list of all allocation transactions linked to the specified transaction Id:
 
 ### `C#`
 
@@ -30,8 +31,9 @@ The following example retrieves the list of all allocation transactions between 
 Integration ws = new Integration();
 
 String auth = ws.Login(entityID, partnerKey, userKey);
+Srring transactionId = 1234;
 if( auth != null )
 {
-    WSResult2OfArrayOfWSAllocationTransactionDTO result = ws.GetAllocationsForTransactionsCreatedBetween(auth, DateTime.Now.AddDays(-5), DateTime.Now.AddDays(1), 10);
+    WSResult2OfArrayOfWSAllocationTransactionDTO result = ws.GetAllocationsByTransactionId(auth, transactionId );
 }
 ``` 
