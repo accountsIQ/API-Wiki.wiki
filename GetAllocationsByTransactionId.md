@@ -5,13 +5,13 @@ The `GetAllocationsForTransactionsCreatedBetween` function returns the list of a
 ### `C#`
 
 ```c#
-public WSResult2OfArrayOfWSAllocationTransactionDTO GetAllocationsForTransactionsCreatedBetween(string token, System.DateTime fromCreationDate, System.DateTime toCreationDate, int skip)
+public WSResult2OfArrayOfWSAllocationTransactionDTO GetAllocationsByTransactionId(string token, string transactionId)
 ```
  
 ### `Visual Basic`
 
 ```vb
-Public Function GetAllocationsForTransactionsCreatedBetween(ByVal token As String, ByVal fromCreationDate As System.DateTime, ByVal toCreationDate As System.DateTime, ByVal skip As Integer) As WSResult2OfArrayOfWSAllocationTransactionDTO
+Public Function GetAllocationsByTransactionId(ByVal token As String, ByVal transactionId as String) As WSResult2OfArrayOfWSAllocationTransactionDTO
 ```
 
 ## Parameter List
@@ -19,7 +19,7 @@ Public Function GetAllocationsForTransactionsCreatedBetween(ByVal token As Strin
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>Token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>TransactionId</td><td>String</td><td>The Id linked to the allocation that will be retrieved</td></tr>
+<tr><td>TransactionId</td><td>String</td><td>The Id linked to the allocation that will be retrieved.</td></tr>
 </table>
 
 ## Example
@@ -34,6 +34,6 @@ String auth = ws.Login(entityID, partnerKey, userKey);
 Srring transactionId = 1234;
 if( auth != null )
 {
-    WSResult2OfArrayOfWSAllocationTransactionDTO result = ws.GetAllocationsByTransactionId(auth, transactionId );
+    WSResult2OfArrayOfWSAllocationTransactionDTO result = ws.GetAllocationsByTransactionId(auth, transactionId);
 }
 ``` 
