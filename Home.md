@@ -8,7 +8,7 @@ These web services currently cover the main data entities of the system and will
 
 
 ## Integrator Partners
-Please read and acknowledge by email to development@accountsIQ.com the [[Terms of use]] before using the provided API. 
+Please read and acknowledge by email to integration@accountsiq.com the [[Terms of use]] before using the provided API. 
 
 The integrator partner key is a sensitive piece of information and must be treated as such. The integrator is responsible for the use of his key. Ensure it is kept secure and not accessible via reverse engineering or any other method at any time. 
 
@@ -36,7 +36,7 @@ The AccountsIQ system evolves constantly and so does its exposed web services in
 
 When a new version of the web services is made available, a mail is sent to all integrator partners requiring them to update their application within 3 months. After three months, the previous web services version is retired. 
 
-A staging environment is available for integration testing, update and development. Please ask development@accountsIQ.com for a demonstration database or a copy of one of your live database with an integration account for testing. 
+A staging environment is available for integration testing, update and development. Please ask integration@accountsiq.com for a demonstration database or a copy of one of your live database with an integration account for testing. 
 
 ## Feed back
-Each help topic has an email feedback button at the top left. For clarification on any aspects of this API, please send an email to development@accountsIQ.com. 
+Each help topic has an email feedback button at the top left. For clarification on any aspects of this API, please send an email to integration@accountsiq.com. 
