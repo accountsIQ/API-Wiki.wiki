@@ -26,7 +26,7 @@ Please find below a list of frequently asked questions that we have gathered aft
 
 **Q**: **I have finished developing the integration link. How can I go live now?**
 
-Send an email to development@accountsiq.com requesting a live production partner key. Then switch your web reference to the live production web service url. 
+Send an email to integration@accountsiq.com requesting a live production partner key. Then switch your web reference to the live production web service url. 
 
 Your users will then need to provide you or your software with their user integration key. 
 
@@ -88,7 +88,7 @@ However, if you are using PHP here are some instructions to get started. The sim
 
 You then have to require_once the generated include php files and follow the C# examples that we have provided in this help file. 
 
-Please send a mail to development@accountsiq.com if you require any help on this. 
+Please send a mail to integration@accountsiq.com if you require any help on this. 
 
 **Q: I created a new order/invoice. I then retrieved it to check it was saved and updated it again, but it failed.**
 
@@ -143,7 +143,7 @@ Do not specify a row version number
 
 **Q: I have created testing data in the system that I would like to clear before trying again, how can I do this?**
 
-Send an e-mail to development@accountsiq.com specifying what you want done on which company and it will be done for you. 
+Send an e-mail to integration@accountsiq.com specifying what you want done on which company and it will be done for you. 
 
 **Q: I am getting errors while creating a sales receipt?**
 
