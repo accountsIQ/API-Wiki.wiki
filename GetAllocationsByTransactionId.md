@@ -1,4 +1,4 @@
-The `GetAllocationsByTransactionId` function returns the list of allocations filtered by creation dates.
+The `GetAllocationsByTransactionId` function returns the list of allocations.
 
 ## Declaration
 
