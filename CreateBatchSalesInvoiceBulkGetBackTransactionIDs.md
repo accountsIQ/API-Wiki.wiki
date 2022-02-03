@@ -1,4 +1,4 @@
-This method is similar to [[CreateBatchSalesInvoice]]. Please refer to that function for more detail.
+This method is similar to [[CreateBatchSalesInvoiceGetBackTransactionID]]. Please refer to that function for more detail.
 
 ## See 
 * [[CreateBatchSalesInvoice]]
