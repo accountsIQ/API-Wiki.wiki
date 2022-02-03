@@ -18,136 +18,136 @@ These codes represent the different possible errors reported by the web service 
 <tr><td>ITEMGROUP_ID_DOES_NOT_EXIST</td><td>0x0106</td><td>The specified item group identifier does not exist. Please create it first before attempting to use it.</td></tr>
 <tr><td>ITEMSUBGROUP_ID_IS_NULL</td><td>0x0200</td><td>The item sub-group identifier cannot be NULL.</td></tr>
 <tr><td>ITEMSUBGROUP_ID_IS_EMPTY</td><td>0x0201</td><td>The item sub-group identifier cannot be empty.</td></tr>
-<tr><td>ITEMSUBGROUP_ID_IS_TOO_LONG</td><td>0x0202</td><td>The item sub-group identifier cannot be more than 50 characters long.</td>
-<tr><td>ITEMSUBGROUP_ID_IS_NOT_UPPERCASE</td><td>0x0203</td><td>The item sub-group identifier must be upper case.</td>
-<tr><td>ITEMSUBGROUP_DESCRIPTION_IS_NULL</td><td>0x0204</td><td>The item sub-group description cannot be NULL.</td>
-<tr><td>ITEMSUBGROUP_DESCRIPTION_IS_TOO_LONG</td><td>0x0205</td><td>The item sub-group description cannot be more than 50 characters long.</td>
-<tr><td>ITEMSUBGROUP_ID_DOES_NOT_EXIST</td><td>0x0206</td><td>The specified item sub-group identifier does not exist. Please create it first before attempting to use it.</td>
-<tr><td>LOCATION_ID_IS_NULL</td><td>0x0300</td><td>The location identifier cannot be NULL.</td>
-<tr><td>LOCATION_ID_IS_EMPTY</td><td>0x0301</td><td>The location identifier cannot be empty.</td> 
-<tr><td>LOCATION_ID_IS_TOO_LONG</td><td>0x0302</td><td>The location identifier cannot be more than 50 characters long.</td> 
-<tr><td>LOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0303</td><td>The location identifier must be upper case.</td> 
-<tr><td>LOCATION_DESCRIPTION_IS_NULL</td><td>0x0304</td><td>The location description cannot be NULL.</td> 
-<tr><td>LOCATION_DESCRIPTION_IS_TOO_LONG</td><td>0x0305</td><td>The location description cannot be more than 50 characters long.</td> 
-<tr><td>LOCATION_ID_DOES_NOT_EXIST</td><td>0x0306</td><td>The specified location identifier does not exist. Please create it first before attempting to use it.</td> 
-<tr><td>SUBLOCATION_ID_IS_NULL</td><td>0x0400</td><td>The sub-location identifier cannot be NULL.</td> 
-<tr><td>SUBLOCATION_ID_IS_EMPTY</td><td>0x0401</td><td>The sub-location identifier cannot be empty.</td> 
-<tr><td>SUBLOCATION_ID_IS_TOO_LONG</td><td>0x0402</td><td>The sub-location identifier cannot be more than 50 characters long.</td> 
-<tr><td>SUBLOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0403</td><td>The sub-location identifier must be upper case.</td> 
-<tr><td>SUBLOCATION_ID_DOES_NOT_EXIST</td><td>0x0405</td><td>The specified sub-location identifier does not exist. Please create it first before attempting to use it.</td> 
-<tr><td>ITEMTYPE_ID_IS_NULL</td><td>0x0500</td><td>The item type identifier cannot be NULL.</td>
-<tr><td>ITEMTYPE_ID_IS_EMPTY</td><td>0x0501</td><td>The item type identifier cannot be empty.</td> 
-<tr><td>ITEMTYPE_ID_IS_TOO_LONG</td><td>0x0502</td><td>The item type identifier cannot be more than 50 characters long.</td>
-<tr><td>ITEMTYPE_ID_IS_NOT_UPPERCASE</td><td>0x0503</td><td>The item type identifier must be upper case.</td>
-<tr><td>ITEMTYPE_DESCRIPTION_IS_NULL</td><td>0x0504</td><td>The item type description cannot be NULL.</td>
-<tr><td>ITEMTYPE_DESCRIPTION_IS_TOO_LONG</td><td>0x0505</td><td>The item type description cannot be more than 50 characters long.</td>
-<tr><td>ITEMTYPE_ID_DOES_NOT_EXIST</td><td>0x0506</td><td>The specified item type identifier does not exist. Please create it first before attempting to use it.</td>
-<tr><td>STOCKITEM_ID_IS_NULL</td><td> 0x0600</td><td> The stock item identifier cannot be NULL.</td>  
-<tr><td>STOCKITEM_ID_IS_EMPTY</td><td> 0x0601</td><td> The stock item identifier cannot be empty.</td>  
-<tr><td>STOCKITEM_ID_IS_TOO_LONG</td><td> 0x0602</td><td> The stock item identifier cannot be more than 50 characters long.</td>  
-<tr><td>STOCKITEM_ID_IS_NOT_UPPERCASE</td><td>0x0603</td><td> The stock item identifier must be upper case.</td>  
-<tr><td>STOCKITEM_DESCRIPTION_IS_NULL</td><td>0x0604</td><td> The stock item description cannot be NULL.</td>  
-<tr><td>STOCKITEM_DESCRIPTION_IS_TOO_LONG</td><td>0x0605</td><td> The stock item description cannot be more than 50 characters long.</td>  
-<tr><td>STOCKITEM_MARGIN_IS_NEGATIVE</td><td>0x0606</td><td> The stock item margin cannot be less than 0%.</td> 
-<tr><td>STOCKITEM_URN_IS_NULL</td><td>0x0607</td><td> The stock item Universal Resource Number cannot be NULL.</td>  
-<tr><td>STOCKITEM_URN_IS_EMPTY</td><td>0x0608</td><td> The stock item Universal Resource Number cannot be empty.</td>  
+<tr><td>ITEMSUBGROUP_ID_IS_TOO_LONG</td><td>0x0202</td><td>The item sub-group identifier cannot be more than 50 characters long.</td></tr>
+<tr><td>ITEMSUBGROUP_ID_IS_NOT_UPPERCASE</td><td>0x0203</td><td>The item sub-group identifier must be upper case.</td></tr>
+<tr><td>ITEMSUBGROUP_DESCRIPTION_IS_NULL</td><td>0x0204</td><td>The item sub-group description cannot be NULL.</td></tr>
+<tr><td>ITEMSUBGROUP_DESCRIPTION_IS_TOO_LONG</td><td>0x0205</td><td>The item sub-group description cannot be more than 50 characters long.</td></tr>
+<tr><td>ITEMSUBGROUP_ID_DOES_NOT_EXIST</td><td>0x0206</td><td>The specified item sub-group identifier does not exist. Please create it first before attempting to use it.</td></tr>
+<tr><td>LOCATION_ID_IS_NULL</td><td>0x0300</td><td>The location identifier cannot be NULL.</td></tr>
+<tr><td>LOCATION_ID_IS_EMPTY</td><td>0x0301</td><td>The location identifier cannot be empty.</td> </tr>
+<tr><td>LOCATION_ID_IS_TOO_LONG</td><td>0x0302</td><td>The location identifier cannot be more than 50 characters long.</td> </tr>
+<tr><td>LOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0303</td><td>The location identifier must be upper case.</td> </tr>
+<tr><td>LOCATION_DESCRIPTION_IS_NULL</td><td>0x0304</td><td>The location description cannot be NULL.</td> </tr>
+<tr><td>LOCATION_DESCRIPTION_IS_TOO_LONG</td><td>0x0305</td><td>The location description cannot be more than 50 characters long.</td> </tr>
+<tr><td>LOCATION_ID_DOES_NOT_EXIST</td><td>0x0306</td><td>The specified location identifier does not exist. Please create it first before attempting to use it.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_NULL</td><td>0x0400</td><td>The sub-location identifier cannot be NULL.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_EMPTY</td><td>0x0401</td><td>The sub-location identifier cannot be empty.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_TOO_LONG</td><td>0x0402</td><td>The sub-location identifier cannot be more than 50 characters long.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0403</td><td>The sub-location identifier must be upper case.</td> </tr>
+<tr><td>SUBLOCATION_ID_DOES_NOT_EXIST</td><td>0x0405</td><td>The specified sub-location identifier does not exist. Please create it first before attempting to use it.</td> </tr>
+<tr><td>ITEMTYPE_ID_IS_NULL</td><td>0x0500</td><td>The item type identifier cannot be NULL.</td></tr>
+<tr><td>ITEMTYPE_ID_IS_EMPTY</td><td>0x0501</td><td>The item type identifier cannot be empty.</td> </tr>
+<tr><td>ITEMTYPE_ID_IS_TOO_LONG</td><td>0x0502</td><td>The item type identifier cannot be more than 50 characters long.</td></tr>
+<tr><td>ITEMTYPE_ID_IS_NOT_UPPERCASE</td><td>0x0503</td><td>The item type identifier must be upper case.</td></tr>
+<tr><td>ITEMTYPE_DESCRIPTION_IS_NULL</td><td>0x0504</td><td>The item type description cannot be NULL.</td></tr>
+<tr><td>ITEMTYPE_DESCRIPTION_IS_TOO_LONG</td><td>0x0505</td><td>The item type description cannot be more than 50 characters long.</td></tr>
+<tr><td>ITEMTYPE_ID_DOES_NOT_EXIST</td><td>0x0506</td><td>The specified item type identifier does not exist. Please create it first before attempting to use it.</td></tr>
+<tr><td>STOCKITEM_ID_IS_NULL</td><td> 0x0600</td><td> The stock item identifier cannot be NULL.</td>  </tr>
+<tr><td>STOCKITEM_ID_IS_EMPTY</td><td> 0x0601</td><td> The stock item identifier cannot be empty.</td>  </tr>
+<tr><td>STOCKITEM_ID_IS_TOO_LONG</td><td> 0x0602</td><td> The stock item identifier cannot be more than 50 characters long.</td>  </tr>
+<tr><td>STOCKITEM_ID_IS_NOT_UPPERCASE</td><td>0x0603</td><td> The stock item identifier must be upper case.</td>  </tr>
+<tr><td>STOCKITEM_DESCRIPTION_IS_NULL</td><td>0x0604</td><td> The stock item description cannot be NULL.</td>  </tr>
+<tr><td>STOCKITEM_DESCRIPTION_IS_TOO_LONG</td><td>0x0605</td><td> The stock item description cannot be more than 50 characters long.</td> </tr> 
+<tr><td>STOCKITEM_MARGIN_IS_NEGATIVE</td><td>0x0606</td><td> The stock item margin cannot be less than 0%.</td> </tr>
+<tr><td>STOCKITEM_URN_IS_NULL</td><td>0x0607</td><td> The stock item Universal Resource Number cannot be NULL.</td>  </tr>
+<tr><td>STOCKITEM_URN_IS_EMPTY</td><td>0x0608</td><td> The stock item Universal Resource Number cannot be empty.</td>  </tr>
 <tr><td>STOCKITEM_URN_IS_TOO_LONG</td><td>0x0609</td><td> The stock item Universal Resource Number cannot be more than 50 characters long. 
-<tr><td>STOCKITEM_PRICE_IS_NEGATIVE</td><td>0x060A</td><td> The stock item price cannot be negative.</td>  
-<tr><td>STOCKITEM_ID_DOES_NOT_EXIST</td><td>0x060B</td><td> The specified stock item identifier does not exist. Please create it before attempting to use it.</td>
-<tr><td>LOCATION_ID_IS_NULL</td><td>0x0300</td><td>The location identifier cannot be NULL.</td>
-<tr><td>LOCATION_ID_IS_EMPTY</td><td>0x0301</td><td>The location identifier cannot be empty.</td> 
-<tr><td>LOCATION_ID_IS_TOO_LONG</td><td>0x0302</td><td>The location identifier cannot be more than 50 characters long.</td> 
-<tr><td>LOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0303</td><td>The location identifier must be upper case.</td> 
-<tr><td>LOCATION_DESCRIPTION_IS_NULL</td><td>0x0304</td><td>The location description cannot be NULL.</td> 
-<tr><td>LOCATION_DESCRIPTION_IS_TOO_LONG</td><td>0x0305</td><td>The location description cannot be more than 50 characters long.</td> 
-<tr><td>LOCATION_ID_DOES_NOT_EXIST</td><td>0x0306</td><td>The specified location identifier does not exist. Please create it first before attempting to use it.</td> 
-<tr><td>SUBLOCATION_ID_IS_NULL</td><td>0x0400</td><td>The sub-location identifier cannot be NULL.</td> 
-<tr><td>SUBLOCATION_ID_IS_EMPTY</td><td>0x0401</td><td>The sub-location identifier cannot be empty.</td> 
-<tr><td>SUBLOCATION_ID_IS_TOO_LONG</td><td>0x0402</td><td>The sub-location identifier cannot be more than 50 characters long.</td> 
-<tr><td>SUBLOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0403</td><td>The sub-location identifier must be upper case.</td> 
-<tr><td>SUBLOCATION_ID_DOES_NOT_EXIST</td><td>0x0405</td><td>The specified sub-location identifier does not exist. Please create it first before attempting to use it.</td> 
-<tr><td>ITEMTYPE_ID_IS_NULL</td><td>0x0500</td><td>The item type identifier cannot be NULL.</td>
-<tr><td>ITEMTYPE_ID_IS_EMPTY</td><td>0x0501</td><td>The item type identifier cannot be empty.</td> 
-<tr><td>ITEMTYPE_ID_IS_TOO_LONG</td><td>0x0502</td><td>The item type identifier cannot be more than 50 characters long.</td>
-<tr><td>ITEMTYPE_ID_IS_NOT_UPPERCASE</td><td>0x0503</td><td>The item type identifier must be upper case.</td>
-<tr><td>ITEMTYPE_DESCRIPTION_IS_NULL</td><td>0x0504</td><td>The item type description cannot be NULL.</td>
-<tr><td>ITEMTYPE_DESCRIPTION_IS_TOO_LONG</td><td>0x0505</td><td>The item type description cannot be more than 50 characters long.</td>
-<tr><td>ITEMTYPE_ID_DOES_NOT_EXIST</td><td>0x0506</td><td>The specified item type identifier does not exist. Please create it first before attempting to use it.</td> 
-<tr><td>STOCKITEM_ID_IS_NULL</td><td> 0x0600</td><td> The stock item identifier cannot be NULL.</td>  
-<tr><td>STOCKITEM_ID_IS_EMPTY</td><td> 0x0601</td><td> The stock item identifier cannot be empty.</td>  
-<tr><td>STOCKITEM_ID_IS_TOO_LONG</td><td> 0x0602</td><td> The stock item identifier cannot be more than 50 characters long.</td>  
-<tr><td>STOCKITEM_ID_IS_NOT_UPPERCASE</td><td>0x0603</td><td> The stock item identifier must be upper case.</td>  
-<tr><td>STOCKITEM_DESCRIPTION_IS_NULL</td><td>0x0604</td><td> The stock item description cannot be NULL.</td>  
-<tr><td>STOCKITEM_DESCRIPTION_IS_TOO_LONG</td><td>0x0605</td><td> The stock item description cannot be more than 50 characters long.</td>  
-<tr><td>STOCKITEM_MARGIN_IS_NEGATIVE</td><td>0x0606</td><td> The stock item margin cannot be less than 0%.</td> 
-<tr><td>STOCKITEM_URN_IS_NULL</td><td>0x0607</td><td> The stock item Universal Resource Number cannot be NULL.</td>  
-<tr><td>STOCKITEM_URN_IS_EMPTY</td><td>0x0608</td><td> The stock item Universal Resource Number cannot be empty.</td>  
+<tr><td>STOCKITEM_PRICE_IS_NEGATIVE</td><td>0x060A</td><td> The stock item price cannot be negative.</td> </tr> 
+<tr><td>STOCKITEM_ID_DOES_NOT_EXIST</td><td>0x060B</td><td> The specified stock item identifier does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>LOCATION_ID_IS_NULL</td><td>0x0300</td><td>The location identifier cannot be NULL.</td></tr>
+<tr><td>LOCATION_ID_IS_EMPTY</td><td>0x0301</td><td>The location identifier cannot be empty.</td> </tr>
+<tr><td>LOCATION_ID_IS_TOO_LONG</td><td>0x0302</td><td>The location identifier cannot be more than 50 characters long.</td> </tr>
+<tr><td>LOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0303</td><td>The location identifier must be upper case.</td></tr> 
+<tr><td>LOCATION_DESCRIPTION_IS_NULL</td><td>0x0304</td><td>The location description cannot be NULL.</td> </tr>
+<tr><td>LOCATION_DESCRIPTION_IS_TOO_LONG</td><td>0x0305</td><td>The location description cannot be more than 50 characters long.</td> </tr>
+<tr><td>LOCATION_ID_DOES_NOT_EXIST</td><td>0x0306</td><td>The specified location identifier does not exist. Please create it first before attempting to use it.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_NULL</td><td>0x0400</td><td>The sub-location identifier cannot be NULL.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_EMPTY</td><td>0x0401</td><td>The sub-location identifier cannot be empty.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_TOO_LONG</td><td>0x0402</td><td>The sub-location identifier cannot be more than 50 characters long.</td> </tr>
+<tr><td>SUBLOCATION_ID_IS_NOT_UPPERCASE</td><td>0x0403</td><td>The sub-location identifier must be upper case.</td> </tr>
+<tr><td>SUBLOCATION_ID_DOES_NOT_EXIST</td><td>0x0405</td><td>The specified sub-location identifier does not exist. Please create it first before attempting to use it.</td> </tr>
+<tr><td>ITEMTYPE_ID_IS_NULL</td><td>0x0500</td><td>The item type identifier cannot be NULL.</td></tr>
+<tr><td>ITEMTYPE_ID_IS_EMPTY</td><td>0x0501</td><td>The item type identifier cannot be empty.</td> </tr>
+<tr><td>ITEMTYPE_ID_IS_TOO_LONG</td><td>0x0502</td><td>The item type identifier cannot be more than 50 characters long.</td></tr>
+<tr><td>ITEMTYPE_ID_IS_NOT_UPPERCASE</td><td>0x0503</td><td>The item type identifier must be upper case.</td></tr>
+<tr><td>ITEMTYPE_DESCRIPTION_IS_NULL</td><td>0x0504</td><td>The item type description cannot be NULL.</td></tr>
+<tr><td>ITEMTYPE_DESCRIPTION_IS_TOO_LONG</td><td>0x0505</td><td>The item type description cannot be more than 50 characters long.</td></tr>
+<tr><td>ITEMTYPE_ID_DOES_NOT_EXIST</td><td>0x0506</td><td>The specified item type identifier does not exist. Please create it first before attempting to use it.</td> </tr>
+<tr><td>STOCKITEM_ID_IS_NULL</td><td> 0x0600</td><td> The stock item identifier cannot be NULL.</td>  </tr>
+<tr><td>STOCKITEM_ID_IS_EMPTY</td><td> 0x0601</td><td> The stock item identifier cannot be empty.</td>  </tr>
+<tr><td>STOCKITEM_ID_IS_TOO_LONG</td><td> 0x0602</td><td> The stock item identifier cannot be more than 50 characters long.</td>  </tr>
+<tr><td>STOCKITEM_ID_IS_NOT_UPPERCASE</td><td>0x0603</td><td> The stock item identifier must be upper case.</td>  </tr>
+<tr><td>STOCKITEM_DESCRIPTION_IS_NULL</td><td>0x0604</td><td> The stock item description cannot be NULL.</td>  </tr>
+<tr><td>STOCKITEM_DESCRIPTION_IS_TOO_LONG</td><td>0x0605</td><td> The stock item description cannot be more than 50 characters long.</td>  </tr>
+<tr><td>STOCKITEM_MARGIN_IS_NEGATIVE</td><td>0x0606</td><td> The stock item margin cannot be less than 0%.</td> </tr>
+<tr><td>STOCKITEM_URN_IS_NULL</td><td>0x0607</td><td> The stock item Universal Resource Number cannot be NULL.</td>  </tr>
+<tr><td>STOCKITEM_URN_IS_EMPTY</td><td>0x0608</td><td> The stock item Universal Resource Number cannot be empty.</td>  </tr>
 <tr><td>STOCKITEM_URN_IS_TOO_LONG</td><td>0x0609</td><td> The stock item Universal Resource Number cannot be more than 50 characters long. 
-<tr><td>STOCKITEM_PRICE_IS_NEGATIVE</td><td>0x060A</td><td> The stock item price cannot be negative.</td>  
-<tr><td>STOCKITEM_ID_DOES_NOT_EXIST</td><td>0x060B</td><td> The specified stock item identifier does not exist. Please create it before attempting to use it.</td>
-<tr><td>GLACCOUNT_CODE_IS_NULL</td><td>0x0800</td><td>The GL Account code cannot be NULL.</td>
-<tr><td>GLACCOUNT_CODE_IS_EMPTY</td><td>0x0801</td><td>The GL Account code cannot be empty.</td>
-<tr><td>GLACCOUNT_CODE_IS_TOO_LONG</td><td>0x0802</td><td>The GL Account code cannot be more than 50 characters long.</td>
-<tr><td>GLACCOUNT_CODE_IS_NOT_UPPERCASE</td><td>0x0803</td><td>The GL Account code must be upper case.</td>
-<tr><td>GLACCOUNT_NAME_IS_NULL</td><td>0x0804</td><td>The GL Account name cannot be NULL.</td>
-<tr><td>GLACCOUNT_NAME_IS_TOO_LONG</td><td>0x0805</td><td>The GL Account name are more than 50 characters long.</td>
-<tr><td>GLACCOUNT_NOTES_IS_TOO_LONG</td><td>0x0806</td><td>The GL Account notes are more than 250 characters long.</td>
-<tr><td>GLACCOUNT_STOCK_CODE_DOES_NOT_EXIST</td><td>0x0807</td><td>The specified stock GL account code does not exist or is not a Posting account. Please create it first before attempting to use it.</td>
-<tr><td>GLACCOUNT_JOURNAL_CODE_DOES_NOT_EXIST</td><td>0x0808</td><td>The specified journal GL account code does not exist or is not a Posting account. Please create it first before attempting to use it.</td>
-<tr><td>GLACCOUNT_TYPE_CANNOT_BE_TYPE_CONTROL</td><td>0x080D</td><td>The specified GL account is not a posting account.</td>
+<tr><td>STOCKITEM_PRICE_IS_NEGATIVE</td><td>0x060A</td><td> The stock item price cannot be negative.</td>  </tr>
+<tr><td>STOCKITEM_ID_DOES_NOT_EXIST</td><td>0x060B</td><td> The specified stock item identifier does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>GLACCOUNT_CODE_IS_NULL</td><td>0x0800</td><td>The GL Account code cannot be NULL.</td></tr>
+<tr><td>GLACCOUNT_CODE_IS_EMPTY</td><td>0x0801</td><td>The GL Account code cannot be empty.</td></tr>
+<tr><td>GLACCOUNT_CODE_IS_TOO_LONG</td><td>0x0802</td><td>The GL Account code cannot be more than 50 characters long.</td></tr>
+<tr><td>GLACCOUNT_CODE_IS_NOT_UPPERCASE</td><td>0x0803</td><td>The GL Account code must be upper case.</td></tr>
+<tr><td>GLACCOUNT_NAME_IS_NULL</td><td>0x0804</td><td>The GL Account name cannot be NULL.</td></tr>
+<tr><td>GLACCOUNT_NAME_IS_TOO_LONG</td><td>0x0805</td><td>The GL Account name are more than 50 characters long.</td></tr>
+<tr><td>GLACCOUNT_NOTES_IS_TOO_LONG</td><td>0x0806</td><td>The GL Account notes are more than 250 characters long.</td></tr>
+<tr><td>GLACCOUNT_STOCK_CODE_DOES_NOT_EXIST</td><td>0x0807</td><td>The specified stock GL account code does not exist or is not a Posting account. Please create it first before attempting to use it.</td></tr>
+<tr><td>GLACCOUNT_JOURNAL_CODE_DOES_NOT_EXIST</td><td>0x0808</td><td>The specified journal GL account code does not exist or is not a Posting account. Please create it first before attempting to use it.</td></tr>
+<tr><td>GLACCOUNT_TYPE_CANNOT_BE_TYPE_CONTROL</td><td>0x080D</td><td>The specified GL account is not a posting account.</td></tr>
 
 
-<tr><td>GLGROUP_ID_IS_NULL</td><td>0x0900</td><td>The GL group ID cannot be NULL.</td>
-<tr><td>GLGROUP_ID_IS_EMPTY</td><td>0x0901</td><td>The GL group ID cannot be empty.</td> 
-<tr><td>GLGROUP_ID_IS_TOO_LONG</td><td>0x0902</td><td>The GL group ID cannot be more than 50 characters long.</td> 
-<tr><td>GLGROUP_ID_IS_NOT_UPPERCASE</td><td>0x0903</td><td>The GL group ID must be upper case.</td> 
-<tr><td>CURRENCY_CODE_IS_NULL</td><td>0x0A00</td><td>The currency code cannot be NULL.</td>
-<tr><td>CURRENCY_CODE_IS_EMPTY</td><td>0x0A01</td><td>The currency code cannot be empty.</td>
-<tr><td>CURRENCY_CODE_IS_TOO_LONG</td><td>0x0A02</td><td>The currency code cannot be more than 50 characters long.</td>
-<tr><td>CURRENCY_CODE_IS_NOT_UPPERCASE</td><td>0x0A03</td><td>The currency code must be upper case.</td>
-<tr><td>CURRENCY_CODE_DOES_NOT_EXIST</td><td>0x0A04</td><td>The specified currency code does not exist. Please create it before attempting to use it.</td>
-<tr><td>GLCATEGORY_ID_IS_NULL</td><td>0x0B00</td><td>The GL category identifier cannot be NULL.</td>
-<tr><td>GLCATEGORY_ID_IS_EMPTY</td><td>0x0B01</td><td>The GL category identifier cannot be empty.</td>
-<tr><td>GLCATEGORY_ID_IS_TOO_LONG</td><td>0x0B02</td><td>The GL category identifier cannot be more than 50 characters long.</td>
-<tr><td>GLCATEGORY_ID_IS_NOT_UPPERCASE</td><td>0x0B03</td><td>The GL category identifier must be upper case.</td>
-<tr><td>GLCATEGORY_DESCRIPTION_IS_NULL</td><td>0x0B04</td><td>The GL category description cannot be NULL.</td>
-<tr><td>GLCATEGORY_DESCRIPTION_IS_TOO_LONG</td><td>0x0B05</td><td>The GL category description be more than 50 characters long.</td>
-<tr><td>GLSUBCATEGORY_ID_IS_NULL</td><td>0x0C00</td><td>The GL sub-category identifier cannot be NULL.</td>
-<tr><td>GLSUBCATEGORY_ID_IS_EMPTY</td><td>0x0C01</td><td>The GL sub-category identifier cannot be empty.</td>
-<tr><td>GLSUBCATEGORY_ID_IS_TOO_LONG</td><td>0x0C02</td><td>The GL sub-category identifier cannot be more than 50 characters long.</td>
-<tr><td>GLSUBCATEGORY_ID_IS_NOT_UPPERCASE</td><td>0x0C03</td><td>The GL sub-category identifier must be upper case.</td>
-<tr><td>GLSUBCATEGORY_DESCRIPTION_IS_NULL</td><td>0x0C04</td><td>The GL sub-category description cannot be NULL.</td>
-<tr><td>GLSUBCATEGORY_DESCRIPTION_IS_TOO_LONG</td><td>0x0C05</td><td>The GL sub-category description be more than 50 characters long.</td>
-<tr><td>DEPARTMENT_ID_IS_NULL</td><td>0x0D00</td><td>The department identifier cannot be NULL.</td>  
-<tr><td>DEPARTMENT_ID_IS_EMPTY</td><td>0x0D01</td><td>The department identifier cannot be empty.</td>  
-<tr><td>DEPARTMENT_ID_IS_TOO_LONG</td><td>0x0D02</td><td>The department identifier cannot be more than 500 characters long.</td>  
-<tr><td>DEPARTMENT_ID_IS_NOT_UPPERCASE</td><td>0x0D03</td><td>The department identifier must be upper case.</td>
-<tr><td>DEPARTMENT_DESCRIPTION_IS_NULL</td><td>0x0D04</td><td>The department description cannot be NULL.</td>
-<tr><td>DEPARTMENT_ID_DOES_NOT_EXIST</td><td>0x0D05</td><td>The specified department identifier does not exist. Please create it first before attempting to use it.</td>
-<tr><td>ORDERED_QUANTITY_IS_NEGATIVE</td><td>0x0E00</td><td>Error while setting the quantity: it cannot be negative.</td>
-<tr><td>ORDERED_QUANTITY_IS_LESS_THAN_DELIVERED_QUANTITY</td><td>0x0E01</td><td>The ordered quantity cannot be reduced to less than the delivered quantity.</td>
-<tr><td>NOTES_IS_TOO_LONG<td>0x0E03</td><td>The notes information is too long. Cannot be more than 250 characters.</td>
-<tr><td>GROSS_AMOUNT_IS_NEGATIVE<td>0x0E04</td><td>The Gross amount cannot be negative.</td>
-<tr><td>GROSS_AMOUNT_CANNOT_RECALCULATE_ORDERED_QUANTITY_IS_ZERO<td>0x0E05</td><td>The Gross amount cannot be recalculated as the ordered quantity is 0.</td>
-<tr><td>ORDER_ID_DOES_NOT_EXIST<td>0x0F00</td><td>The specified Order ID does not exist. Please create it before attempting to use it.</td>
-<tr><td>ORDER_NUMBER_IS_NULL<td>0x0F01</td><td>The order number cannot be NULL.</td>
-<tr><td>ORDER_NUMBER_IS_EMPTY<td>0x0F02</td><td>The order number cannot be EMPTY.</td>
-<tr><td>ORDER_NUMBER_IS_TOO_LONG<td>0x0F03</td><td>The order number cannot be more than 50 characters long.</td>
-<tr><td>ORDER_EXTERNAL_REFERENCE_IS_NULL<td>0x0F04</td><td>The order external reference cannot be NULL.</td>
-<tr><td>ORDER_EXTERNAL_REFERENCE_IS_EMPTY<td>0x0F05</td><td>The order external reference cannot be EMPTY.</td>
-<tr><td>ORDER_EXTERNAL_REFERENCE_IS_TOO_LONG<td>0x0F06</td><td>The order external reference cannot be more than 50 characters long.</td>
-<tr><td>ORDER_NUMBER_CANNOT_BE_CHANGED_ONCE_PROCESSED<td>0x0F07</td><td>The order number cannot be changed after creation.</td>
-<tr><td>ORDER_LINE_ID_DOES_NOT_EXIST<td>0x0F08</td><td>The specified order line does not exist. Please create it before attempting to use it.</td>
-<tr><td>ORDER_NOTES_IS_TOO_LONG<td>0x0F09</td><td>The order external reference cannot be more than 50 characters long.</td>
-<tr><td>QUOTELINE_ID_DOES_NOT_EXIST<td>0x1000</td><td>The specified quote line identifier does not exist. Please create it before attempting to use it.</td>
-<tr><td>AREA_ID_IS_NULL<td>0x1100</td><td>The area identifier cannot be NULL.</td>
-<tr><td>AREA_ID_IS_EMPTY<td>0x1101</td><td>The area identifier cannot be empty.</td>
-<tr><td>AREA_ID_IS_TOO_LONG<td>0x1102</td><td>The area identifier cannot be more than 10 characters long.</td>
-<tr><td>AREA_ID_IS_NOT_UPPERCASE<td>0x1103</td><td>The area identifier must be upper case.</td>
-<tr><td>AREA_ID_DOES_NOT_EXIST<td>0x1104</td><td>The specified area identifier does not exist. Please create it before attempting to use it.</td>
-<tr><td>PAYMENT_METHOD_ID_IS_NULL<td>0x1200</td><td>The payment method identifier cannot be NULL.</td>
-<tr><td>PAYMENT_METHOD_ID_IS_EMPTY<td>0x1201</td><td>The payment method identifier cannot be empty.</td>
-<tr><td>PAYMENT_METHOD_ID_IS_EMPTY<td>0x1201</td><td>The payment method identifier cannot be empty.</td>
+<tr><td>GLGROUP_ID_IS_NULL</td><td>0x0900</td><td>The GL group ID cannot be NULL.</td></tr>
+<tr><td>GLGROUP_ID_IS_EMPTY</td><td>0x0901</td><td>The GL group ID cannot be empty.</td> </tr>
+<tr><td>GLGROUP_ID_IS_TOO_LONG</td><td>0x0902</td><td>The GL group ID cannot be more than 50 characters long.</td> </tr>
+<tr><td>GLGROUP_ID_IS_NOT_UPPERCASE</td><td>0x0903</td><td>The GL group ID must be upper case.</td> </tr>
+<tr><td>CURRENCY_CODE_IS_NULL</td><td>0x0A00</td><td>The currency code cannot be NULL.</td></tr>
+<tr><td>CURRENCY_CODE_IS_EMPTY</td><td>0x0A01</td><td>The currency code cannot be empty.</td></tr>
+<tr><td>CURRENCY_CODE_IS_TOO_LONG</td><td>0x0A02</td><td>The currency code cannot be more than 50 characters long.</td></tr>
+<tr><td>CURRENCY_CODE_IS_NOT_UPPERCASE</td><td>0x0A03</td><td>The currency code must be upper case.</td></tr>
+<tr><td>CURRENCY_CODE_DOES_NOT_EXIST</td><td>0x0A04</td><td>The specified currency code does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>GLCATEGORY_ID_IS_NULL</td><td>0x0B00</td><td>The GL category identifier cannot be NULL.</td></tr>
+<tr><td>GLCATEGORY_ID_IS_EMPTY</td><td>0x0B01</td><td>The GL category identifier cannot be empty.</td></tr>
+<tr><td>GLCATEGORY_ID_IS_TOO_LONG</td><td>0x0B02</td><td>The GL category identifier cannot be more than 50 characters long.</td></tr>
+<tr><td>GLCATEGORY_ID_IS_NOT_UPPERCASE</td><td>0x0B03</td><td>The GL category identifier must be upper case.</td></tr>
+<tr><td>GLCATEGORY_DESCRIPTION_IS_NULL</td><td>0x0B04</td><td>The GL category description cannot be NULL.</td></tr>
+<tr><td>GLCATEGORY_DESCRIPTION_IS_TOO_LONG</td><td>0x0B05</td><td>The GL category description be more than 50 characters long.</td></tr>
+<tr><td>GLSUBCATEGORY_ID_IS_NULL</td><td>0x0C00</td><td>The GL sub-category identifier cannot be NULL.</td></tr>
+<tr><td>GLSUBCATEGORY_ID_IS_EMPTY</td><td>0x0C01</td><td>The GL sub-category identifier cannot be empty.</td></tr>
+<tr><td>GLSUBCATEGORY_ID_IS_TOO_LONG</td><td>0x0C02</td><td>The GL sub-category identifier cannot be more than 50 characters long.</td></tr>
+<tr><td>GLSUBCATEGORY_ID_IS_NOT_UPPERCASE</td><td>0x0C03</td><td>The GL sub-category identifier must be upper case.</td></tr>
+<tr><td>GLSUBCATEGORY_DESCRIPTION_IS_NULL</td><td>0x0C04</td><td>The GL sub-category description cannot be NULL.</td></tr>
+<tr><td>GLSUBCATEGORY_DESCRIPTION_IS_TOO_LONG</td><td>0x0C05</td><td>The GL sub-category description be more than 50 characters long.</td></tr>
+<tr><td>DEPARTMENT_ID_IS_NULL</td><td>0x0D00</td><td>The department identifier cannot be NULL.</td>  </tr>
+<tr><td>DEPARTMENT_ID_IS_EMPTY</td><td>0x0D01</td><td>The department identifier cannot be empty.</td>  </tr>
+<tr><td>DEPARTMENT_ID_IS_TOO_LONG</td><td>0x0D02</td><td>The department identifier cannot be more than 500 characters long.</td>  </tr>
+<tr><td>DEPARTMENT_ID_IS_NOT_UPPERCASE</td><td>0x0D03</td><td>The department identifier must be upper case.</td></tr>
+<tr><td>DEPARTMENT_DESCRIPTION_IS_NULL</td><td>0x0D04</td><td>The department description cannot be NULL.</td></tr>
+<tr><td>DEPARTMENT_ID_DOES_NOT_EXIST</td><td>0x0D05</td><td>The specified department identifier does not exist. Please create it first before attempting to use it.</td></tr>
+<tr><td>ORDERED_QUANTITY_IS_NEGATIVE</td><td>0x0E00</td><td>Error while setting the quantity: it cannot be negative.</td></tr>
+<tr><td>ORDERED_QUANTITY_IS_LESS_THAN_DELIVERED_QUANTITY</td><td>0x0E01</td><td>The ordered quantity cannot be reduced to less than the delivered quantity.</td></tr>
+<tr><td>NOTES_IS_TOO_LONG<td>0x0E03</td><td>The notes information is too long. Cannot be more than 250 characters.</td></tr>
+<tr><td>GROSS_AMOUNT_IS_NEGATIVE<td>0x0E04</td><td>The Gross amount cannot be negative.</td></tr>
+<tr><td>GROSS_AMOUNT_CANNOT_RECALCULATE_ORDERED_QUANTITY_IS_ZERO<td>0x0E05</td><td>The Gross amount cannot be recalculated as the ordered quantity is 0.</td></tr>
+<tr><td>ORDER_ID_DOES_NOT_EXIST<td>0x0F00</td><td>The specified Order ID does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>ORDER_NUMBER_IS_NULL<td>0x0F01</td><td>The order number cannot be NULL.</td></tr>
+<tr><td>ORDER_NUMBER_IS_EMPTY<td>0x0F02</td><td>The order number cannot be EMPTY.</td></tr>
+<tr><td>ORDER_NUMBER_IS_TOO_LONG<td>0x0F03</td><td>The order number cannot be more than 50 characters long.</td></tr>
+<tr><td>ORDER_EXTERNAL_REFERENCE_IS_NULL<td>0x0F04</td><td>The order external reference cannot be NULL.</td></tr>
+<tr><td>ORDER_EXTERNAL_REFERENCE_IS_EMPTY<td>0x0F05</td><td>The order external reference cannot be EMPTY.</td></tr>
+<tr><td>ORDER_EXTERNAL_REFERENCE_IS_TOO_LONG<td>0x0F06</td><td>The order external reference cannot be more than 50 characters long.</td></tr>
+<tr><td>ORDER_NUMBER_CANNOT_BE_CHANGED_ONCE_PROCESSED<td>0x0F07</td><td>The order number cannot be changed after creation.</td></tr>
+<tr><td>ORDER_LINE_ID_DOES_NOT_EXIST<td>0x0F08</td><td>The specified order line does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>ORDER_NOTES_IS_TOO_LONG<td>0x0F09</td><td>The order external reference cannot be more than 50 characters long.</td></tr>
+<tr><td>QUOTELINE_ID_DOES_NOT_EXIST<td>0x1000</td><td>The specified quote line identifier does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>AREA_ID_IS_NULL<td>0x1100</td><td>The area identifier cannot be NULL.</td></tr>
+<tr><td>AREA_ID_IS_EMPTY<td>0x1101</td><td>The area identifier cannot be empty.</td></tr>
+<tr><td>AREA_ID_IS_TOO_LONG<td>0x1102</td><td>The area identifier cannot be more than 10 characters long.</td></tr>
+<tr><td>AREA_ID_IS_NOT_UPPERCASE<td>0x1103</td><td>The area identifier must be upper case.</td></tr>
+<tr><td>AREA_ID_DOES_NOT_EXIST<td>0x1104</td><td>The specified area identifier does not exist. Please create it before attempting to use it.</td></tr>
+<tr><td>PAYMENT_METHOD_ID_IS_NULL<td>0x1200</td><td>The payment method identifier cannot be NULL.</td></tr>
+<tr><td>PAYMENT_METHOD_ID_IS_EMPTY<td>0x1201</td><td>The payment method identifier cannot be empty.</td></tr>
+<tr><td>PAYMENT_METHOD_ID_IS_EMPTY<td>0x1201</td><td>The payment method identifier cannot be empty.</td></tr>
 PAYMENT_METHOD_ID_IS_TOO_LONG 0x1202 The payment method identifier cannot be more than 50 characters long. 
 PAYMENT_METHOD_ID_IS_NOT_UPPERCASE 0x1203 The payment method identifier must be upper case. 
 PAYMENT_METHOD_ID_DOES_NOT_EXIST 0x1204 The specified payment method identifier does not exist. Please create it before attempting to use it. 
