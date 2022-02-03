@@ -1,0 +1,62 @@
+The `GetOrdersBy` method returns a the list of Orders which match the query parameter supplied.
+
+## Parameter List
+
+<table>
+<tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
+<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>query</td><td>WSGetOrdersByQuery</td><td>This contains the filter and details of your query.</td></tr>
+</table>
+
+The query itself follows this structure `WSGetOrdersByQuery` with the following members:
+
+<table>
+<tr><th>Name </th><th>Type</th><th>Description</th><th>Mandatory</th></tr>
+<tr><td>FromDate</td><td>DateTime</td><td>Any Order must have a date after to this date if given (inclusive).</td><td>Yes</td></tr>
+<tr><td>ToDate</td><td>DateTime</td><td>Any Order must have a date after to this date if given (inclusive).</td><td>Yes</td></tr>
+<tr><td>FromCreationDate</td><td>DateTime</td><td>Any Order created after this date(inclusive).</td><td>Yes</td></tr>
+<tr><td>ToCreationDate</td><td>DateTime</td><td>Any Order created before this date(inclusive).</td><td>Yes</td></tr>
+<tr><td>Skip</td><td>int</td><td>Number of records to skip</td><td>No</td></tr>
+<tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to orders with a type in the provided list. "PI", "PN", "SI", "SN"</td><td>No</td></tr>
+<tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
+<tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to orders having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
+<tr><td>OrderIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders with the IDs.</td><td>No</td></tr>
+<tr><td>Status</td><td>String</td><td>Limits the result set to orders having the status required, i.e. "Posted"</td><td>No</td></tr>
+</table>
+
+
+## Example
+### `C#`
+
+Here is an example of a system requesting all orders created between the 1st of September 2014 and the 20th of September 2014 with status "Posted:
+
+```c#
+Integration ws = new Integration();
+
+String auth = ws.Login(entityID, partnerKey, userKey);
+if( auth != null )
+{
+      var query = new WSGetOrdersByQuery()
+      {
+            Status = "Posted",
+            FromDate = DateTime.Parse("2014-09-1"),
+            ToDate = DateTime.Parse("2014-09-20")
+      };
+      var orders = ws.GetOrdersBy(auth, query);
+
+      if( orders.Status == OperationStatus.Success )
+      {
+            Console.WriteLine(String.Format("Found {0} orders", orders.Result.Count));
+            foreach(var order in orders.Result)
+            {
+                  Console.WriteLine(String.Format("Order [{0}] {1} on the {2} for {3}:", order.OrderID, order.AccountCode, order.CreationDate, order.GrossAmount));
+
+            }
+      }
+}
+```
+
+## See Also
+
+* [[Order]]
+* [[WSResultStatus]]
