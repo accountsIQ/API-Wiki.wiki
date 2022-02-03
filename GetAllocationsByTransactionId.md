@@ -40,3 +40,6 @@ if( auth != null )
     WSResult2OfArrayOfWSAllocationTransactionDTO result = ws.GetAllocationsByTransactionId(auth, transactionId);
 }
 ``` 
+## See Also
+
+* [[AllocationTransactionDTO]]
