@@ -94,6 +94,9 @@ These codes represent the different possible errors reported by the web service 
 <tr><td>GLACCOUNT_NOTES_IS_TOO_LONG</td><td>0x0806</td><td>The GL Account notes are more than 250 characters long.</td>
 <tr><td>GLACCOUNT_STOCK_CODE_DOES_NOT_EXIST</td><td>0x0807</td><td>The specified stock GL account code does not exist or is not a Posting account. Please create it first before attempting to use it.</td>
 <tr><td>GLACCOUNT_JOURNAL_CODE_DOES_NOT_EXIST</td><td>0x0808</td><td>The specified journal GL account code does not exist or is not a Posting account. Please create it first before attempting to use it.</td>
+<tr><td>GLACCOUNT_TYPE_CANNOT_BE_TYPE_CONTROL</td><td>0x080D</td><td>The specified GL account is not a posting account.</td>
+
+
 <tr><td>GLGROUP_ID_IS_NULL</td><td>0x0900</td><td>The GL group ID cannot be NULL.</td>
 <tr><td>GLGROUP_ID_IS_EMPTY</td><td>0x0901</td><td>The GL group ID cannot be empty.</td> 
 <tr><td>GLGROUP_ID_IS_TOO_LONG</td><td>0x0902</td><td>The GL group ID cannot be more than 50 characters long.</td> 
