@@ -1,4 +1,5 @@
 The `GetAllocationsByTransactionId` function returns the list of allocations. An allocation represents a link between a credit transaction and a debit transaction. The allocation indicates the amount allocated, the date of the allocation and the two transaction IDs involved in the allocation. The amount dictates whether the allocation is partial or full. 
+
 For example, a payment of 5000 EUR can be used to pay fully an invoice of 3500 EUR and partially an other invoice of 3000 EUR. In this case, the allocations records for the payment will contain two entries { Payment 1, Invoice 1, 3500 }, { Payment 1, Invoice 2, 1500 }. The allocations records for the first invoice will only contain one entry { Payment 1, Invoice 1, 3500 }.
 Only transactions linked to a customer/debtor or supplier/vendor/creditor will have allocations, other types of transactions are not allocated.
 
