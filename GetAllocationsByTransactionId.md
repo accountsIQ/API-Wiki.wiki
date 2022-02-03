@@ -38,26 +38,26 @@ String transactionId = "1234";
 if( auth != null )
 {
     WSResult2OfArrayOfWSAllocationTransactionDTO result = ws.GetAllocationsByTransactionId(auth, transactionId);
-if (result.Result.FirstOrDefault() == null)
-{
-   Console.WriteLine($" No allocations for id {transactionId}");
-}
-else
-{
-    var allocationTransactions = result.Result.FirstOrDefault().AllocationEntries.ToList();
+    if (result.Result.FirstOrDefault() == null)
+    {
+       Console.WriteLine($" No allocations for id {transactionId}");
+    }
+    else
+    {
+        var allocationTransactions = result.Result.FirstOrDefault().AllocationEntries.ToList();
 
-    allocationTransactions.ForEach(y =>
-        Console.WriteLine($"Allocation Id: {y.AllocationId} " +
-        $"\nAllocation Date: {y.AllocationDate} " +
-        $"\nAllocation Amount: {y.AllocationAmount} " +
-        $"\nAllocation Type: {y.AllocatedToTransactionType} " +
-        $"\nExternal Ref: {y.AllocatedToExternalReference}" +
-        $"\nInternal Number: {y.AllocatedToInternalNumber}" +
-        $"\nAllocated to Transaction Id: {y.AllocatedToTransactionID}" +
-        $"\r\n----------------------------------\r\n"));
+        allocationTransactions.ForEach(y =>
+            Console.WriteLine($"Allocation Id: {y.AllocationId} " +
+            $"\nAllocation Date: {y.AllocationDate} " +
+            $"\nAllocation Amount: {y.AllocationAmount} " +
+            $"\nAllocation Type: {y.AllocatedToTransactionType} " +
+            $"\nExternal Ref: {y.AllocatedToExternalReference}" +
+            $"\nInternal Number: {y.AllocatedToInternalNumber}" +
+            $"\nAllocated to Transaction Id: {y.AllocatedToTransactionID}" +
+            $"\r\n----------------------------------\r\n"));
+    }
+    Console.ReadLine();
 }
-Console.ReadLine();
-
 ``` 
 ## See Also
 
