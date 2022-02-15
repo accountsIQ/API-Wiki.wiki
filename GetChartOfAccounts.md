@@ -15,7 +15,7 @@ public WSResult2<WSChartOfAccountLine[]> GetChartOfAccounts(string token)
 </table>
 
 ## Example
-The following example gets all the accounts for a company and outputs each of the and their details to the console.
+The following example gets all the accounts for a company and outputs each of the accounts and their details to the console.
 
 ### `C#`
 
