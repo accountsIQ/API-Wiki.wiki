@@ -1,4 +1,4 @@
-The `GetChartOfAccountsLine` is a structure used when getting the Chart of Accounts. Contains information of the accounts in the general ledger.
+The `WSGetChartOfAccountsLine` is a structure used when getting the Chart of Accounts. Contains information of the accounts in the general ledger.
 
 
 ## Parameter List
