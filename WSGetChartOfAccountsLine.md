@@ -13,8 +13,8 @@ The `GetChartOfAccountsLine` is a structure used when getting the Chart of Accou
 <tr><td>GLSubCategoryID</td>    		<td>String</td>   	<td>The Id of the GL Sub Category assigned to this account. </td>
 <tr><td>GLCategory</td>   			<td>String</td>   	<td>The name of the GL Category assigned to this account. </td>
 <tr><td>GLSubCategory</td>   			<td>String</td>   	<td>The name of the GL Sub Category assigned to this account. </td>
-<tr><td>DepartmentID</td>   			<td>String</td>   	<td>Id of the department assigned to the account. </td>
-<tr><td>IsDepartmental</td>   			<td>Boolean</td>   	<td>States if the account requires a department to be linked. </td>
+<tr><td>DepartmentID (BI Code)</td>   		<td>String</td>   	<td>BI Code assigned to the account (ID of the department). </td>
+<tr><td>IsDepartmental (Requires BI Code)</td>  <td>Boolean</td>   	<td>States if all transactions associated with this account require a BI Code (department) </td>
 <tr><td>BalanceSheetType</td>   		<td>String</td>   	<td>The type of the balance sheet for the account. </td>
 <tr><td>GLCategoryTypeID</td>   		<td>String</td>   	<td>The Id of the GL Category Type assigned to this account. </td>
 <tr><td>GLCategoryTypeDescription</td>   	<td>String</td>   	<td>The description of the GL Category Type assigned to this account. </td>
