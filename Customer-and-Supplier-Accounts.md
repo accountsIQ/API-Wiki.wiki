@@ -9,6 +9,7 @@ This section contains all the Customer and Supplier accounts related APIs:
  * [[CreateBatchSalesInvoice]]
  * [[CreateBatchSalesInvoiceGetBackTransactionID]]
  * [[GetAccountBalanceInformation]]
+ * [[GetChartOfAccounts]]
  * [[GetCustomerList]]
  * [[GetCustomersBy]]
  * [[GetActiveCustomerList]]
