@@ -20,11 +20,11 @@ The following example gets all the accounts for a company and outputs each of th
 ### `C#`
 
 ```c#
-Integration ws = new Integration();
+            Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+            String auth = ws.Login(entityID, partnerKey, userKey);
 
-if (auth != null)
+            if (auth != null)
             {
                 WSResult2OfArrayOfWSChartOfAccountLine result = ws.GetChartOfAccounts(auth);
                 var listOfAccounts = result.Result;
@@ -54,8 +54,9 @@ if (auth != null)
                         $"\nIsDepartmental: {account.IsDepartmental}" +
                         $"\r\n----------------------------------\r\n");
                 }
+                Console.ReadLine();
             }
-            Console.ReadLine();
+            
 ```
 ## See Also
 
