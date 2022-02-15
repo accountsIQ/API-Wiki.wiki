@@ -60,4 +60,4 @@ The following example gets all the accounts for a company and outputs each of th
 ```
 ## See Also
 
-* [[GetChartOfAccountsLine]]
+* [[WSGetChartOfAccountsLine]]
