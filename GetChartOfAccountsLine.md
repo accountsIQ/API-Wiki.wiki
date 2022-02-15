@@ -1,11 +1,5 @@
-The `GetChartOfAccounts` function retrieves a list of all financial accounts in the general ledger for the current company.
-## Declaration
+The `GetChartOfAccountsLine` is a structure used when getting the Chart of Accounts. Contains information of the accounts in the general ledger.
 
-### `C#`
-
-```c#
-public WSResult2<WSChartOfAccountLine[]> GetChartOfAccounts(string token)
-```
 
 ## Parameter List
 
