@@ -57,6 +57,6 @@ if (auth != null)
             
 ```
 ## See Also
- 
+* [[PostPurchasesCreditJournalGetBackTransactionID]]
 * [[WSLedgerJournal]]
 * [[WSLedgerJournalLine]]
