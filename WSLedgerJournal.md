@@ -15,8 +15,7 @@ Ledger journals .
 
 <tr><td>JournalNumber</td><td>string</td><td>Get/Set the journal internal reference.</td></tr>
 
-<tr><td>TransactionDate</td><td>DateTime</td><td>Get/Set the journal transaction date. The period date will be calculated based on the transaction date and the status of the involved periods.</td></tr>
-
+<tr><td>TransactionDate</td><td>DateTime</td><td>Get/Set the journal transaction date.</td></tr>
 
 <tr><td>Lines</td><td>[[WSLedgerJournalLine]][]</td><td>The jounral lines linked to this journal entry.</td></tr>
 
