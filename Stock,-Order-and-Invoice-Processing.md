@@ -41,7 +41,7 @@
 * [[PostPurchasesCreditJournal]]
 * [[PostPurchasesCreditJournalGetBackTransactionID]]
 * [[PostPurchasesDebitJournal]]
-* [[vPostPurchasesDebitJournalGetBackTransactionID]]
+* [[PostPurchasesDebitJournalGetBackTransactionID]]
 * [[PostSalesCreditJournal]]v
 * [[PostSalesCreditJournalGetBackTransactionID]]
 * [[PostSalesDebitJournal]]
