@@ -1,8 +1,7 @@
-Ledger journals .
+This structure is used when needing to post journals. It contains all the details that are needed to post a journal.
 
-## GeneralJournal
 
-`GeneralJournal members`
+`WSLedgerJournal members`
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
