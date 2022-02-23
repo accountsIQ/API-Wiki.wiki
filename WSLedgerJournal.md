@@ -1,6 +1,3 @@
-This structure is used when needing to post journals. It contains all the details that are needed to post a journal.
-
-
 `WSLedgerJournal members`
 
 <table>
