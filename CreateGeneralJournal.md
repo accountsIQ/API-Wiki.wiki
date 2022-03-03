@@ -79,3 +79,4 @@ End If
 * [[GeneralJournal]]
 * [[GeneralJournalLine]]
 * [[WSResultStatus]]
+* [[CreateGeneralJournalGetBackTransactionID]]
