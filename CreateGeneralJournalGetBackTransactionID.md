@@ -6,8 +6,8 @@
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>token</td><td>[[GeneralJournal]]</td><td>The session token retrieved during authentication.</td>
-<tr><td>journal</td><td>String</td><td>The general journal to post into the entity.</td>
+<tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
+<tr><td>journal</td><td>[[GeneralJournal]]</td><td>The general journal to post into the entity.</td>
 <tr><td>out transactionID</td><td>Int32</td><td>Unique transaction identifier for the new journal created.</td>
 </table>
 
