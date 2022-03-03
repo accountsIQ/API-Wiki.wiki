@@ -32,15 +32,17 @@ if( auth != null )
           InternalReference = "T000012",
           TransactionDate = DateTime.Now.AddDays( 2.0 )
       };
-
+      
       journal.Lines = new GeneralJournalLine[] 
       { 
           new GeneralJournalLine { GLAccountCode = "1000", Amount = 100.0M, Description = "Description" },
           new GeneralJournalLine { GLAccountCode = "2000", Amount = -100.0M, Description = "Description" }
       };
-
-      status = ws.CreateGeneralJournal( auth, journal );
+      
+      int tid = -1;
+      status = ws.CreateGeneralJournalGetBackTransactionID( auth, journal, out tid );
       Assert.AreEqual( OperationStatus.Success, status.Status );
+      Assert.True( tid != -1 );
 }
 ``` 
 ### `Visual Basic`
@@ -70,8 +72,11 @@ If (Not Me.auth Is Nothing) Then
   line.Description = "Description"
   lines(1) = line
   journal.Lines = lines
-  status = Me.ws.CreateGeneralJournal(Me.auth, journal)
+
+  int tid = -1;
+  status = Me.ws.CreateGeneralJournalGetBackTransactionID(Me.auth, journal, out tid)
   Assert.AreEqual(Of OperationStatus)(OperationStatus.Success, status.Status)
+  Assert.True( tid != -1 );
 
 End If
 ```
