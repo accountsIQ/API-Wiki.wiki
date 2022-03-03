@@ -80,3 +80,4 @@ End If
 * [[GeneralJournal]]
 * [[GeneralJournalLine]]
 * [[WSResultStatus]]
+* [[CreateGeneralJournal]]
