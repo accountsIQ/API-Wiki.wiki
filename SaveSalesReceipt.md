@@ -16,7 +16,7 @@ Public Function SaveSalesReceipt(ByVal token As String, ByVal salesReceipt As Sa
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>salesReceipt</td><td>SalesReceipt</td><td>The sales receipt to create.</td>
+<tr><td>salesReceipt</td><td>[SalesReceipt]</td><td>The sales receipt to create.</td>
 </table>
 
 ## Description
