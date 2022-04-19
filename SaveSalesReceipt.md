@@ -16,11 +16,11 @@ Public Function SaveSalesReceipt(ByVal token As String, ByVal salesReceipt As Sa
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>salesReceipt</td><td>[SalesReceipt]</td><td>The sales receipt to create.</td>
+<tr><td>salesReceipt</td><td>[[SalesReceipt]]</td><td>The sales receipt to create.</td>
 </table>
 
 ## Description
-The `SaveSalesReceipt` method will create a new Sales receipt (customer payment). 
+The `SaveSalesReceipt` method will create a new Sales Receipt (customer payment). 
 
 The operation returns a `WSResultStatus` object. 
 
@@ -71,3 +71,7 @@ If (Not Me.auth Is Nothing) Then
   Assert.AreEqual(OperationStatus.Success, result.Status)
 End If
 ```
+
+## See Also
+
+* [[SalesReceipt]]
