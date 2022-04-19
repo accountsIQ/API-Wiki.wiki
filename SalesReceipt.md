@@ -1,8 +1,6 @@
 `SalesReceipt` are transaction created when a customer produce a payment for a service or a set of goods.
 
-## SalesReceipt
-
-`SalesReceipt members`
+## SalesReceipt members
 
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
