@@ -1,7 +1,7 @@
 The GetInvoicePDFByTransactionID function will return a byte array of an invoice, that can be saved as a PDF.
 
 ## Description
-When a PDF invoice is required, a transaction can be provided to this function and a invoice pdf in a byte array will be returned and then can be saved as a PDF.
+When a PDF invoice is required, a transaction can be provided to this function and a PDF invoice in a byte array will be returned and then can be saved as a PDF.
 
 ## Declaration
 
