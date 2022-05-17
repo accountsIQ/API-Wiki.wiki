@@ -17,7 +17,7 @@ public WSResult2<Byte[]> GetInvoicePDFByTransactionID(String token, Int32 transa
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>transactionID</td><td>Int32</td><td>The ID of the transaction for the invoice you want a PDF of.</td></tr>
+<tr><td>transactionID</td><td>Int32</td><td>The ID of the transaction for the invoice you want a PDF for.</td></tr>
 </table>
 
 ## Example
