@@ -1,11 +1,7 @@
-The CreateBatchPurchasesDebitNote function post a purchases batch debit note to the transaction table. 
+The GetInvoicePDFByTransactionID function will return a byte array of an invoice, that can be saved as a PDF.
 
 ## Description
-
- * A purchases batch debit note directly post transactions to the transaction table. The postings are as follow: 
- * One Net line for each batch purchases debit note line, hitting the specified GL account of each line
- * One VAT line for each batch purchases debit note line, hitting the default Purchases VAT control account (as specified in the Required account list)
- * One balancing control line per purchases batch debit note hitting the debitors control specified on the supplier account.
+When a PDF invoice is required, a transaction can be provided to this function and a invoice pdf in a byte array will be returned and then can be saved as a PDF.
 
 ## Declaration
 
