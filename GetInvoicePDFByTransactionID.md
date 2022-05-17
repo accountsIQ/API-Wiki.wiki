@@ -27,7 +27,16 @@ The following example will generate a invoice in a byte array and save it as a P
 ### `C#`
 
 ```c#
+            Integration ws = new Integration();
 
+            string authToken = ws.Login(entityID, partnerKey, userKey);
+            if (authToken != null)
+            {
+                int invoiceId = 1486;
+                WSResult2OfArrayOfByte repsonse = ws.GetInvoicePDFByTransactionID(authToken, invoiceId);
+
+                System.IO.File.WriteAllBytes($"invoice-{invoiceId}.pdf", repsonse.Result);
+            }
 ```
 
 
