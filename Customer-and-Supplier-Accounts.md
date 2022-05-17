@@ -19,6 +19,7 @@ This section contains all the Customer and Supplier accounts related APIs:
  * [[GetCustomerBalanceInformation]]
  * [[GetCustomerDefaults]]
  * [[GetCustomersStatement]]
+ * [[GetInvoicePDFByTransactionID]]
  * [[GetNewBatchPurchasesDebitNote]]
  * [[GetNewBatchPurchasesInvoice]]
  * [[GetNewBatchSalesCreditNote]]
