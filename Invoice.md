@@ -11,6 +11,10 @@ Presentation of the Invoice data structure. Invoices can be created for customer
 <tr><td>AccountBranchID</td><td>Int32</td><td>Get/Set the branch account ID for a head office invoice.</td><td></td></tr>
 <tr><td>AccountID</td><td>Int32</td><td>Get/Set the unique identifier of the customer/supplier. 
 </td><td><li>Cannot be neagtive or 0.</li></td></tr>
+<tr><td>AccountCode</td><td>string</td><td>Get the Account Code for the invoice.
+</td><td><li></li></td></tr>
+
+
 <tr><td>AccountName</td><td>String</td><td>Get/Set the customer/supplier account name. Is is duplicated here from the customer/supplier account record has it may have changed since the Invoice was created.</td><td><li>Cannot be null or empty.</li><li>Cannot be more than 50 characters.</li></td></tr> 
 <tr><td>AccountTaxCode</td><td>String</td><td>Get/Set the account tax code if the customer/supplier uses a default tax code. This field is used only if the UseAccountTaxCode flag is set.</td><td><li>Cannot be more than 50 characters.</li></td></tr>
 <tr><td>ApprovalStatusName</td><td>String</td><td>Get the approval status.</td><td></td></tr>  
