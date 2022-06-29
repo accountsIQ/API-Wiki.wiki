@@ -13,4 +13,6 @@ This structure represents the information available on the company you are integ
 <tr><td>ContactInformation</td><td>[[WSContactInformation]]</td><td>The contact information and details used to reach the company.</td></tr>
 <tr><td>LocaleName</td><td>String</td>The name of the locale used by the company.<td></td></tr>
 <tr><td>PrecisionSetting</td><td>[[WSPrecisionSettings]]</td><td>This contains the number of decimals used by various system entries.</td></tr>
+<tr><td>RegistrationNumber</td><td>String</td><td>This is the Company Registration Number.</td></tr>
+<tr><td>TaxRegistrationNumber</td><td>String</td><td>This is the VAT/Tax Registration Number.</td></tr>
 </table>
