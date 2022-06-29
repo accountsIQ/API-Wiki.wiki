@@ -15,3 +15,8 @@ This structure represents the Customer or Supplier available contact information
 <tr><td>AuthorUserID</td><td>String</td><td>System User who created this contact record./td></tr>
 <tr><td>CreationDate</td><td>DateTime</td><td>Creation date of when this contact was created.</td></tr>CreationDate
 </table>
+
+## See Also
+
+[[GetCustomerContacts]]  
+[[GetSupplierContacts]]
