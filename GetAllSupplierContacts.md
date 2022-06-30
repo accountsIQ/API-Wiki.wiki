@@ -40,7 +40,7 @@ Dim ws As New Integration
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
-  Dim supplierContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetSupplierAllContacts(Me.auth, "TESTINTEGR").Result
+  Dim supplierContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetSupplierAllContacts(Me.auth).Result
 End If
 ```
 ## See Also
