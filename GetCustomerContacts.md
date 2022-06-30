@@ -1,16 +1,16 @@
-The `GetCustomerContacts` function retrieves all customer contacts from each customer for a an entity. 
+The `GetCustomerContacts` function retrieves all contacts for a particular Customer given its customer code from an entity. 
 
 ## Declaration
 ### `C#` 
 
 ```c#
-public WSResult2OfArrayOfWSAccountContact GetCustomerContacts(string token)
+public WSResult2OfArrayOfWSAccountContact GetCustomerContacts(string token, string customerCode)
 ```
  
 ### `Visual Basic`
 
 ```vb
-Public Function GetCustomerContacts(ByVal token As String) As WSResult2OfArrayOfWSAccountContact
+Public Function GetCustomerContacts(ByVal token As String, ByVal customerCodeAs String) As WSResult2OfArrayOfWSAccountContact
 ```
 
 ### Parameter List
@@ -18,6 +18,7 @@ Public Function GetCustomerContacts(ByVal token As String) As WSResult2OfArrayOf
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
+<tr><td>customerCode</td><td>string</td><td>The code of the customer you want to retrieve all contacts from.</td></tr>
 </table>
 
 ## Example
@@ -29,7 +30,8 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
-  var customerContacts = ws.GetCustomerContacts(auth).Result;
+  var wsCustomerContacts = ws.GetCustomerContacts(auth, "TESTINTEGR");
+  var customerContacts = wsCustomerContacts.Result;
 }
 ```
 ### `Visual Basic`
@@ -39,12 +41,12 @@ Dim ws As New Integration
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
-  Dim customerContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetCustomerContacts(Me.auth).Result
+  Dim customerContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetCustomerContacts(Me.auth, "TESTINTEGR").Result
 End If
 ```
 ## See Also
 
 [[WSAccountContact]]  
 [[WSResultStatus]]  
-[[GetSupplierContacts]]  
+[[GetCustomerContacts]]
 [[GetAllCustomerContacts]]
