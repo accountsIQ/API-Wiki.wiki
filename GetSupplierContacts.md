@@ -48,4 +48,6 @@ End If
 
 [[WSAccountContact]]  
 [[WSResultStatus]]  
-[[GetCustomerContacts]]
+[[GetCustomerContacts]]  
+[[GetAllCustomerContacts]]  
+[[GetAllSupplierContacts]]
