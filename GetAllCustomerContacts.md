@@ -29,7 +29,8 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
-  var customerContacts = ws.GetAllCustomerContacts(auth).Result;
+  var wsCustomerContacts = ws.GetAllCustomerContacts(auth).Result;
+  var customerContacts = wsCustomerContacts.Result;
 }
 ```
 ### `Visual Basic`
