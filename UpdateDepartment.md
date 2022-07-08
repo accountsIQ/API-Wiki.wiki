@@ -40,3 +40,5 @@ if( auth != null )
 ## See Also
 
 * [[UpdateDepartmentDimensionSetup]]
+* [[GetDepartmentList]]
+* [[CreateDepartment]]
