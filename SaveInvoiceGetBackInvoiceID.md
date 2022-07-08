@@ -96,8 +96,9 @@ If (Not Me.auth Is Nothing) Then
   Assert.IsTrue( invoiceID <> 0 and invoiceID <> -1 )
 End If
 ```
-## See Also
 
+## See Also
+* [[InvoiceLine]]
 * [[Customer]]
 * [[Invoice]]
 * [[WSResultStatus]]
