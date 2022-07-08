@@ -57,3 +57,6 @@ Presentation of the InvoiceLine data structure. InvoiceLine belongs to an Invoic
 <tr><td>TaxRate</td><td>Decimal</td><td>Get/Set the tax rate applied on the line.</td>
 <td><ul><li>Cannot be negative.</li></ul></td></tr>
 </table> 
+
+## See Also
+[[Invoice]]
