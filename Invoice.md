@@ -62,3 +62,6 @@ Presentation of the Invoice data structure. Invoices can be created for customer
 <tr><td>Status</td><td>String</td><td>Get the Invoice status: Processed or Posted. A posted invoice is not editable.</td><td></td></tr> 
 <tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer/supplier chooses to use the tax code from itself rather than the ones coming from the stock items. This is only useful for interactive use, on the web service this does not do anything.</td><td><li>Cannot be null</li></td></tr>
 </table>
+
+## See Also
+[[InvoiceLine]]
