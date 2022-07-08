@@ -22,3 +22,6 @@ public WSResult2<Department[]> GetDepartmentList(String token)
 * [[WSResultStatus]]
 * [[GetDepartmentById]]
 * [[GetDepartmentsByAnalysisCode]]
+* [[CreateDepartment]]
+* [[UpdateDepartment]]
+* [[UpdateDepartmentDimensionSetup]]
