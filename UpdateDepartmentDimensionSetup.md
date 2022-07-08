@@ -55,3 +55,4 @@ if( auth != null )
 
 * [[GetDepartmentList]]
 * [[UpdateDepartment]]
+* [[CreateDepartment]]
