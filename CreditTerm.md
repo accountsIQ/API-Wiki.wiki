@@ -12,3 +12,7 @@ Credit terms are associated with customer and supplier accounts. They determine 
 <tr><td>CreditDays</td><td>Int32</td><td>Get/Set the number of credit days associated with the credit term.
 </td><td><ul><li>Cannot be negative.</li><li>Cannot be more than a 255.</li></ul></td></tr>
 <tr><td>EndOfMonth</td><td>Boolean</td><td>Flag indicating whether to start counting the credit days from the invoicing date or from the end of the month following the invoicing date.</td><td><ul>
+
+## See Also
+
+* [[GetCreditTermList]]
