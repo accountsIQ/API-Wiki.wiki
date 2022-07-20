@@ -41,7 +41,7 @@ Represent a customer account in the accountsIQ system.
 <tr><td>EDICentralID</td><td>String</td><td>Get/Set the customer's central EDI identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>Email</td><td>String</td><td>Get/Set the customer's email address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>Fax</td><td>String</td><td>Get/Set the customer's fax number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
-<tr><td>GroupID</td><td>String</td><td>Get/Set the customer's group identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>GroupID</td><td>String</td><td>Get/Set the customer's group identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>HeadOfficeAccountID</td><td>String</td><td>Get/Set the customer head office account ID. If this is set, the customer must be a branch of the specified head office account.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>Hold</td><td>Int16</td><td>Get/Set the customer on hold status: <li>0: not on hold</li><li>1: on hold for orders</li><li>2: on hold for orders and deliveries</li></td><td><ul></ul></td></tr></td></tr>
 <tr><td>InternationalBankAccountNumber</td><td>String</td><td>Get/Set the customer's bank IBAN.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
