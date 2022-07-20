@@ -42,7 +42,7 @@ Represent a customer account in the accountsIQ system.
 <tr><td>Email</td><td>String</td><td>Get/Set the customer's email address.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>Fax</td><td>String</td><td>Get/Set the customer's fax number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>GroupID</td><td>String</td><td>Get/Set the customer's group identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
-<tr><td>HeadOfficeAccountID</td><td>String</td><td>Get/Set the customer head office account ID. If this is set, the customer must be a branch of the specified head office account.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
+<tr><td>HeadOfficeAccountID</td><td>String</td><td>Get/Set the customer head office account ID. If this is set, the customer must be a branch of the specified head office account.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>
 <tr><td>Hold</td><td>Int16</td><td>Get/Set the customer on hold status: <li>0: not on hold</li><li>1: on hold for orders</li><li>2: on hold for orders and deliveries</li></td><td><ul></ul></td></tr></td></tr>
 <tr><td>InternationalBankAccountNumber</td><td>String</td><td>Get/Set the customer's bank IBAN.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>IsActive</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer is active or not.</td><td><ul></ul></td></tr></td></tr>
@@ -59,7 +59,7 @@ Represent a customer account in the accountsIQ system.
 <tr><td>PriceListID</td><td>String</td><td>Get/Set the customer's price list identifier. This applies special pricing per customer based on quantity range and dates.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>  
 <tr><td>PriorityID</td><td>String</td><td>Get/Set the customer's priority identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>
 <tr><td>RegionID</td><td>String</td><td>Get/Set the customer's region identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li></ul></td></tr></td></tr>   
-<tr><td>ShipViaID</td><td>String</td><td>Get/Set the customer's shipping via identifier.</td><td><ul><li>Cannot be NULL.</li><li>Cannot be empty.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
+<tr><td>ShipViaID</td><td>String</td><td>Get/Set the customer's shipping via identifier.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr> 
 <tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer default tax code will be used over item tax codes when creating new invoices/orders/quotes from the front end.</td><td><ul></ul></td></tr></td></tr>  
 <tr><td>UseHeadOffice</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer uses the head office capabilities or not.</td><td><ul></ul></td></tr></td></tr>   
 <tr><td>VATExemptReference</td><td>String</td><td>Get/Set the customer's tax exemption reference number.</td><td><ul><li>Cannot be longer than 50 characters long.</li></ul></td></tr></td></tr>    
