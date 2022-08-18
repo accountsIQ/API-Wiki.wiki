@@ -32,8 +32,10 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>City</td><td>String</td><td>Get/Set customer/supplier city.</td><td><ul><li>Cannot be more than 50 characters</li></ul></td></tr>
 <tr><td>Contact</td><td>String</td><td>Get/Set the customer/supplier contact name.</td><td><ul><li>Cannot be more than 50 characters</li></ul></td></tr> 
 <tr><td>Country</td><td>String</td><td>Get/Set the customer/supplier country's name.</td><td><ul><li>Cannot be more than 50 characters</li></ul></td></tr>  
-<tr><td>County_State</td><td>String</td><td>Get/Set the customer/supplier county or state.</td><td><ul><li>Cannot be more than 50 characters</li></ul></td></tr>   
-<tr><td>CreationDate</td><td>DateTime</td><td>Get the order creation date.</td><td><ul></li></ul></td></tr> 
+<tr><td>County_State</td><td>String</td><td>Get/Set the customer/supplier county or state.</td><td><ul><li>Cannot be more than 50 characters</li></ul></td></tr>
+<tr><td>OrderDate</td><td>DateTime</td><td>Get the order creation date.</td><td><ul><li>Must be a valid date</li></ul></td></tr> 
+<tr><td>CreationDate</td><td>DateTime</td><td>Get the order creation date.</td><td><ul><li>Must be a valid date</li></ul></td></tr>
+<tr><td>DeliveryDate</td><td>DateTime</td><td>Get/Set the order delivery date.</td><td><ul><li>Must be a valid date</li></ul></td></tr>
 <tr><td>CurrencyCode</td><td>String</td><td>Get/Set the currency code of the order.</td><td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>
 <tr><td>DeliveryAddress1</td><td>String</td><td>Get/Set customer/supplier delivery address's first line.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
 <tr><td>DeliveryAddress2</td><td>String</td><td>Get/Set customer/supplier delivery address's second line.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
@@ -41,7 +43,6 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>DeliveryCity</td><td>String</td><td>Get/Set the customer/supplier delivery city.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>  
 <tr><td>DeliveryCounty_State</td><td>String</td><td>Get/Set customer/supplier delivery county or state.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>   
 <tr><td>DeliveryCountry</td><td>String</td><td>Get/Set the customer/supplier delivery country.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr> 
-<tr><td>DeliveryDate</td><td>DateTime</td><td>Get/Set the order delivery date.</td><td><ul></ul></td></tr> 
 <tr><td>DeliveryPostCode</td><td>String</td><td>Get/Set the customer/supplier delivery post code.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr> 
 <tr><td>DepartmentID</td><td>String</td><td>Get/Set the default department ID.</td><td><ul><li>Cannot be null</li></ul></td></tr> 
 <tr><td>DiscountRate</td><td>Decimal</td><td>Get/Set the default discount rate for the order.</td><td><ul><li>Cannot be negative</li></ul></td></tr>
@@ -63,7 +64,7 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>OrderID</td><td>Int32</td><td>Get the Order unique identifier.</td><td><ul><li>Cannot be negative or 0.</li></ul></td></tr>
 <tr><td>OrderNumber</td><td>String</td><td>Get/Set the order number. Used only if the customer/supplier does not use auto-numbering for orders.</td><td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>  
 <tr><td>PaymentMethodID</td><td>String</td><td>Get/Set the customer/supplier payment method.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>   
-<tr><td>Phone</td><td>String</td><td>Get/Set the customer/supplier phone number.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr> 
+<tr><td>Phone</td><td>String</td><td>Get/Set the customer/supplier phone number.</td><td><ul><li>Mandatory. If not empty, it cannot be more than 50 characters long</li></ul></td></tr> 
 <tr><td>PostCode</td><td>String</td><td>Get/Set customer/supplier post code.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>  
 <tr><td>QuoteID</td><td>Nullable <br> Int 32</td><td>Get the quote unique identifier if the order has been created by promoting a quote. </td><td><ul></ul></td></tr> 
 <tr><td>QuoteNumber</td><td>String</td><td>Get the quote number if the order has been created by promoting a quote.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
