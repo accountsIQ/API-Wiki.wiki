@@ -59,7 +59,7 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>Hold</td><td>Int16</td><td>Get/Set the hold status of the invoice. Unknown List Class</td><td><ul></ul></td></tr> 
 <tr><td>IsClosed</td><td>Boolean</td><td>Get whether the order has been closed or not.</td><td><ul></ul></td></tr> 
 <tr><td>Ledger</td><td>LedgerType</td><td>Get the order ledger type: Sales or Purchases.</td><td><ul></ul></td></tr> 
-<tr><td>Lines</td><td>OrderLine[]</td><td>Get the array of lines of the order. There is not limit to the amount of lines an order can have.</td><td><ul></ul></td></tr> 
+<tr><td>Lines</td><td>[[OrderLine]][]</td><td>Get the array of order lines. There is not limit to the amount of lines an order can have.</td><td><ul></ul></td></tr> 
 <tr><td>Notes</td><td>String</td><td>Get/Set some notes on the order.</td><td><ul><li>Cannot be more than 250 characters long</li></ul></td></tr>   
 <tr><td>OrderID</td><td>Int32</td><td>Get the Order unique identifier.</td><td><ul><li>Cannot be negative or 0.</li></ul></td></tr>
 <tr><td>OrderNumber</td><td>String</td><td>Get/Set the order number. Used only if the customer/supplier does not use auto-numbering for orders.</td><td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>  
@@ -74,3 +74,8 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>TransferReference</td><td>String</td><td>Get the transfer reference if the purchase order was transferred as a quote from a franchisee to a franchisor.</td><td><ul></ul></td></tr> 
 <tr><td>UseAccountTaxCode</td><td>Boolean</td><td>Get/Set a flag indicating whether the customer/supplier chooses to use the tax code from itself rather than the ones coming from the stock items. This is only useful for interactive use, on the web service this does not do anything.</td><td><ul><li>Cannot be null</li></ul></td></tr>
 </table>
+
+## See Also
+
+* [[OrderLine]]
+* [[SaveOrderGetBackOrderID]]
