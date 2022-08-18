@@ -18,7 +18,7 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Cannot be negative</li><li>Cannot be >= 1</li></ul></td></tr>
 <tr><td>InvoicedQuantity</td><td>Decimal</td><td>Get the quantity that was delivered and invoiced from the current order line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
-<tr><td>LocationID</td><td>String</td><td>Get/Set the location ID of by the stock item to be delivered in or out of.</td>
+<tr><td>LocationID</td><td>String</td><td>Get/Set the location ID of by the stock item to be delivered in or out of. Can be obtain by calling [[GetStockItem]]</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr> 
 <tr><td>GLAccountCode</td><td>String</td><td>Get/Set the nominal account code used during the line posting to the transaction table.</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr> 
@@ -48,7 +48,7 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li><li>Must be upper case</li></ul></td></tr>
 <tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
-<tr><td>SublocationID</td><td>String</td><td>Get/Set the sub-location ID of the stock item to be delivered in or out of.</td>
+<tr><td>SublocationID</td><td>String</td><td>Get/Set the sub-location ID of the stock item to be delivered in or out of. Can be obtain by calling [[GetStockItem]]</td>
 <td><ul><li>Cannot be null</li></ul></td></tr>
 <tr><td>TaxAmount</td><td>Decimal</td><td>Get/Set the tax amount used on the line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
@@ -57,3 +57,8 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <tr><td>TaxRate</td><td>Decimal</td><td>Get/Set the tax rate applied on the line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr> 
 </table>
+
+## See Also
+
+* [[Order]]
+* [[SaveOrderGetBackOrderID]]
