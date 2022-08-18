@@ -18,7 +18,7 @@ Public Function SaveOrderGetBackOrderID(ByVal token As String, ByVal Order As Or
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>Order</td><td>Order</td><td>Order to save/update back to the system.</td>
+<tr><td>[[Order]]</td><td>Order</td><td>Order to save/update back to the system.</td>
 <tr><td>create</td><td>[[Boolean]]</td><td>Flag indicating whether to create the Order if it does not already exist. If the Order already exist the flag is ignored. If the Order does not already exist and the flag is on, the Order is created. If the Order does not already exist and the flag is off, the Order is not created.</td>
 <tr><td>OrderID</td><td>Int32</td><td>This is an out parameter. It will contain the ID of the Order after creation.</td>
 </table> 
