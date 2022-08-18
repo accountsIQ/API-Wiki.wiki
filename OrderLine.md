@@ -6,6 +6,10 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th><th>Constraints</th></tr>
+<tr><td>StockItemID</td><td>String</td><td>Get/Set the stock item used on the order line.</td>
+<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li><li>Must be upper case</li></ul></td></tr>
+<tr><td>StockItemDescription</td><td>String</td><td>Get/Set the description of the stock item used on the line.</td>
+<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 500 characters</li></ul></td></tr> 
 <tr><td>ActualPrice</td><td>Decimal</td><td>Get/Set the actual price of the item, i.e. the price once discounted.</td>
 <td><ul><li>Cannot be negative.</li></ul></td></tr>
 <tr><td>CreationDate</td><td>DateTime</td><td>Get the creation date of the line.</td>
@@ -23,6 +27,8 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>GLAccountCode</td><td>String</td><td>Get/Set the nominal account code used during the line posting to the transaction table.</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr> 
+<tr><td>OpeningStockGLAccountCode</td><td>String</td><td>Get/Set the opening stock GL account code that will be used during the posting of the invoice to the transaction table.</td>
+<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr>
 <tr><td>GrossAmount</td><td>Decimal</td><td>Get/Set the gross amount of the order line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>  
 <tr><td>NetAmount</td><td>Decimal</td><td>Get the net amount of the line.</td>
@@ -31,8 +37,6 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Cannot be more than 250 characters</li></ul></td></tr>  
 <tr><td>Notes2</td><td>String</td><td>Get/Set the notes attached to the order.</td>
 <td><ul><li>Cannot be more than 250 characters</li></ul></td></tr>  
-<tr><td>OpeningStockGLAccountCode</td><td>String</td><td>Get/Set the opening stock GL account code that will be used during the posting of the invoice to the transaction table.</td>
-<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr>
 <tr><td>OrderID</td><td>Int32</td><td>Get the reference of the order the line belongs to.</td>
 <td><ul></ul></td></tr> 
 <tr><td>OrderItemID</td><td>Int32</td><td>Get the unique identifier of the order line.</td>
@@ -43,13 +47,8 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul></ul></td></tr>    
 <tr><td>StockItemCost</td><td>Decimal</td><td>Get/Set the stock item cost: used for average costing calculation, cost of sales postings and margin analysis.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr> 
-<tr><td>StockItemDescription</td><td>String</td><td>Get/Set the description of the stock item used on the line.</td>
-<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 500 characters</li></ul></td></tr> 
-<tr><td>StockItemID</td><td>String</td><td>Get/Set the stock item used on the order line.</td>
-<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li><li>Must be upper case</li></ul></td></tr>
 <tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
-
 <tr><td>TaxAmount</td><td>Decimal</td><td>Get/Set the tax amount used on the line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>TaxCode</td><td>String</td><td>Get/Set the tax code used on the order line.</td>
