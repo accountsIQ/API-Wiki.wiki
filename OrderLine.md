@@ -10,7 +10,7 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li><li>Must be upper case</li></ul></td></tr>
 <tr><td>StockItemDescription</td><td>String</td><td>Get/Set the description of the stock item used on the line.</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 500 characters</li></ul></td></tr> 
-<tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.</td>
+<tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.When the stock item price is recalculated, the actual price, net amount, tax amount and gross amount are recalculated</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>ActualPrice</td><td>Decimal</td><td>Get the actual price of the item, i.e. the price once discounted.</td>
 <td><ul><li>Cannot be negative.</li></ul></td></tr>
