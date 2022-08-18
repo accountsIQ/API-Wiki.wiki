@@ -10,7 +10,9 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li><li>Must be upper case</li></ul></td></tr>
 <tr><td>StockItemDescription</td><td>String</td><td>Get/Set the description of the stock item used on the line.</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 500 characters</li></ul></td></tr> 
-<tr><td>ActualPrice</td><td>Decimal</td><td>Get/Set the actual price of the item, i.e. the price once discounted.</td>
+<tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.</td>
+<td><ul><li>Cannot be negative</li></ul></td></tr>
+<tr><td>ActualPrice</td><td>Decimal</td><td>Get the actual price of the item, i.e. the price once discounted.</td>
 <td><ul><li>Cannot be negative.</li></ul></td></tr>
 <tr><td>CreationDate</td><td>DateTime</td><td>Get the creation date of the line.</td>
 <td><ul><li>Must be a valid date.</li></ul></td></tr>
@@ -47,8 +49,6 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul></ul></td></tr>    
 <tr><td>StockItemCost</td><td>Decimal</td><td>Get/Set the stock item cost: used for average costing calculation, cost of sales postings and margin analysis.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr> 
-<tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.</td>
-<td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>TaxAmount</td><td>Decimal</td><td>Get/Set the tax amount used on the line.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>TaxCode</td><td>String</td><td>Get/Set the tax code used on the order line.</td>
