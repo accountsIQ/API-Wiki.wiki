@@ -9,7 +9,7 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <tr><td>ActualPrice</td><td>Decimal</td><td>Get/Set the actual price of the item, i.e. the price once discounted.</td>
 <td><ul><li>Cannot be negative.</li></ul></td></tr>
 <tr><td>CreationDate</td><td>DateTime</td><td>Get the creation date of the line.</td>
-<td><ul></ul></td></tr>
+<td><ul><li>Must be a valid date.</li></ul></td></tr>
 <tr><td>DeliveredQuantity</td><td>Decimal</td><td>Get the quantity that was already delivered from the order line.</td>
 <td><ul><li>Cannot be negative.</li><li>Cannot be less than the invoiced quantity.</li></ul></td></tr>
 <tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department identifier.</td>
