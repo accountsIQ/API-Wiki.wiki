@@ -18,7 +18,8 @@ Public Function AddAnalysisCode(String token, String groupID, WSAnalysisDimensio
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>invoice</td><td>Invoice</td><td>Invoice to save/update back to the system. </td>
+<tr><td>groupID</td><td>String</td><td>The analysis group where to add the new analysis code (values: A1, A2, A3, A4, A5, A6)</td>
+<tr><td>analysisCode</td><td>[[WSAnalysisDimensionCode]]</td><td>The new analysis code to be added.</td>
 <tr><td>create</td><td>Boolean</td><td>lag indicating whether to create the invoice if it does not already exist. If the invoice already exist the flag is ignored. If the invoice does not already exist and the flag is on, the invoice is created. If the invoice does not already exist and the flag is off, the invoice is not created. If the invoice does not already exist and the flag is off, the invoice is not created. </td>
 </table>
 
@@ -97,6 +98,4 @@ End If
 ```
 ## See Also
 
-* [[Customer]]
-* [[Invoice]]
-* [[WSResultStatus]]
+* [[WSAnalysisDimensionCode]]
