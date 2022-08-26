@@ -1,4 +1,4 @@
-The `AddAnalysisCode` function adds a new Analysis Code to one of the 6 Analsis Groups (A1, A2, A3, A4, A5 or A6)
+The `AddAnalysisCode` function adds a new Analysis Code to one of the 6 Analysis Groups (A1, A2, A3, A4, A5 or A6)
 
 ## Declaration
 
