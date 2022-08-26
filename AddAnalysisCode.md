@@ -1,4 +1,4 @@
-The `AddAnalysisCode` function saves a modified invoice back to the system. 
+The `AddAnalysisCode` function adds a new Analysis Code to one of the 6 Analsis Groups (A1, A2, A3, A4, A5 or A6)
 
 ## Declaration
 
@@ -18,9 +18,9 @@ Public Function AddAnalysisCode(String token, String groupID, WSAnalysisDimensio
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>groupID</td><td>String</td><td>The analysis group where to add the new analysis code (values: A1, A2, A3, A4, A5, A6)</td>
+<tr><td>groupID</td><td>String</td><td>The analysis group where to add the new analysis code (A1, A2, A3, A4, A5 or A6)</td>
 <tr><td>analysisCode</td><td>[[WSAnalysisDimensionCode]]</td><td>The new analysis code to be added.</td>
-<tr><td>create</td><td>Boolean</td><td>Flag indicating whether to create the analysis code if it does not already exist. If the analysis code already exist the flag is ignored. If the analysis code does not already exist and the flag is on, it is is created. If it does not already exist and the flag is off, the analysis code is not created. If the analysis code does not already exist and the flag is off, the analysis code is not created.</td>
+<tr><td>create</td><td>Boolean</td><td>Flag indicating whether to create the analysis code if it does not already exist. If the analysis code already exist the flag is ignored. If the analysis code does not already exist and the flag is on, it is is created. If it does not already exist and the flag is off, the analysis code is not created</td>
 </table>
 
 ## Example
