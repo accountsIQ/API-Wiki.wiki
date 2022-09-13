@@ -1,15 +1,18 @@
 The `GetSupplierBalanceInformation` function returns the queried accounts balance and credit limit at the specified date. 
 
 ## Declaration
+
 ### `C#`
+
 ```c#
 public WSResult2OfArrayOfAccountBalanceInformation GetSupplierBalanceInformation(string token, DateTime edt, string[] SupplierCodes)
 ```
+
 ### `Visual Basic`
 
+```vb
 Public Function GetSupplierBalanceInformation(ByVal token As String, ByVal edt As DateTime, ByVal SupplierCodes As String()) As WSResult2OfArrayOfAccountBalanceInformation
-```vb 
-
+```
 ## Parameter List
 
 <table>
