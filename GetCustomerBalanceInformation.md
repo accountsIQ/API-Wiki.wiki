@@ -14,6 +14,7 @@ public WSResult2OfArrayOfAccountBalanceInformation GetCustomerBalanceInformation
 Public Function GetCustomerBalanceInformation(ByVal token As String, ByVal edt As DateTime, ByVal customerCodes As String()) As WSResult2OfArrayOfAccountBalanceInformation
 ```
 ## Parameter List
+
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
