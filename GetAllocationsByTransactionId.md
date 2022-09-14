@@ -22,7 +22,7 @@ Public Function GetAllocationsByTransactionId(ByVal token As String, ByVal trans
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>Token</td><td>String</td><td>The session token retrieved during authentication.</td></tr>
-<tr><td>TransactionId</td><td>String</td><td>The allocation records will be retrieved for the uniquely identified by this transaction ID. Only transactions linked to a debtor or a creditor will have allocations. General journals, bank transactions, etc. do not have any allocations.</td></tr>
+<tr><td>transactionId</td><td>String</td><td>The allocation records will be retrieved for the uniquely identified by this transaction ID. Only transactions linked to a debtor or a creditor will have allocations. General journals, bank transactions, etc. do not have any allocations.</td></tr>
 </table>
 
 ## Example
