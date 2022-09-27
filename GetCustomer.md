@@ -1,4 +1,4 @@
-The `GetCustomer`function retrieves a single Customer given its customer code from an entity. 
+The `GetCustomer`function retrieves a single [[Customer]] given its customer code from an entity. 
 
 ## Declaration
 ### `C#` 
@@ -46,5 +46,5 @@ End If
 ```
 ## See Also
 
-Customer
-WSResultStatus
+[[Customer]]
+[[WSResultStatus]]
