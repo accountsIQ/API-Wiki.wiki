@@ -46,5 +46,4 @@ End If
 ```
 ## See Also
 
-Supplier
-WSResultStatus
+[[Supplier]]
