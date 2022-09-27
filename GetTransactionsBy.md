@@ -51,7 +51,7 @@ if( auth != null )
             Console.WriteLine(String.Format("Found {0} transactions", transactions.Result));
             foreach(var transaction in transactions.Result)
             {
-                  Console.WriteLine(String.Format("Transaction [{0}] {1} on the {2} for {3}:", transaction.TransactionID, transaction.AccountCode, transaction.TransactionDate, transaction.ControlAmount));
+                  Console.WriteLine(String.Format("Transaction [{0}] for Account {1} on the {2} for amount {3}:", transaction.TransactionID, transaction.AccountCode, transaction.TransactionDate, transaction.ControlAmount));
                   foreach(var line in transaction.LineDetails)
                   {
                         Console.WriteLine(String.Format("\t- {0} on {1} with department {2} {3}", line.Amount, line.GLAccountCode, line.DeparmentID, line.IsControlLine ? "[Control]" : line.IsTaxLine ? "[Tax]" : ""));
