@@ -1,4 +1,4 @@
-The `GetSupplier`function retrieves a single Supplier given its supplier code from an entity. 
+The `GetSupplier`function retrieves a single [[Supplier]] given its supplier code from an entity. 
 
 ## Declaration
 ### `C#` 
@@ -31,7 +31,7 @@ String auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
   WSResult2OfSupplier wssupplier = ws.GetSupplier(auth, "TESTINTEGR");
-  [[Supplier]] supplier = wssupplier.Result;
+  Supplier supplier = wssupplier.Result;
 }
 ```
 ### `Visual Basic`
@@ -41,7 +41,7 @@ Dim ws As New Integration
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
-  Dim supplier As [[Supplier]] = Me.ws.GetSupplier(Me.auth, "TESTINTEGR").Result
+  Dim supplier As Supplier = Me.ws.GetSupplier(Me.auth, "TESTINTEGR").Result
 End If
 ```
 ## See Also
