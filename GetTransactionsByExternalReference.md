@@ -17,7 +17,7 @@ The query itself follows this structure `WSGetTransactionsByExternalReferenceQue
 <tr><td>ToDate</td><td>DateTime</td><td>Any transaction must have a date after to this date if given (inclusive).</td><td>No</td></tr>
 <tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to transactions with a type in the provided list. See [[TransactionTypes]] for the list of all transaction types.</td><td>No</td></tr>
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to transactions linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
-<tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to transactions having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
+<tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to transactions having at least one line bearing any of the given department IDs.</td><td>No</td></tr>
 </table>
 
 
