@@ -20,7 +20,7 @@ The query itself follows this structure `WSGetTransactionsByQuery` with the foll
 <tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to transactions with a type in the provided list. See [[TransactionTypes]] for the list of all transaction types.</td><td>No</td></tr>
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to transactions linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
 <tr><td>TransactionIDsFilter</td><td>Int32[]</td><td>Limits the result set to transactions linked to the transacion IDs.</td><td>No</td></tr>
-<tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to transactions having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
+<tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to transactions having at least one line bearing any of the given department IDs.</td><td>No</td></tr>
 <tr><td>FromPeriodDate</td><td>DateTime</td><td>Any transaction must have a period start date after to this date if given (inclusive).</td><td>No</td></tr>
 <tr><td>ToPeriodDate</td><td>DateTime</td><td>Any transaction must have a period end date before to this date if given (inclusive).</td><td>No</td></tr>
 <tr><td>ExcludeReconciliationInformation</td><td>Boolean</td><td>If true won't return transactions related to reconciliation process.</td><td>No</td></tr>
