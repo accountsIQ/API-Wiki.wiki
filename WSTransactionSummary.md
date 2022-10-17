@@ -15,6 +15,8 @@ This structure represents a transaction.
 <tr><td>TransactionDate</td><td>DateTime</td><td>Contains the transaction date.</td></tr>
 <tr><td>FinancialYear</td><td>Int32</td><td>Contains the financial year in which the transaction falls. It may be different from the calendar year.</td></tr>
 <tr><td>PeriodNumber</td><td>Int32</td><td>Contains the period number (starting from 1) in which the transaction falls. It may be different from the month number, depending on the financial year start/end.</td></tr>
+<tr><td>PeriodName</td><td>Int32</td><td>Contains the period name in which the transaction falls. It may be different from the month name, depending on the financial year start/end.</td></tr>
+<tr><td>PeriodDate</td><td>Decimal</td><td>Contains the period date in which the transaction falls.</td></tr>
 <tr><td>CreationDate</td><td>DateTime</td><td>Physical date in which the system received the transaction.</td></tr>
 <tr><td>CurrencyCode</td><td>String</td><td>Currency code for the control line. Only valid for debtors and creditors transactions.</td></tr>
 <tr><td>LineDetails</td><td>[[WSTransactionDetail]][]</td><td>Contains the list of lines making up the different movements inside the transaction.</td></tr>
