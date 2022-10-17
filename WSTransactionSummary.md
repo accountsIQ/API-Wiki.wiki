@@ -30,4 +30,5 @@ The following fields are part of the same structure but only make sense for cred
 <tr><td>ControlAmount</td><td>Decimal</td><td>If set, it contains the amount of the control line. Only valid for debtors and creditors transactions.</td></tr>
 <tr><td>OutstandingAmount</td><td>Decimal</td><td>If set, it contains the amount outstanding on the transaction. Only valid for debtors and creditors transactions.</td></tr>
 <tr><td>ControlBCAmount</td><td>Decimal</td><td>If set, it contains the amount of the control line in base currency. Only valid for debtors and creditors transactions.</td></tr>
+<tr><td>TransactionBankGLAccountNumber</td><td>String</td><td>If set, it will contain the Account's Bank GL Account Number used at the moment this transaction was posted to the Transactions table. It is more common for Sales Receipt (SR) and Purchase Payment (PP) transactions.</td></tr>
 </table>
