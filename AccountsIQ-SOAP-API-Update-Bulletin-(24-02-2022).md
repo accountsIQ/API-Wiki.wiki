@@ -1,13 +1,6 @@
 <table role="presentation" style="width: 94%; max-width: 750px; border: none; border-spacing: 0px; text-align: left; font-family: Arial, sans-serif; font-size: 16px; line-height: 22px; color: rgb(54, 54, 54) !important;">
    <tbody>
       <tr>
-         <td valign="middle" align="center" style="background-color: rgb(22, 44, 82) !important;">
-            <div style="height:15px; margin:0 auto" aria-hidden="true">&nbsp;</div>
-            <div style=""><img data-imagetype="External" src="https://linkprotect.cudasvc.com/url?a=https%3a%2f%2feu1.accountsiq.com%2fsystem%2fmenu%2fimg%2flogo_new.png&amp;c=E,1,VJgLM1odM4KLn_J6OvR5rW-g9tsif7zO2H2P1Jih0Y8SL6zLZU2_94woDzGMw9ifBPAK7aPAIRIh_gGEY0N43ehd4jhUjR5EGn7q0UtZYer2E81J&amp;typo=1" width="300" height="45" alt="AccountsIQ" style="width:250px; max-width:100%; height:auto; border:none; text-decoration:none; display:block; margin-left:auto; margin-right:auto"> </div>
-            <div style="height:15px; margin:0 auto" aria-hidden="true">&nbsp;</div>
-         </td>
-      </tr>
-      <tr>
          <td style="padding: 0px 30px 30px; background-color: rgb(255, 255, 255) !important;">
             <h1 style="color: rgb(22, 44, 94) !important; margin-top: 10px; margin-bottom: 16px; font-size: 26px; line-height: 32px; font-weight: bold; letter-spacing: -0.02em;">Welcome to the API update bulletin! </h1>
             <p style="margin:0">You are receiving this as a registered user on our API who has opted in during your initial setup. This bulletin will notify you of any changes, additions and bug fixes made to the API in general. <br aria-hidden="true"><br aria-hidden="true">These changes should not affect existing integrations. An update will only be required if you wish to take advantage of the new methods or fields added, unless otherwise stated. <br aria-hidden="true"><br aria-hidden="true">Please refer to the <a href="https://github.com/accountsIQ/API-Wiki/wiki" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-safelink="true" data-linkindex="0">API wiki</a> for more details on the API, and contact us if you require a Postman Collection to be sent to you. <br aria-hidden="true"></p>
