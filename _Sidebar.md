@@ -1,6 +1,6 @@
 [[AccountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
 
- * [[AccountsIQ-SOAP-API-Update-Bulletins]]
+ * [SOAP-API-Update-Bulletins](https://github.com/accountsIQ/API-Wiki/wiki/AccountsIQ-SOAP-API-Update-Bulletins)
  * [[API]]
  * [[Banks]]
  * [[Customer and Supplier Accounts]]
