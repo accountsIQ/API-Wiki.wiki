@@ -1,5 +1,6 @@
 [[AccountsIQ System|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
 
+ * [[API Bulletin Updates]]
  * [[API]]
  * [[Banks]]
  * [[Customer and Supplier Accounts]]
