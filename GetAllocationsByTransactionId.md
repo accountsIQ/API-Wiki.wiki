@@ -61,4 +61,4 @@ if( auth != null )
 ``` 
 ## See Also
 
-* [[AllocationTransactionDTO]]
+* [[WSAllocationTransactionDTO]]
