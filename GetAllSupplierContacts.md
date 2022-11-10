@@ -29,7 +29,7 @@ Integration ws = new Integration();
 String auth = ws.Login(entityID, partnerKey, userKey);
 if (auth != null)
 {
-  var wsSupplierContacts = ws.GetSupplierAllContacts(auth, "TESTINTEGR");
+  var wsSupplierContacts = ws.GetAllSupplierContacts(auth, "TESTINTEGR");
   var supplierContacts = wsSupplierContacts.Result;
 }
 ```
@@ -40,7 +40,7 @@ Dim ws As New Integration
 
 Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
-  Dim supplierContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetSupplierAllContacts(Me.auth).Result
+  Dim supplierContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetAllSupplierContacts(Me.auth).Result
 End If
 ```
 ## See Also
