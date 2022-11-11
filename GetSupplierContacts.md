@@ -1,5 +1,7 @@
 The `GetSupplierContacts` function retrieves all contacts for a particular Supplier given its supplier code from an entity. 
 
+HelpJuice link [How do I Maintain Supplier (Vendor) Master Records?](https://aiq.helpjuice.com/purchasing/285990-how-do-i-maintain-supplier-master-records)
+
 ## Declaration
 ### `C#` 
 
