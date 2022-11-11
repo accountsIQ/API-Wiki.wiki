@@ -1,5 +1,8 @@
 The `GetCustomerContacts` function retrieves all contacts for a particular Customer given its customer code from an entity. 
 
+HelpJuice link [How do I Maintain Customer Master Records?](https://aiq.helpjuice.com/sales-system/283401-how-do-i-maintain-customer-master-records)  
+HelpJuice link [Adding & Editing a Customer Account](https://aiq.helpjuice.com/sales-system/adding-&-editing-a-customer-account)  
+
 ## Declaration
 ### `C#` 
 
