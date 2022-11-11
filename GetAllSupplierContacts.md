@@ -1,5 +1,7 @@
 The `GetAllSupplierContacts` function retrieves all customer contacts from each customer for a an entity.
 
+HelpJuice link [How do I Maintain Supplier (Vendor) Master Records?](https://aiq.helpjuice.com/purchasing/285990-how-do-i-maintain-supplier-master-records)
+
 ## Declaration
 ### `C#` 
 
