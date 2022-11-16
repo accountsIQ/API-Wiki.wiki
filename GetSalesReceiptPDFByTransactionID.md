@@ -39,4 +39,6 @@ The following example will generate a receipt in a byte array and save it as a P
       }
 ```
 
+## See Also
 
+* [[GetInvoicePDFByTransactionID]]
