@@ -15,4 +15,9 @@ This structure represents a transaction line.
 <tr><td>BCAmount</td><td>Decimal</td><td>Amount of the transaction line. Positive for an increase in balance and negative for a decrease. It is expressed in the currency of the system.</td></tr>
 <tr><td>TaxID</td><td>String</td><td>This can be null. If not, it contains the ID of a tax code linked to the current transaction line then this informs on the tax code and rate being applied.</td></tr>
 <tr><td>DepartmentID</td><td>String</td><td>This can be null. If not, it contains the department ID that has been linked with the movement. It is used for reporting purposes.</td></tr>
+<tr><td>IsReconciled</td><td>Boolean</td><td></td></tr>
+<tr><td>Description</td><td>String</td><td></td></tr>
+<tr><td>TransactionDate</td><td>String</td><td></td></tr>
+<tr><td>PeriodDate</td><td>String</td><td></td></tr>
+<tr><td>ExchangeRate</td><td>Decimal</td><td></td></tr>
 </table>
