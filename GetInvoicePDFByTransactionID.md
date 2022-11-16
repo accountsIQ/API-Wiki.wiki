@@ -1,7 +1,7 @@
-The GetInvoicePDFByTransactionID function will return a byte array of an invoice, that can be saved as a PDF.
+The GetInvoicePDFByTransactionID function will return a byte array of a Sales Invoice, that can be saved as a PDF. Purchases Invoices won't work.
 
 ## Description
-When a PDF invoice is required, a transaction can be provided to this function and a PDF invoice in a byte array will be returned and then can be saved as a PDF.
+When a PDF sales invoice is required, a transaction can be provided to this function and a PDF sales invoice in a byte array will be returned and then can be saved as a PDF.
 
 ## Declaration
 
@@ -32,10 +32,10 @@ The following example will generate a invoice in a byte array and save it as a P
       string authToken = ws.Login(entityID, partnerKey, userKey);
       if (authToken != null)
       {
-          int invoiceId = 1486;
-          WSResult2OfArrayOfByte response= ws.GetInvoicePDFByTransactionID(authToken, invoiceId);
+          int salesInvoiceId = 1486;
+          WSResult2OfArrayOfByte response= ws.GetInvoicePDFByTransactionID(authToken, salesInvoiceId);
 
-          System.IO.File.WriteAllBytes($"invoice-{invoiceId}.pdf", response.Result);
+          System.IO.File.WriteAllBytes($"invoice-{salesInvoiceId}.pdf", response.Result);
       }
 ```
 
