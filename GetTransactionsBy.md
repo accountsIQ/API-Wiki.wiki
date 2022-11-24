@@ -1,4 +1,4 @@
-The `GetTransactionsBy` method returns a the list of transactions matching a set of other filters specified on the query sent in the request.
+The `GetTransactionsBy` method returns a the list of transactions matching a set of other filters specified on the query sent in the request.  
 The maximum number of records returned per call is 10,000 transactions - if your query returns more rows you'll need to use the "Skip" parameter to get the next page of results.
 
 ## Parameter List
