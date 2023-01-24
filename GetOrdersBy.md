@@ -21,6 +21,7 @@ The query itself follows this structure `WSGetOrdersByQuery` with the following 
 <tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to orders having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
 <tr><td>OrderIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders with the IDs.</td><td>No</td></tr>
 <tr><td>Status</td><td>String</td><td>Limits the result set to orders having the status required, i.e. "Reserved","PartiallyDelivered","FullyDelivered,"Completed","Closed"</td><td>No</td></tr>
+<tr><td>Ledger</td><td>String</td><td>Limits the result set to orders having the Ledger required, i.e. "Sales","Purchases"</td><td>No</td></tr>
 </table>
 
 
