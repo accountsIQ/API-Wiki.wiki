@@ -17,11 +17,10 @@ The query itself follows this structure `WSGetOrdersByQuery` with the following 
 <tr><td>FromCreationDate</td><td>DateTime</td><td>Any Order created after this date (inclusive).</td><td>Yes</td></tr>
 <tr><td>ToCreationDate</td><td>DateTime</td><td>Any Order created before this date (inclusive).</td><td>Yes</td></tr>
 <tr><td>Skip</td><td>int</td><td>Number of records to skip</td><td>No</td></tr>
-<tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to orders with a type in the provided list. "PI", "PN", "SI", "SN"</td><td>No</td></tr>
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
 <tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to orders having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
 <tr><td>OrderIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders with the IDs.</td><td>No</td></tr>
-<tr><td>Status</td><td>String</td><td>Limits the result set to orders having the status required, i.e. "Posted"</td><td>No</td></tr>
+<tr><td>Status</td><td>String</td><td>Limits the result set to orders having the status required, i.e. "Reserved","PartiallyDelivered","FullyDelivered,"Completed","Closed"</td><td>No</td></tr>
 </table>
 
 
