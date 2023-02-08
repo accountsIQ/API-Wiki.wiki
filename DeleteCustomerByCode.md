@@ -24,7 +24,10 @@ Public Function DeleteCustomerByCode(ByVal token As String, ByVal customerCode A
 <tr><td>customerCode</td><td>String</td><td>The customer account code linked to the customer account that is to be deleted.</td>
 </table>
 
-[DeleteCustomerByCode](https://github.com/accountsIQ/API-Wiki/wiki/DeleteCustomerByCode)
-[DeleteCustomerById](https://github.com/accountsIQ/API-Wiki/wiki/DeleteCustomerById)
-[DeleteSupplierByCode](https://github.com/accountsIQ/API-Wiki/wiki/DeleteSupplierByCode)
-[DeleteSupplierById](https://github.com/accountsIQ/API-Wiki/wiki/DeleteSupplierById)
+
+## See Also
+
+* [[DeleteCustomerByCode]]
+* [[DeleteCustomerById]]
+* [[DeleteSupplierByCode]]
+* [[DeleteSupplierById]]
