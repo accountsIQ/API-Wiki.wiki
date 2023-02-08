@@ -7,13 +7,13 @@ Delete a customer account according to its account Id.
 ### `C#`
 
 ```c#
-public WSResultStatus DeleteCustomerByCode(string token, String customerId)
+public WSResultStatus DeleteCustomerById(string token, String customerId)
 ```
  
 ### `Visual Basic`
 
 ```vb
-Public Function DeleteCustomerByCode(ByVal token As String, ByVal customerId As String) As WSResultStatus
+Public Function DeleteCustomerById(ByVal token As String, ByVal customerId As String) As WSResultStatus
 ```
 
 ## Parameter List
