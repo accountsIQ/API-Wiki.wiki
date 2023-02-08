@@ -1,6 +1,7 @@
-The `CheckSupplierDefaultsValidity` function indicates whether the Supplier defaults currently saved in the system are valid or not. They could be invalid following an import which changed all GL categories and tax codes for example. 
-
-This way, it is possible to determine whether the defaults are correct and can be used to create new codes or need to be adjusted with the `GetSupplierDefaults`/`SaveSupplierDefaults` methods. 
+Delete a customer according to its code. The account will be deleted:
+* If it exists.
+* If the FS isBackToBackOrdering is enabled and the account is a Franchise, the account cannot be deleted and an error will be returned.
+* If the accounts is link to either a transaction, an invoice, an order, a quote, an item price, it cannot be deleted.
 
 ## Declaration
 
