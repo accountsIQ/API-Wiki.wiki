@@ -1,5 +1,5 @@
-The `GetOrdersBy` method returns a the list of Orders which match the query parameter supplied.
-Careful, this method doesn't implement paging when returning the data. It's strongly reccomended that you use [[GetOrdersByPaginated]] instead.
+The `GetOrdersBy` method returns a the list of Orders which match the query parameter supplied.  
+Careful, this method doesn't implement paging when returning the data. It's strongly reccomended that you use [[GetOrdersByPaged]] instead.
 
 ## Parameter List
 
