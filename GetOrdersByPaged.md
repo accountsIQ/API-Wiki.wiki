@@ -39,11 +39,11 @@ if( auth != null )
 {
       var query = new WSGetOrdersByQuery()
       {
-            Status = "Posted",
+            Status = "Complete",
             FromDate = DateTime.Parse("2014-09-1"),
             ToDate = DateTime.Parse("2014-09-20")
       };
-      var orders = ws.GetOrdersBy(auth, query);
+      var orders = ws.GetOrdersByPaged(auth, query);
 
       if( orders.Status == OperationStatus.Success )
       {
