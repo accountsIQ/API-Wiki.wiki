@@ -1,4 +1,4 @@
-The `UpdateSupplier` function updates a single Supplier back to an entity. 
+The `UpdateSupplier` function creates or updates a single Supplier back to an entity. 
 
 ## Declaration
 ### `C#`
