@@ -1,4 +1,4 @@
-The `UpdateCustomer` function updates a single Customer back to an entity. 
+The `UpdateCustomer` function creates or updates a single Customer back to an entity. 
 
 ## Declaration
 ### `C#`
