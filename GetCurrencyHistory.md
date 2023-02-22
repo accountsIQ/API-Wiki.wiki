@@ -5,7 +5,7 @@ The `GetCurrencyHistory` receives a CurrencyCode as a parameter and retrieves th
 ### `C#`
 
 ```c#
-public WSResult2<* [[CurrencyHistory]][]> GetCurrencyHistory(String token, String currencyCode)
+public WSResult2<[[CurrencyHistory]][]> GetCurrencyHistory(String token, String currencyCode)
 ``` 
 
 ## Parameter List
