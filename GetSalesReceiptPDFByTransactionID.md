@@ -1,4 +1,4 @@
-The GetSalesReceiptPDFByTransactionID function will return a byte array of a Sales Receipt, that can be saved as a PDF. Purchases Ledger won't work.
+The GetSalesReceiptPDFByTransactionID function will return a byte array of a Sales Receipt, which can be saved as a PDF. Purchases Ledger won't work.
 
 ## Description
 When a PDF sales receipt is required, a transaction can be provided to this function and a PDF sales receipt in a byte array will be returned and then can be saved as a PDF.
