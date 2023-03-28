@@ -1,4 +1,4 @@
-The `AttachDocument` function .....
+The `AttachDocument` function will add documents to transactions. They'll be visible in the Document Manager feature in the system.
 
 ## Declaration
 
