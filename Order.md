@@ -47,7 +47,7 @@ Presentation of the Order data structure. Orders can be created for customers an
 <tr><td>DepartmentID</td><td>String</td><td>Get/Set the default department ID.</td><td><ul><li>Cannot be null</li></ul></td></tr> 
 <tr><td>DiscountRate</td><td>Decimal</td><td>Get/Set the default discount rate for the order.</td><td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>ExchangeRate</td><td>Decimal</td><td>Get/Set the currency exchange rate between the customer/supplier currency and the system base currency for the current order.</td><td><ul><li>Cannot be negative or 0</li></ul></td></tr> 
-<tr><td>ExternalReference</td><td>String</td><td>Get/Set the order external reference.</td><td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>
+<tr><td>ExternalReference</td><td>String</td><td>Get/Set the order external reference.</td><td><ul><li>Cannot be more than 50 characters long</li></ul></td></tr>
 <tr>
         <td>ExternalApproverName</td>
         <td>String</td>
