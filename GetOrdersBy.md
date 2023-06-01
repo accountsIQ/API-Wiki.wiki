@@ -24,6 +24,7 @@ The query itself follows this structure `WSGetOrdersByQuery` with the following 
 <tr><td>Status</td><td>String</td><td>Limits the result set to orders having the status required, i.e. "Reserved","PartiallyDelivered","FullyDelivered,"Complete","Closed"</td><td>No</td></tr>
 <tr><td>Ledger</td><td>String</td><td>Limits the result set to orders having the Ledger required, i.e. "Sales","Purchases"</td><td>No</td></tr>
 <tr><td>OrderNumbers</td><td>Array of Strings</td><td>Limits results to a set of orders linked the order. Helpful if you only have the Order numbers available.</td><td>No</td></tr>
+<tr><td>FromLastModifiedDateInUTC</td><td>DateTime</td><td>Only return data modified on/after this date in UTC time zone.</td><td>No</td></tr>
 </table>
 
 
