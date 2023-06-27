@@ -1,7 +1,7 @@
-The GetInvoicePDFByTransactionIDAndReportStyleName function will return a byte array of a Sales Invoice, that can be saved as a PDF with the style passed in the request. Purchases Invoices won't work.
+The GetInvoicePDFByTransactionIDAndReportStyleName will function in the same way as [[GetInvoicePDFByTransactionID]] however you can now pass a report style instead of the default style selected in the system. 
 
 ## Description
-When a PDF sales invoice is required, a transaction can be provided to this function and a PDF sales invoice in a byte array will be returned and then can be saved as a PDF.
+When a PDF sales invoice is required, a transaction can be provided to this function and a PDF sales invoice in a byte array will be returned and then can be saved as a PDF in the style request.
 
 ## Declaration
 
@@ -23,7 +23,7 @@ public WSResult2<Byte[]> GetInvoicePDFByTransactionIDAndReportStyleName(String t
 
 ## Example
 
-The following example will generate a invoice in a byte array and save it as a Pdf with the style passed in the request.
+The following example will generate a invoice in a byte array and save it as a Pdf in the style passed in the request.
 
 ### `C#`
 
@@ -43,5 +43,5 @@ The following example will generate a invoice in a byte array and save it as a P
 
 ## See Also
 
-* [[GetSalesReceiptPDFByTransactionID]]
 * [[GetInvoicePDFByTransactionID]]
+* [[GetSalesReceiptPDFByTransactionID]]
