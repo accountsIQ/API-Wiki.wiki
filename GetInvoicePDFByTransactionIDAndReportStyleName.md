@@ -1,7 +1,7 @@
 The GetInvoicePDFByTransactionIDAndReportStyleName will function in the same way as [[GetInvoicePDFByTransactionID]] however you can now pass a report style instead of the default style selected in the system. 
 
 ## Description
-When a PDF sales invoice is required, a transaction can be provided to this function and a PDF sales invoice in a byte array will be returned and then can be saved as a PDF in the style request.
+When a PDF sales invoice is required, a transaction can be provided to this function and a PDF sales invoice in a byte array will be returned and then can be saved as a PDF in the style passed in.
 
 ## Declaration
 
