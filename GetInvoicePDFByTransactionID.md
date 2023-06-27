@@ -42,3 +42,4 @@ The following example will generate a invoice in a byte array and save it as a P
 ## See Also
 
 * [[GetSalesReceiptPDFByTransactionID]]
+* [[GetInvoicePDFByTransactionIDAndReportStyleName]]
