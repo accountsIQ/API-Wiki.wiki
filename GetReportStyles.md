@@ -3,14 +3,6 @@ GetReportStyles will return a list of reports with their name and a list of styl
 ## Description
 When a PDF sales invoice is required, a transaction can be provided to this function and a PDF sales invoice in a byte array will be returned and then can be saved as a PDF in the style passed in.
 
-## Declaration
-
-### `C#` 
-
-```c#
-public WSResult2<WSReportStyles[]> GetReportStyles(String token, Int32 transactionID)
-```
-
 
 ## Parameter List
 
@@ -55,7 +47,7 @@ public WSResult2<WSReportStyles[]> GetReportStyles(String token, Int32 transacti
    <tr>
       <td>ReportName</td>
       <td>String</td>
-      <td>Name of the report that styles are linked to</td>
+      <td>Name of the report that the style are linked to</td>
       
    </tr>
 
