@@ -44,35 +44,7 @@ public WSResult2<WSReportStyles[]> GetReportStyles(String token, Int32 transacti
 
 </table>
 
-`WSReportStyle members`
-<table>
-   <tr>
-      <th>Name</th>
-      <th>Type</th>
-      <th>Description</th>
-   </tr>
 
-   <tr>
-      <td>ReportName</td>
-      <td>String</td>
-      <td>Name of the report that styles are linked to</td>
-      
-   </tr>
-
-   <tr>
-      <td>StyleName</td>
-      <td>string</td>
-      <td>Name of the Style. This is the value used when calling [[GetInvoicePDFByTransactionIDAndReportStyleName]]</td>
-   </tr>
-
-   <tr>
-      <td>DefaultStyle</td>
-      <td>Bool</td>
-      <td>Designates of the style is the default style for the report.</td>
-   </tr>
-
-
-</table>
 
 # See Also
 * [[GetInvoicePDFByTransactionIDAndReportStyleName]]
