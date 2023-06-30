@@ -8,11 +8,12 @@ When a PDF sales invoice is required, a transaction can be provided to this func
 ### `C#` 
 
 ```c#
-public WSResult2<Byte[]> GetInvoicePDFByTransactionIDAndReportStyleName(String token, Int32 transactionID)
+public WSResult2<WSReportStyles[]> GetReportStyles(String token, Int32 transactionID)
 ```
 
 
-### Parameter List
+## Parameter List
+
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
@@ -20,6 +21,28 @@ public WSResult2<Byte[]> GetInvoicePDFByTransactionIDAndReportStyleName(String t
 </table>
 
 ### Data Structure
+`WSReportStyles members`
+<table>
+   <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Description</th>
+   </tr>
+
+   <tr>
+      <td>ReportName</td>
+      <td>String</td>
+      <td>Name of the report that styles are linked to</td>
+      
+   </tr>
+
+   <tr>
+      <td>ReportStyles </td>
+      <td>List<WSReportStyle></td>
+      <td>List of WSReportStyle linked to the report</td>
+   </tr>
+
+</table>
 
 
 # See Also
