@@ -1,7 +1,7 @@
 GetReportStyles will return a list of reports with their name and a list of styles for each report and each style will designate if they are the default style for that report. 
 
 ## Description
-This method is used to complement the [[GetInvoicePDFByTransactionIDAndReportStyleName]] method, so the list of possible option styles that can be used.
+This method is used to complement the [[GetInvoicePDFByTransactionIDAndReportStyleName]] method, so the list of possible option styles that can be used is known.
 
 ## Parameter List
 
