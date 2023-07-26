@@ -36,7 +36,7 @@ if (auth != null)
   newAnalysisCode.Code = "Code1";
   newAnalysisCode.Description= "Code 1 Description";
 
-  WSResultStatus r = ws.AddAnalysisCode(auth, newAnalysisCode, true);
+  WSResultStatus r = ws.AddAnalysisCode(auth,"A1", newAnalysisCode, true);
   Assert.IsTrue(r.Status == OperationStatus.Success);
 }
 ```
