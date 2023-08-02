@@ -1,4 +1,5 @@
-The `AttachDocument` function will add documents to transactions. They'll be visible in the Document Manager feature in the system.
+The `AttachDocument` function will attach a document to a record (it could be a transaction, customer, supplier, and many other master types).
+Once you've attached a document, it will be visible in the Document Manager feature in the system.
 
 ## Declaration
 
