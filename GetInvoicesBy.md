@@ -18,6 +18,7 @@ The query itself follows this structure `WSGetInvoicesByQuery` with the followin
 <tr><td>FromCreationDate</td><td>DateTime</td><td>Any invoice created after this date(inclusive).</td><td>Yes</td></tr>
 <tr><td>ToCreationDate</td><td>DateTime</td><td>Any invoice created before this date(inclusive).</td><td>Yes</td></tr>
 <tr><td>Skip</td><td>int</td><td>Number of records to skip</td><td>No</td></tr>
+<tr><td>Limit</td><td>int</td><td>Limit the amount records returned. This can be used in tandem with Skip to page through results.</td><td>No</td></tr>
 <tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to invoices with a type in the provided list. "PI", "PN", "SI", "SN"</td><td>No</td></tr>
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to invoices linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
 <tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to invoices having at least one line bearing any of the given department IDs.</td><td>No</td></tr>
