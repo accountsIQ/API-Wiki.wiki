@@ -24,7 +24,7 @@ The query itself follows this structure `WSGetInvoicesByQuery` with the followin
 <tr><td>InvoiceIDsFilter</td><td>Int32[]</td><td>Limits the result set to invoices with the IDs.</td><td>No</td></tr>
 <tr><td>Status</td><td>String</td><td>Limits the result set to invoices having the status required, i.e. "Posted"</td><td>No</td></tr>
 <tr><td>Status</td><td>String</td><td>Limits the result set to invoices having the status required, i.e. "Posted"</td><td>No</td></tr>
-<tr><td>OrderBy</td><td>DateTime</td><td>Return results in a particular order. Currently only supports Create date. parameter must be `WSGetInvoicesByQuery` `creationdate` </td><td>No</td></tr>
+<tr><td>OrderBy</td><td>string</td><td>Return results in a particular order. Currently only supports Create date. Parameter must be 'creationdate', if you want to order by Creation date, omit otherwise </td><td>No</td></tr>
 </table>
 
 
