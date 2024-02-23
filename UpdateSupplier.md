@@ -1,6 +1,6 @@
 The `UpdateSupplier` function creates or updates a single Supplier back to an entity. 
 
-Please take note of the create parameter when using this has it has an effect on results. When updating, make sure to get new rowversion [[Supplier]] on field as this changes after an update. The get an update version on this field, please call [[GetCustomer]]
+Please take note of the create parameter when using this has it has an effect on results. When updating, make sure to get new rowversion [[Supplier]] on field as this changes after an update. The get an update version on this field, please call [[GetSupplier]]
 ## Declaration
 ### `C#`
 
