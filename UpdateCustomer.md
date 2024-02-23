@@ -1,7 +1,7 @@
 The `UpdateCustomer` function creates or updates a single Customer back to an entity. 
 
 Please take note of the create parameter when using this has it has an effect on results.
-When updating, make sure to get new rowversion [[Customer]] on  field as this changes after an update. The get an update version on this field, please call [[GetCustomer]]
+When updating, make sure to get new rowversion [[Customer]] on  field as this changes after an update. To get an updated version on this field, please call [[GetCustomer]] and use the new rowversion in the update request
 
 ## Declaration
 ### `C#`
