@@ -18,7 +18,7 @@ Public Function SaveInvoiceGetBackInvoiceID(ByVal token As String, ByVal invoice
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>invoice</td><td>Invoice</td><td>Invoice to save/update back to the system.</td>
+<tr><td>invoice</td><td>[[Invoice]]</td><td>Invoice to save/update back to the system.</td>
 <tr><td>create</td><td>[[Boolean]]</td><td>Flag indicating whether to create the invoice if it does not already exist. If the invoice already exist the flag is ignored. If the invoice does not already exist and the flag is on, the invoice is created. If the invoice does not already exist and the flag is off, the invoice is not created.</td>
 <tr><td>invoiceID</td><td>Int32</td><td>This is an out parameter. It will contain the ID of the invoice after creation.</td>
 </table> 
