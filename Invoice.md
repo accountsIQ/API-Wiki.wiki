@@ -50,7 +50,7 @@ Presentation of the Invoice data structure. Invoices can be created for customer
 <li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></td></tr>  
 <tr><td>IsPrinted</td><td>Boolean</td><td>Get a flag indicating whether the invoice has been printed or not.</td><td></td></tr>  
 <tr><td>Ledger</td><td>LedgerType</td><td>Get the Invoice ledger type: Sales or Purchases.</td><td></td></tr> 
-<tr><td>Lines</td><td>InvoiceLine[]</td><td>Get the array of lines of the Invoice. There is no limit to the amount of lines an Invoice can have.</td><td></td></tr> 
+<tr><td>Lines</td><td>[[InvoiceLine]][]</td><td>Get the array of lines of the Invoice. There is no limit to the amount of lines an Invoice can have.</td><td></td></tr> 
 <tr><td>Notes</td><td>String</td><td>Get/Set some notes on the Invoice.</td><td><li>Cannot be more than 250 characters long</li></td></tr> 
 <tr><td>OrderDate</td><td>DateTime</td><td>Get/Set the order date.</td><td></td></tr>  
 <tr><td>OrderID</td><td>Nullable <br> Int32</td><td>Get the Order unique identifier if the Invoice has been created by promoting an Order.</td><td></td></tr> 
