@@ -37,8 +37,8 @@ The following example gets all the accounts for a company and outputs each of th
                 foreach(var record in records)
                 {
                     Console.WriteLine($"TopCo: {record.TopCo}" +
-                        $"\SubCo: {record.SubCo} " +
-                        $"\Subsidiary: {record.Subsidiary} " +
+                        $"\nSubCo: {record.SubCo} " +
+                        $"\nSubsidiary: {record.Subsidiary} " +
                         $"\nAccountType: {record.ChartOfAccountsLine.AccountType} " +
                         $"\nBalanceSheetType: {record.ChartOfAccountsLine.BalanceSheetType} " +
                         $"\nCode: {record.ChartOfAccountsLine.Code} " +
