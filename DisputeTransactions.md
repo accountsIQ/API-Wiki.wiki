@@ -16,7 +16,7 @@ Here is the parameter list required to use the function:
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
 <tr><td>transactionIDS</td><td>Int32</td><td>Array of transaction ids to be disputed.</td>
-<tr><td>disputed</td><td>Int32</td><td>Dispute or Un-dispute.</td>
+<tr><td>disputed</td><td>Boolean</td><td>Dispute or Un-dispute.</td>
 </table>
  
   
