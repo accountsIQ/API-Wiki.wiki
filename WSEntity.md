@@ -10,4 +10,4 @@ WSEntity is the returned in a list when calling [[GetEntitiesByToken]] method
 
 ## See Also
 
-* [[WSEntity]]
+* [[GetEntitiesByToken]]
