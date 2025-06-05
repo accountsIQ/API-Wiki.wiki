@@ -1,3 +1,6 @@
+WSEntity is the returned in a list when calling [[GetEntitiesByToken]] method
+
+
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr><td>EntityId</td><td>String</td><td>The Id of the entity.</td>
