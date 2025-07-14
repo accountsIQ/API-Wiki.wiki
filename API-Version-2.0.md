@@ -2,6 +2,7 @@ The newest version of our API, comes with a new endpoint, and a simplified login
 
 Our API management has also been streamlined. Within our system, customer administrators can create and manage integration applications and invite developers to the new Developer Portal. None of this requires AIQ or developer assistance. In the Developer Portal, developers can manage their APIs.
 
+## Integration Applications
 An integration application needs to be created to get credentials and in that process an invitation to the developer portal is sent out to the assigned developer. See documentation below to create an application and how to use the Developer Portal to call the new endpoints.
 
 
