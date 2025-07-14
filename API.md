@@ -15,3 +15,4 @@ If help is required, please check first the [[FAQ]]. If this was not of any usef
  * [[Reporting]]
  * [[Budgeting]]
  * [[InterCompany]]
+* [[API Version 2.0]]
