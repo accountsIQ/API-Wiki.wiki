@@ -4,8 +4,10 @@ The newest version of our API, comes with a new endpoint, and a simplified login
 
 Our API management has also been streamlined. Within our system, customer administrators can create and manage integration applications and invite developers to the new Developer Portal. None of this requires AIQ or developer assistance. In the Developer Portal, developers can manage their APIs.
 
+* [[https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint]]
+
+
 ## Authentication
-The web service exposes a set of data structures and methods working of these data structures. The data structures can be found under [[Data Structures]] while the API methods can be found below. 
 
 ## Request Header
 
