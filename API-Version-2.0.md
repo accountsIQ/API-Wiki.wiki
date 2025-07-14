@@ -18,7 +18,7 @@ An integration application needs to be created to get credentials and in that pr
 
 
 ## List of Accessible Entities 
-This endpoint [[]] provides you with a list of entities that your credentials have access to. These entities retured are the same entities that will be used in the head with all requests.
+This endpoint [[GetEntitiesByToken]] provides you with a list of entities that your credentials have access to. These entities returned are the same entities that will be used in the header mentioned above with all requests.
 
 
 ## Calling Other SOAP API Methods
