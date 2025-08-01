@@ -17,7 +17,7 @@ The query itself follows this structure `WSGetTransactionsByQuery` with the foll
 <tr><td>ToDate</td><td>DateTime</td><td>Any transaction must have a transaction date before to this date if given (inclusive).</td><td>No</td></tr>
 <tr><td>FromCreationDate</td><td>DateTime</td><td>Any transaction must have a creation date after to this date if given (inclusive).</td><td>No</td></tr>
 <tr><td>ToCreationDate</td><td>DateTime</td><td>Any transaction must have a creation date before to this date if given (inclusive).</td><td>No</td></tr>
-<tr><td>Skip</td><td>Integer</td><td>Number of rows to skip.</td><td>No</td></tr>
+<tr><td>Skip</td><td>Integer</td><td>Number of rows to skip. This cannot be negative.</td><td>No</td></tr>
 <tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to transactions with a type in the provided list. See [[TransactionTypes]] for the list of all transaction types.</td><td>No</td></tr>
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to transactions linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
 <tr><td>TransactionIDsFilter</td><td>Int32[]</td><td>Limits the result set to transactions linked to the transacion IDs.</td><td>No</td></tr>
