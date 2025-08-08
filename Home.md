@@ -45,8 +45,6 @@ Through the portal, developers can :
 Please see [Authentication 1.1](https://accountsiq.github.io/API-Wiki/authentication1.html)
 
 
-[Common Login Issues](https://github.com/accountsIQ/API-Wiki/wiki/Login-Issues)
-
 ## Authorisation
 The authorisation is the authorisation in place in the AccountsIQ system: the user only has the rights to perform operations he/she can perform from the front-end. 
 
