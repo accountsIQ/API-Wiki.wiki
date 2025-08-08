@@ -25,7 +25,7 @@ Public Function GetPriceLists(ByVal token As String) As WSResult2OfArrayOfPriceL
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfPriceList price listes = ws.GetPriceLists(auth);
@@ -47,7 +47,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim price listes As WSResult2OfArrayOfPriceList = Me.ws.GetPriceLists(Me.auth)
   If (price listes.Status = OperationStatus.Success) Then
