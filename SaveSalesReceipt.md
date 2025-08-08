@@ -34,7 +34,7 @@ When the operation is unsuccessful, the `ErrorCode` property holds the precise e
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   SalesReceipt salesReceipt = SalesReceipt.CreateSalesReceipt();
@@ -56,7 +56,7 @@ if (auth != null)
 ```vb 
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim salesReceipt As SalesReceipt = SalesReceipt.CreateSalesReceipt
   salesReceipt.BankAccountCode = "CASH"
