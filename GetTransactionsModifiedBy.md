@@ -37,7 +37,7 @@ Here is an example of a system requesting all transactions Modified or Deleted b
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
       var query = new WSGetTransactionsByQuery()
