@@ -28,8 +28,8 @@ The following example creates an invoice, a receipt and perform an allocation:
 
 ```c#
 Integration ws = new Integration();
+String auth = "";// See Authentication page for more
 
-String auth = ws.Login(entityID, partnerKey, userKey);
 if( auth != null )
 {
 	var result = ws.UpdateDepartment(auth, "DEPT1", "New description", true);
