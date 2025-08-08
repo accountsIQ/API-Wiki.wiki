@@ -27,7 +27,7 @@ Public Function GetOrdersBySupplierCode(ByVal token As String, ByVal SupplierCod
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     WSResult2OfArrayOfOrder order = ws.GetOrdersBySupplierCode(auth, "TESTINTEGR");
@@ -39,7 +39,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
     Dim orders As WSResult2OfArrayOfOrder = ws.GetOrdersBySupplierCode(Me.auth, "TESTINTEGR")
     If ((orders.Status = OperationStatus.Success) AndAlso (Not orders.Result Is Nothing)) Then
