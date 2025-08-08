@@ -13,18 +13,37 @@ Please read and acknowledge by email to integration@accountsiq.com the [[Terms o
 The integrator partner key is a sensitive piece of information and must be treated as such. The integrator is responsible for the use of his key. Ensure it is kept secure and not accessible via reverse engineering or any other method at any time. 
 
 ## Authentication
-The authentication relies on several parts:
 
-1. An existing Entity in the AccountsIQ system 
- 
-2. An existing user in the AccountsIQ system 
- 
-3. A third-party authentication key (please contact AccountsIQ for more information) 
- 
-4. A user authentication key which is specific to each user and can be obtained via the company information screen by the user himself. 
- 
+Our SOAP API supports two versions of authentication:
 
-Use the Login function to authenticate a user. The Entity identifier, Provider authentication key and the authentication key must be provided to this function. If the authentication is granted, a session token is returned. This session token is valid for 20 minutes and will be requested by every function belonging to the API of this web service. 
+- **Version 2.0** – This is the current standard and should be used for all new integrations.
+- **Version 1.1** – This legacy version is only supported for existing integrations and will not be used for new integrations. Documentation still available,  see below
+
+### Setting Up Authentication for Version 2.0
+
+To begin, an admin within the AccountsIQ system (for a Practice) must create an **Integration Application**.
+
+During the setup process, the admin will:
+
+- Assign a name to the application.
+- Provide a developer email address.
+- Specify which entities the Integration Application will have access to.
+- Scope of the Integration Application
+
+[Learn how to create an Integration Application and invite a developer to the Developer Portal](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
+
+Once the application is created, the developer will receive an invitation to the Developer Portal via email. 
+
+Through the portal, developers can :
+- Verify the Integration Application
+- Access the credentials for get tokens 
+- WSDL connection details
+
+[Learn how to use the Developer Portal and the new API Authentication Endpoints](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
+
+### Setting Up Authentication for Version 1.1
+Please see [Authentication 1.1](https://accountsiq.github.io/API-Wiki/authentication1.html)
+
 
 [Common Login Issues](https://github.com/accountsIQ/API-Wiki/wiki/Login-Issues)
 
