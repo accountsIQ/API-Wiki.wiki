@@ -28,7 +28,7 @@ Public Function GetTransaction(ByVal token As String, ByVal transactionID As Int
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfTransaction transaction = ws.GetTransaction(auth, 1);
