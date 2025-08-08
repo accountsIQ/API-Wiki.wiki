@@ -36,8 +36,7 @@ Please see [[WSTrialBalance]] for the detail of the return type.
 // Integration is the reference to the accountsIQ web service
 Integration ws = new Integration();
 
-// Try to login using the entity ID, the integrator partner key and the user provided key
-string auth = ws.Login(entityID, partnerKey, userKey);
+string auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResultStatusOfWSTrialBalance result = ws.GetTrialBalanceForPeriod(auth, DateTime.Now);
