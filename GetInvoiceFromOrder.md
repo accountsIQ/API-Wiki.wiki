@@ -33,7 +33,7 @@ In the following example, a pre-existing order is promoted to an order:
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     int orderToPromoteID = 128;
