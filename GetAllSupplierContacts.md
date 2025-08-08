@@ -29,7 +29,7 @@ Public Function GetAllSupplierContacts(ByVal token As String) As WSResult2OfArra
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   var wsSupplierContacts = ws.GetAllSupplierContacts(auth, "TESTINTEGR");
