@@ -26,7 +26,7 @@ Public Function GetOrder(ByVal token As String, ByVal orderID As Integer) As WSR
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   // Get the order ID from a listing method
@@ -41,7 +41,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   Dim orderID As Integer = 125
   Dim order As WSResult2OfOrder = Me.ws.GetOrder(Me.auth, orderID)
