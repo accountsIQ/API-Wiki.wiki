@@ -28,7 +28,7 @@ Public Function GetNewPurchasesOrder(ByVal token As String, ByVal SupplierCode A
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfOrder result = ws.GetNewPurchasesOrder(auth, "TESTINTEGR");
@@ -76,7 +76,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   WSResult2OfOrder result = this.ws.GetNewPurchasesOrder(this.auth, "TESTINTEGR");
   Assert.IsNotNull(result.Result);
