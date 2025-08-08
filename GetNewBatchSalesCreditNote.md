@@ -33,7 +33,7 @@ The following example checks the validity of the current Supplier defaults:
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth ="";// See Authentication page for more
 if (auth != null)
 {
     accountsIQ.BatchSalesCreditNote inv = ws.GetNewBatchSalesCreditNote(auth, "TESTINTEGR");
@@ -78,7 +78,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
     Dim inv As BatchSalesCreditNote
     inv = ws.GetNewBatchSalesCreditNote(auth, "TESTINTEGR")
