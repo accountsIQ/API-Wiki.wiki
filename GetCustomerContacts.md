@@ -31,7 +31,7 @@ Public Function GetCustomerContacts(ByVal token As String, ByVal customerCodeAs 
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   var wsCustomerContacts = ws.GetCustomerContacts(auth, "TESTINTEGR");
@@ -43,7 +43,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim customerContacts As WSResult2OfArrayOfWSAccountContact = Me.ws.GetCustomerContacts(Me.auth, "TESTINTEGR").Result
 End If
