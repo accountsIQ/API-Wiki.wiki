@@ -33,7 +33,7 @@ The following example retrieves the list of all allocation transactions linked t
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 String transactionId = "1234";
 if( auth != null )
 {
