@@ -21,7 +21,7 @@ public WSResult2<WSCurrency[]> GetCurrencies(String token)
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfWSCurrency currencies = ws.GetCurrencies(auth);
