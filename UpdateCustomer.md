@@ -30,7 +30,7 @@ Public Function UpdateCustomer(ByVal token As String, ByVal customer As Customer
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfCustomer wscustomer = ws.GetCustomer(auth, "TESTINTEGR");
@@ -110,7 +110,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim wscustomer As WSResult2OfCustomer = Me.ws.GetCustomer(Me.auth, "TESTINTEGR")
   Assert.IsNotNull(wscustomer)
