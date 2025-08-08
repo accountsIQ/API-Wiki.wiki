@@ -33,7 +33,7 @@ When the operation is unsuccessful for a given sundry, the `ErrorCode` property 
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   var entries = new WSSundryReceiptPayment[3];
