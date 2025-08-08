@@ -26,7 +26,7 @@ Public Function GetOrdersByCustomerCode(ByVal token As String, ByVal customerCod
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfOrder Orders = ws.GetOrdersByCustomer(auth, "TESTINTEGR");
