@@ -25,7 +25,7 @@ Public Function GetGLAccountList(ByVal token As String) As WSResult2OfArrayOfArr
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   WSResult2OfArrayOfArrayOfString wsgllist = ws.GetGLAccountList(auth);
