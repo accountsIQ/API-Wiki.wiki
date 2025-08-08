@@ -29,7 +29,7 @@ Public Function GetDebitNotesBySupplierCode(ByVal token As String, ByVal Supplie
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     WSResult2OfArrayOfCreditNote notes = ws.GetDebitNotesBySupplier(auth, "TESTINTEGR");
@@ -47,7 +47,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
     Dim notes As WSResult2OfArrayOfCreditNote = ws.GetCreditNotesBySupplierCode(Me.auth, "TESTINTEGR")
     If ((notes.Status = OperationStatus.Success) AndAlso (Not notes.Result Is Nothing)) Then
