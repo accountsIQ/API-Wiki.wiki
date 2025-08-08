@@ -31,7 +31,7 @@ Public Function GetNewStockItemFromDefaults(ByVal token As String, ByVal stockIt
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfStockItem it = ws.GetNewStockItemFromDefaults(auth, "NEWSTOCKITEM");
@@ -44,7 +44,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   Dim it As WSResult2OfStockItem = Me.ws.GetNewStockItemFromDefaults(Me.auth, "NEWSTOCKITEM")
   Assert.IsTrue((Not it.Result Is Nothing))
