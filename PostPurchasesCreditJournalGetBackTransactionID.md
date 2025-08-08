@@ -22,7 +22,7 @@ public WSResultStatus PostPurchasesCreditJournalGetBackTransactionID(String toke
 
 ```c#
 Integration ws = new Integration();
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 
 if (auth != null)
 {
