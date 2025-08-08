@@ -33,7 +33,7 @@ The following example demonstrates how to generate a list of statements for all 
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   WSResult2OfArrayOfCustomer result = ws.GetActiveCustomerList(auth);
@@ -55,7 +55,7 @@ if( auth != null )
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)      
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   WSResult2OfArrayOfCustomer result = this.ws.GetActiveCustomerList(this.auth);
   Assert.IsTrue(result.Result != null);
