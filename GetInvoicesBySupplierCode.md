@@ -27,7 +27,7 @@ Public Function GetInvoicesBySupplierCode(ByVal token As String, ByVal SupplierC
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     WSResult2OfArrayOfInvoice invoices = ws.GetInvoicesBySupplier(auth, "TESTINTEGR");
@@ -39,7 +39,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
     Dim invoices As WSResult2OfArrayOfInvoice = ws.GetInvoicesBySupplierCode(Me.auth, "TESTINTEGR")
     If ((invoices.Status = OperationStatus.Success) AndAlso (Not invoices.Result Is Nothing)) Then
