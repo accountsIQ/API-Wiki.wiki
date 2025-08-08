@@ -26,7 +26,7 @@ Public Function GetStockItemLocationStatus(ByVal token As String, ByVal stockIte
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfStockItem items = ws.GetStockItemList( auth );
@@ -44,7 +44,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim items As WSResult2OfArrayOfStockItem = Me.ws.GetStockItemList(Me.auth)
   Assert.AreEqual(Of OperationStatus)(OperationStatus.Success, items.Status)
