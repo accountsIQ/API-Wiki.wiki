@@ -31,7 +31,7 @@ The following example retrieves the list of all valid inter-company connections 
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   WSResult2OfWSBankAccountBalance result = this.ws.GetInterCompanyConnectionList(this.auth);
