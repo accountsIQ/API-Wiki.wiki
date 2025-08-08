@@ -28,7 +28,7 @@ Public Function PostInvoicesGetBackTransactionIDs(ByVal token As String, ByVal i
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   int i;
