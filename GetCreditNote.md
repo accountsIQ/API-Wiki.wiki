@@ -29,7 +29,7 @@ The following example loads a pre-existing credit note from the system (credit n
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     // Get the creditNote ID from a listing method
@@ -44,7 +44,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   ' Get the creditNote from a listing method
   Dim creditNoteID As Integer = 125
