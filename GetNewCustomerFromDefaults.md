@@ -30,7 +30,7 @@ Public Function GetNewCustomerFromDefaults(ByVal token As String, ByVal customer
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfCustomer it = ws.GetNewCustomerFromDefaults(auth);
@@ -43,7 +43,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   Dim it As WSResult2OfCustomer = Me.ws.GetNewCustomerFromDefaults(Me.auth)
   Assert.IsTrue((Not it.Result Is Nothing))
