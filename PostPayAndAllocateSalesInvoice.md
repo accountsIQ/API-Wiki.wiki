@@ -59,7 +59,7 @@ The following example creates an invoice, a receipt and perform an allocation:
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
 	BatchSalesInvoice invoice = new BatchSalesInvoice();
