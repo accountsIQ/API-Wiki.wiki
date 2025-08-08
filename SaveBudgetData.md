@@ -32,7 +32,7 @@ The budget values are increased by 10% and then saved as 2020 budget.
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   //Get 2019 Budget data 
