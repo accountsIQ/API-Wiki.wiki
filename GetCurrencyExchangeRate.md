@@ -26,7 +26,7 @@ Public Function GetCurrencyExchangeRate(ByVal token As String, ByVal currencyCod
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfDecimal xrate = ws.GetCurrencyExchangeRate(auth, "GBP");
@@ -45,7 +45,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim xrate As WSResult2OfArrayOfDecimal = Me.ws.GetCurrencyExchangeRate(Me.auth, "GBP")
   If (xrate.Status = OperationStatus.Success) Then
