@@ -39,7 +39,8 @@ The following example considers an existing BI Code / Department called SALES-SO
 SALES-SOUTH is currently linked to the director `Kern`, the region `South` and the product line `After Sales Services`. The director `Kern` is leaving and this now coming to be assigned to `O'Connor`. The following example realises the move:
 
 ### `C#`
-
+Integration ws = new Integration();
+String auth = "";// See Authentication page for more
 ```c#
 
 if( auth != null )
