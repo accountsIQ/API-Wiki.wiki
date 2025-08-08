@@ -41,9 +41,7 @@ SALES-SOUTH is currently linked to the director `Kern`, the region `South` and t
 ### `C#`
 
 ```c#
-Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
 if( auth != null )
 {
 	var result = ws.UpdateDepartmentDimensionSetup(auth, "SALES-SOUTH", "O'Connor", "South", "After Sales Services", null, null, null);
