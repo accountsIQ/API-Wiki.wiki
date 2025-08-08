@@ -28,7 +28,7 @@ The following example loads a the current `StockItem` defaults.
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   WSResult2OfStockItemDefaults defaults = this.ws.GetStockItemDefaults(this.auth);
@@ -43,7 +43,7 @@ if( auth != null )
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)      
+Dim auth As String = "" // See Authentication page for more 
 If (Not Me.auth Is Nothing) Then
   Dim defaults As WSResult2OfStockItemDefaults = Me.ws.GetStockItemDefaults(Me.auth)
   If (defaults.Status = OperationStatus.Success) Then
