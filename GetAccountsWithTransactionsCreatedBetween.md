@@ -20,7 +20,7 @@ Here is an example of a system requesting for the activity on all customers whos
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
       var activitySummary = ws.GetAccountsWithTransactionsCreatedBetween(auth, "Sales", DateTime.Now.AddDays(-5), DateTime.Now, "SI,SN", "A", "E");
