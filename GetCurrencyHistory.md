@@ -22,7 +22,7 @@ public WSResult2<CurrencyHistory[]> GetCurrencyHistory(String token, String curr
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   var currencyHistoryResult = ws.GetCurrencyHistory(auth, "GBP");
