@@ -27,7 +27,7 @@ Public Function GetCreditNotesByCustomerCode(ByVal token As String, ByVal custom
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     WSResult2OfArrayOfCreditNote CreditNotes = ws.GetCreditNotesByCustomer(auth, "TESTINTEGR");
