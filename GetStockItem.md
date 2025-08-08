@@ -26,7 +26,7 @@ Public Function GetStockItem(ByVal token As String, ByVal stockItemID As String)
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfStockItem item = ws.GetStockItem(auth, "STOCKITEM1");
@@ -38,7 +38,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim item As WSResult2OfStockItem = Me.ws.GetStockItem(Me.auth, "STOCKITEM1")
   Assert.IsTrue(((item.Status = OperationStatus.Success) AndAlso (Not item.Result Is Nothing)))
