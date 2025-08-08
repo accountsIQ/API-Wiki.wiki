@@ -22,7 +22,7 @@ public WSResult2OfArrayOfCustomer GetCustomersBy(string token, WSGetCustomersByQ
 
 ```c#
 Integration_1_1 ws = new Integration_1_1();
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 
 if (auth != null)
 {
