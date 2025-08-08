@@ -35,7 +35,7 @@ When the operation is unsucessful, the ErrorCode property holds the precise erro
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
 PurchasesPayment PurchasesPayment = PurchasesPayment.CreatePurchasesPayment();
@@ -57,7 +57,7 @@ Assert.AreEqual(OperationResult.OperationStatus.Success, result.Status);
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
 Dim PurchasesPayment As PurchasesPayment = PurchasesPayment.CreatePurchasesPayment
 PurchasesPayment.BankAccountCode = "CASH"
