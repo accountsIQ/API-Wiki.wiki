@@ -29,7 +29,7 @@ The following example loads and then modifies the current bank defaults:
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   WSResult2OfBankDefaults defaults = this.ws.GetBankDefaults(this.auth);
@@ -53,7 +53,7 @@ if( auth != null )
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)      
+Dim auth As String ="" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim defaults As WSResult2OfBankDefaults = Me.ws.GetBankDefaults(Me.auth)
   If (defaults.Status = OperationStatus.Success) Then
