@@ -27,7 +27,7 @@ Public Function GetNewPurchasesInvoice(ByVal token As String, ByVal SupplierCode
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfInvoice result = ws.GetNewPurchasesInvoice(auth, "TESTINTEGR");
@@ -67,7 +67,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   Dim result As WSResult2OfInvoice = Me.ws.GetNewPurchasesInvoice(Me.auth, "TESTINTEGR")
   Assert.IsNotNull(result.Result)
