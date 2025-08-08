@@ -26,7 +26,7 @@ Public Function GetOrdersByExternalReference(ByVal token As String, ByVal extern
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfOrder Orders = ws.GetOrdersByExternalReference(auth, "4/07");
@@ -48,7 +48,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim Orders As WSResult2OfArrayOfOrder = Me.ws.GetOrdersByExternalReference(Me.auth, "4/07")
   If ((Orders.Status = OperationStatus.Success) AndAlso (Not Orders.Result Is Nothing)) Then
