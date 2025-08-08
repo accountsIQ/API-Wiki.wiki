@@ -29,7 +29,7 @@ Public Function GetCurrencyList(ByVal token As String) As WSResult2OfArrayOfStri
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfArrayOfString currencies = ws.GetCurrencyList(auth);
@@ -51,7 +51,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "";// See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim currencies As WSResult2OfArrayOfString = Me.ws.GetCurrencyList(Me.auth)
   If (currencies.Status = OperationStatus.Success) Then
