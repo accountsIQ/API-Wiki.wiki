@@ -21,7 +21,7 @@ public WSResultStatus<string> PostBankTransfer(string token, BankTransfer bankTr
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfCreditNote result = ws.GetNewSalesCreditNote(auth, "TESTINTEGR");
