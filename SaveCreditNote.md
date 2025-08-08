@@ -28,7 +28,7 @@ Public Function SaveCreditNote(ByVal token As String, ByVal CreditNote As Credit
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   WSResult2OfCreditNote result = ws.GetNewSalesCreditNote(auth, "TESTINTEGR");
@@ -67,7 +67,7 @@ if (auth != null)
 ```vb 
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim result As WSResult2OfCreditNote = Me.ws.GetNewSalesCreditNote(Me.auth, "TESTINTEGR")
   Assert.IsNotNull(result.Result)
