@@ -41,7 +41,7 @@ When the operation is unsucessful, the ErrorCode property holds the precise erro
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   StockItem item = new StockItem();
@@ -70,7 +70,7 @@ if (auth != null)
 ```vb 
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim item As New StockItem
   item.StockItemID = "MYTEST"
