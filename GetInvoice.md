@@ -30,7 +30,7 @@ The following example loads a pre-existing invoice from the system (invoice with
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     // Get the invoice ID from a listing method
@@ -46,7 +46,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   ' Get the invoice from a listing method
   Dim invoiceID As Integer = 125
