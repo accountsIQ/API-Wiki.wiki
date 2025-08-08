@@ -34,8 +34,7 @@ When the operation is unsucessful, the Status property is OperationStatus.Failur
 ### `C#`
 
 ```c#
-Integration ws = new Integration();
-String auth = ws.Login(entityID, partnerKey, userKey);
+
 if (auth != null)
 {
   // Assuming there's an existing project with Project Code = TSTMIL001
@@ -51,9 +50,7 @@ if (auth != null)
 ### `Visual Basic`
 
 ```vb
-Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
 If (Not Me.auth Is Nothing) Then
   // Assuming there's an existing project with Project Code = TSTMIL001
   var updatedProjectInformation = new Project();
