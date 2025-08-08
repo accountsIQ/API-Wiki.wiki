@@ -41,12 +41,16 @@ Through the portal, developers can :
 
 [Learn how to use the Developer Portal and the new API Authentication Endpoints](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
 
+#### Authorisation
+The authorisation is handled via the Entities and scopes that are assigned when creating the Integration Application.
+
 ### Setting Up Authentication for Version 1.1
 Please see [Authentication 1.1](https://accountsiq.github.io/API-Wiki/authentication1.html)
-
-
-## Authorisation
+#### Authorisation
 The authorisation is the authorisation in place in the AccountsIQ system: the user only has the rights to perform operations he/she can perform from the front-end. 
+
+
+
 
 ## Life cycle
 The AccountsIQ system evolves constantly and so does its exposed web services interface. To avoid incompatibilities with our integrator partner applications, we provide a list of versioned web services. When an update is made to the AccountsIQ system that mandates a change in the API, we provide a new web service with the next version number while keeping the previous API of the previous web service in a working state. The previous web service version is maintained for a duration of 3 months. 
