@@ -22,7 +22,7 @@ Note: The date parameter is looking at the Transaction Date entered by the User 
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
     // This fetches allocations records where the Transaction Date is within the last five days, for any customer whose code starts
