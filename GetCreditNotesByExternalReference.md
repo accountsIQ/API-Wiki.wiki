@@ -28,7 +28,7 @@ Public Function GetCreditNotesByExternalReference(ByVal token As String, ByVal e
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     WSResult2OfArrayOfCreditNote CreditNotes = ws.GetCreditNotesByExternalReference(auth, "4/07");
@@ -50,7 +50,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
     Dim CreditNotes As WSResult2OfArrayOfCreditNote = Me.ws.GetCreditNotesByExternalReference(Me.auth, "4/07")
     If ((CreditNotes.Status = OperationStatus.Success) AndAlso (Not CreditNotes.Result Is Nothing)) Then
