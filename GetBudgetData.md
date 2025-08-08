@@ -30,7 +30,7 @@ The following example retrieves the budget template data for all accounts, pre-p
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   var options = new WSBudgetOptions();
