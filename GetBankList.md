@@ -27,7 +27,7 @@ Public Function GetBankList(ByVal token As String) As WSResult2OfArrayOfBank
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
   WSResult2OfArrayOfBank routes = this.ws.GetBankList(this.auth);
@@ -44,7 +44,7 @@ if( auth != null )
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)      
+Dim auth As String = "";// See Authentication page for more      
 If (Not Me.auth Is Nothing) Then
   Dim routes As WSResult2OfArrayOfBank = Me.ws.GetBankList(Me.auth)
   If (routes.Status = OperationStatus.Success) Then
