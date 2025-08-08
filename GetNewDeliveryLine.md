@@ -27,7 +27,7 @@ Public Function GetNewDeliveryLine(ByVal token As String, ByVal line As OrderLin
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     WSResult2OfArrayOfOrder rr = ws.GetOrdersByExternalReference(auth, "000145");
@@ -48,7 +48,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   Dim rr As WSResult2OfArrayOfOrder = Me.ws.GetOrdersByExternalReference(Me.auth, "000145")
   Dim order As Order = rr.Result((rr.Result.Length - 1))
