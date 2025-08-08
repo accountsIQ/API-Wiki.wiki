@@ -29,7 +29,7 @@ The following example will generate a invoice in a byte array and save it as a P
 ```c#
       Integration ws = new Integration();
 
-      string authToken = ws.Login(entityID, partnerKey, userKey);
+      string authToken = "";// See Authentication page for more
       if (authToken != null)
       {
           int salesInvoiceTransactionId = 1486;
