@@ -59,6 +59,9 @@ ws.TokenRefresh(clientId, clientSecret, this.RefreshToken);
      throw new Exception("TokenRefresh Failed!");
  }
 ```
+### More on Version 2.0
+[Learn how to create an Integration Application and invite a developer to the Developer Portal](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
+[Learn how to use the Developer Portal and the new API Authentication Endpoints](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
 
 ## Version 1.1 
 To get authenticated simple call the Login method. You will need the CompanyIDny Id, a Partner Id and User Key 
@@ -76,6 +79,8 @@ if (auth != null)
 ### Refreshing the Token
 You simple call the same Login Method  as above.
 
+### More on Version 1.1
+[Authentication 1.1](https://accountsiq.github.io/API-Wiki/authentication1.html)
 
 ## See Also
 [More on Authentication](https://github.com/accountsIQ/API-Wiki/wiki)
