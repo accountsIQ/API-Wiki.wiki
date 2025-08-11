@@ -75,3 +75,7 @@ if (auth != null)
 
 ### Refreshing the Token
 You simple call the same Login Method  as above.
+
+
+## See Also
+[[https://github.com/accountsIQ/API-Wiki/wiki]] More on Authentication
