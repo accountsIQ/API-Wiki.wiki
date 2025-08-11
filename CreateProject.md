@@ -34,7 +34,7 @@ When the operation is unsucessful, the Status property is OperationStatus.Failur
 
 ```c#
 Integration ws = new Integration();
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
 	var newMilestoneProject = new Project
@@ -62,7 +62,7 @@ Assert.Equal(OperationStatus.Created, result.Status);
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
 	var newMilestoneProject = new Project
 	{
