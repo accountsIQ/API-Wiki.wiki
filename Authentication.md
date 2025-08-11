@@ -7,6 +7,7 @@ Version 1.1 – This legacy version is only supported for existing integrations 
 > [!NOTE]  
 > Version 1.1 is now considered legacy and is only supported for existing integrations. It will no longer be used for any newly created integrations.
 > To set up new integrations, please refer to the documentation for Version 2.0, 
+>
 > [Creating an Integrations Application and Inviting a Developer to the Developer Portal](https://aiq.helpjuice.com/en_GB/manage-integrations/2079829-integrations-application-and-invite) 
 > [Using the Developer Portal and New API Endpoint](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint) 
 
