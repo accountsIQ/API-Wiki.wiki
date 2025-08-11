@@ -61,6 +61,7 @@ ws.TokenRefresh(clientId, clientSecret, this.RefreshToken);
 ```
 ### More on Version 2.0
 [Learn how to create an Integration Application and invite a developer to the Developer Portal](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
+
 [Learn how to use the Developer Portal and the new API Authentication Endpoints](https://aiq.helpjuice.com/en_GB/manage-integrations/using-the-developer-portal-and-new-api-endpoint)
 
 ## Version 1.1 
