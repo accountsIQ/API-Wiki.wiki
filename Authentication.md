@@ -1,8 +1,9 @@
 Our SOAP API supports two versions of authentication:
+Make sure that your API endpoint matched the version of authentication you are using
 
-Version 2.0 – This is the current standard and should be used for all new integrations.
+- Version 2.0 – This is the current standard and should be used for all new integrations.
+- Version 1.1 – This version is only supported for existing integrations and will not be used for new integrations. Documentation still available, see below
 
-Version 1.1 – This version is only supported for existing integrations and will not be used for new integrations. Documentation still available, see below
 
 > [!NOTE]  
 > Version 1.1 is only supported for existing integrations. It will no longer be used for any newly created integrations.
