@@ -2,10 +2,10 @@ Our SOAP API supports two versions of authentication:
 
 Version 2.0 – This is the current standard and should be used for all new integrations.
 
-Version 1.1 – This legacy version is only supported for existing integrations and will not be used for new integrations. Documentation still available, see below
+Version 1.1 – This version is only supported for existing integrations and will not be used for new integrations. Documentation still available, see below
 
 > [!NOTE]  
-> Version 1.1 is now considered legacy and is only supported for existing integrations. It will no longer be used for any newly created integrations.
+> Version 1.1 is only supported for existing integrations. It will no longer be used for any newly created integrations.
 > To set up new integrations, please refer to the documentation for Version 2.0
 >
 > [Creating an Integrations Application and Inviting a Developer to the Developer Portal](https://aiq.helpjuice.com/en_GB/manage-integrations/2079829-integrations-application-and-invite) 
