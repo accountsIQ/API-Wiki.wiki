@@ -32,7 +32,7 @@ Public Function CreateCreditNotesGetBackCreditNoteIDs(ByVal token As String, ByV
 ```c# 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
 int i;
@@ -82,7 +82,7 @@ for (i = 0; i < customerCodes.Length; i++)
 ```vb
 Dim ws As New Integration
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim i As Integer
   Dim customerCodes As String() = New String(1000  - 1) {}
