@@ -22,7 +22,7 @@ The data set can be filtered by account code range and allocation date range. Th
 ```csharp
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     // Fetch allocations where the Creation Date is within the last five days,
