@@ -44,7 +44,7 @@ One line hitting the 3000 GL account with a no tax element
 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     accountsIQ.BatchPurchasesInvoice inv = new accountsIQ.BatchPurchasesInvoice();
@@ -92,7 +92,7 @@ if (auth != null)
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
     Dim inv As New BatchPurchasesInvoice
 
