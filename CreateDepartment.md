@@ -33,7 +33,7 @@ The following example creates an invoice, a receipt and perform an allocation:
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
 	var result = ws.CreateDepartment(auth, "IE-PL1", null, null, "Ireland", "Product Line 1", null, null);
