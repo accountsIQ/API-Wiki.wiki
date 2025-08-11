@@ -40,7 +40,7 @@ The following example creates a purchases batch debit note for the supplier 'TES
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     accountsIQ.BatchPurchasesDebitNote inv = new accountsIQ.BatchPurchasesDebitNote();
