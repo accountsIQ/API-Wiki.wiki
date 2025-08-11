@@ -44,7 +44,7 @@ The following example creates a sales batch credit note for the customer 'TESTIN
 
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth ="";// See Authentication page for more
 if (auth != null)
 {
     accountsIQ.BatchSalesInvoice inv = new accountsIQ.BatchSalesInvoice();
@@ -93,7 +93,7 @@ if (auth != null)
 
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
     Dim inv As New BatchSalesInvoice
 
