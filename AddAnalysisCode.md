@@ -29,7 +29,7 @@ Public Function AddAnalysisCode(String token, String groupID, WSAnalysisDimensio
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
   var newAnalysisCode = new WSAnalysisDimensionCode();
