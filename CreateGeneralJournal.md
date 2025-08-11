@@ -22,7 +22,7 @@ In each line, either a signed amount should be entered (`Line1 = +100, Line2=-10
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if( auth != null )
 {
       GeneralJournal journal = new GeneralJournal
@@ -47,7 +47,7 @@ if( auth != null )
 ```vb
 Dim ws As New Integration_1_1
 
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+Dim auth As String = "" // See Authentication page for more
 If (Not Me.auth Is Nothing) Then
   Dim journal As New GeneralJournal
   journal.ExternalReference = "TEST"
