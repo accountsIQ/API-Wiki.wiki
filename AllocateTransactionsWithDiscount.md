@@ -55,8 +55,8 @@ Always make sure that the amount to allocate is less than each transaction's out
 // Integration is the reference to the accountsIQ web service
 Integration ws = new Integration();
 
-// Try to login using the entity ID, the integrator partner key and the user provided key
-string auth = ws.Login(entityID, partnerKey, userKey);
+
+string auth = "";// See Authentication page for more
 if (auth != null)
 {
   // Get the transaction IDs from some listing method
@@ -94,8 +94,8 @@ else
 ' Integration is the reference to the accountsIQ web service
 Dim ws As New Integration_1_1
 
-' Try to login using the entity ID, the integrator partner key and the user provided key
-Dim auth As String = ws.Login(entityID, partnerKey, userKey)
+
+Dim auth As String = "" // See Authentication page for more
 If (Not auth Is Nothing) Then
   ' Get the transaction IDs from some listing method
   Dim invoiceTid As Integer = 2091
