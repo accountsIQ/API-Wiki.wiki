@@ -39,7 +39,7 @@ One line hitting the 3000 GL account with a no tax element
 ```c#
 Integration ws = new Integration();
 
-String auth = ws.Login(entityID, partnerKey, userKey);
+String auth = "";// See Authentication page for more
 if (auth != null)
 {
     accountsIQ.BatchSalesInvoice inv = new accountsIQ.BatchSalesInvoice();
