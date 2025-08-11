@@ -49,7 +49,7 @@ Please see [Authentication 1.1](https://accountsiq.github.io/API-Wiki/authentica
 #### Authorisation
 The authorisation is the authorisation in place in the AccountsIQ system: the user only has the rights to perform operations he/she can perform from the front-end. 
 
-### Examples
+### How to use the Authentication in Code for Version 2.0 and 1.1
 [[Authentication]]
 
 
