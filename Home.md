@@ -13,8 +13,9 @@ Please read and acknowledge by email to integration@accountsiq.com the [[Terms o
 The integrator partner key is a sensitive piece of information and must be treated as such. The integrator is responsible for the use of his key. Ensure it is kept secure and not accessible via reverse engineering or any other method at any time. 
 
 > [!NOTE]  
-> Version 1.1 is only supported for existing integrations. It will no longer be used for any newly created integrations.
-> To set up new integrations, please refer to the documentation for Version 2.0. New Partner Key will not be distributed.
+> Version 1.1 is only supported for existing integrations, therefore new Partner Keys will not be distributed.
+> It will no longer be used for any newly created integrations.
+> To set up new integrations, please refer to the documentation for Version 2.0. 
 >
 > [Creating an Integrations Application and Inviting a Developer to the Developer Portal](https://aiq.helpjuice.com/en_GB/manage-integrations/2079829-integrations-application-and-invite) 
 >
