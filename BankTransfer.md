@@ -16,4 +16,4 @@
 
 ## See Also
 
-* [[`PostBankTranfer`]]
+* [`PostBankTranfer`]
