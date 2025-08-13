@@ -16,4 +16,4 @@
 
 ## See Also
 
-* [[PostBankTranfer]]
+* [PostBankTranfer](https://github.com/accountsIQ/API-Wiki/wiki/PostBankTransfer)
