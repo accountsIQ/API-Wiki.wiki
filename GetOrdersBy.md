@@ -21,6 +21,7 @@ The query itself follows this structure `WSGetOrdersByQuery` with the following 
 <tr><td>AccountIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders linked to the account IDs (customer or supplier IDs).</td><td>No</td></tr>
 <tr><td>DepartmentIDsFilter</td><td>String[]</td><td>Limits the result set to orders having at least one line bearing any of the given department(analysis codes) IDs.</td><td>No</td></tr>
 <tr><td>OrderIDsFilter</td><td>Int32[]</td><td>Limits the result set to orders with the IDs.</td><td>No</td></tr>
+<tr><td>TypesFilter</td><td>String[]</td><td>Limits the result set to invoices with a type in the provided list. "PO", "SO"</td><td>No</td></tr>
 <tr><td>Status</td><td>String</td><td>Limits the result set to orders having the status required, i.e. "Reserved","PartiallyDelivered","FullyDelivered,"Complete","Closed"</td><td>No</td></tr>
 <tr><td>Ledger</td><td>String</td><td>Limits the result set to orders having the Ledger required, i.e. "Sales","Purchases"</td><td>No</td></tr>
 <tr><td>OrderNumbers</td><td>Array of Strings</td><td>Limits results to a set of orders linked the order. Helpful if you only have the Order numbers available.</td><td>No</td></tr>
