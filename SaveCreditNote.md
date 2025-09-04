@@ -18,7 +18,7 @@ Public Function SaveCreditNote(ByVal token As String, ByVal CreditNote As Credit
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
 <tr><td>token</td><td>String</td><td>The session token retrieved during authentication.</td>
-<tr><td>CreditNote</td><td>[https://github.com/accountsIQ/API-Wiki/wiki/CreditNote]</td><td>CreditNote to save/update back to the system.</td>
+<tr><td>CreditNote</td><td>[CreditNote](https://github.com/accountsIQ/API-Wiki/wiki/CreditNote)</td><td>CreditNote to save/update back to the system.</td>
 <tr><td>create</td><td>[[Boolean]]</td><td>Flag indicating whether to create the CreditNote if it does not already exist. If the CreditNote already exist the flag is ignored. If the CreditNote does not already exist and the flag is on, the CreditNote is created. If the CreditNote does not already exist and the flag is off, the CreditNote is not created.</td>
 </table>
 
