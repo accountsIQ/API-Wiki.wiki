@@ -18,7 +18,7 @@ Presentation of the `OrderLine` data structure. `OrderLine` belongs to an `Order
 <td><ul><li>Must be a valid date.</li></ul></td></tr>
 <tr><td>DeliveredQuantity</td><td>Decimal</td><td>Get the quantity that was already delivered from the order line.</td>
 <td><ul><li>Cannot be negative.</li><li>Cannot be less than the invoiced quantity.</li></ul></td></tr>
-<tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department identifier.</td>
+<tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department identifier. This is the BI Code</td>
 <td><ul><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>
 <tr><td>LocationID</td><td>String</td><td>Get/Set the location ID of by the stock item to be delivered in or out of. Can be obtain by calling [[GetStockItem]]</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li></ul></td></tr> 
