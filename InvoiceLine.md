@@ -14,7 +14,7 @@ Presentation of the InvoiceLine data structure. InvoiceLine belongs to an Invoic
 <td><ul></ul></td></tr>
 <tr><td>DeliveredQuantity</td><td>Decimal</td><td>Get the quantity that was already delivered from the Invoice line.</td>
 <td><ul><li>Cannot be negative</li><li>Cannot be less than the invoiced quantity</li></ul></td></tr>
-<tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department identifier.</td>
+<tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department identifier. This is the BI Code</td>
 <td><ul><li>Cannot be empty</li><li>Cannot be more than 50 characters long</li></ul></td></tr>
 <tr><td>DiscountRate</td><td>Decimal</td><td>Get/Set the line discount rate. This is used to calculate the actual price of an item on a line.</td>
 <td><ul><li>Cannot be negative</li><li>Cannot be >= 1</li></ul></td></tr>
