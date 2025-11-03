@@ -13,5 +13,7 @@ Represent notes linked to a customer/supplier.
 </table>
 
 [[GetCustomerNotes]]
+
 [[GetSupplierNotes]]
+
 [[NoteDTO]]
