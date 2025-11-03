@@ -48,3 +48,4 @@ End If
 
 [[Customer]]  
 [[WSResultStatus]]  
+[[GetCustomerNotes]]
