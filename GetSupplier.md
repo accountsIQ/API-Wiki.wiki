@@ -47,4 +47,5 @@ End If
 ## See Also
 
 [[Supplier]]  
-[[WSResultStatus]]  
+[[WSResultStatus]]
+[[GetSupplierNotes]]  
