@@ -16,4 +16,5 @@ This structure represents a transaction that has been used to pay an invoice, de
 <tr><td>AllocationUserId</td><td>Int32</td><td>The unique identifier of the user who created the allocation.</td></tr>
 <tr><td>AllocationCreationDate</td><td>Int32</td><td>The exact moment when the allocation was created by the system.</td></tr>
 <tr><td>AllocatedToTransactionDate</td><td>DateTime</td><td>The date of the transaction.</td></tr>
+<tr><td>AllocationNumber</td><td>Int32</td><td>The allocation number.</td></tr>
 </table>
