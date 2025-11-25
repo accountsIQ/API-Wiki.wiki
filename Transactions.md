@@ -12,6 +12,7 @@
 * [[GetAllocationsForTransactionsCreatedBetween]]
 * [[GetTransaction]]
 * [[GetTransactionsByExternalReference]]
+* [[GetTransactionsModifiedBy]]
 * [[PostCreditNote]]
 * [[PostCreditNotesGetBackTransactionIDs]]
 * [[PostInvoice]]
