@@ -65,4 +65,4 @@ if( auth != null )
 
 ## See Also
 
-* [[WSTransactionSummary]]
+* [[WSChangedTransactionSummary]]
