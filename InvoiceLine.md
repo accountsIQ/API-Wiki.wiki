@@ -43,7 +43,7 @@ Presentation of the InvoiceLine data structure. InvoiceLine belongs to an Invoic
 <tr><td>StockItemCost</td><td>Decimal</td><td>Get/Set the stock item cost: used for average costing calculation, cost of sales postings and margin analysis.</td>
 <td><ul><li>Cannot be negative</li></ul></td></tr>
 <tr><td>StockItemDescription</td><td>String</td><td>Get/Set the description of the stock item used on the line.</td>
-<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 500 characters</li></ul></td></tr>
+<td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 250 characters</li></ul></td></tr>
 <tr><td>StockItemID</td><td>String</td><td>Get/Set the stock item used on the Invoice line.</td>
 <td><ul><li>Cannot be null</li><li>Cannot be empty</li><li>Cannot be more than 50 characters</li><li>Must be upper case</li></ul></td></tr>
 <tr><td>StockItemPrice</td><td>Decimal</td><td>Get/Set the price at which the stock item is being bought or sold on the current line.</td>
